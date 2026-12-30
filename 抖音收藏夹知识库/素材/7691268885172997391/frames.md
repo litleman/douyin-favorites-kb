@@ -1,0 +1,337 @@
+# 画面逐帧 · 你的代码有没有Bug？让AI直接帮你找出来
+
+- 原链接：https://www.douyin.com/video/7691268885172997391
+- 有效画面：8 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- （这一帧没有识别出文字）
+
+## 00:01  `f_0002.jpg`
+
+- 元式
+- Dm
+- ta
+- OpenCodeReview
+- 1 Rngostony Or The Oyy
+- 1 Repoaitry Or The Wet
+- 1Reponitony Or Th Momth
+- ng
+- 什么是开放式代码审童？
+- pmC一基于人工的代码中工A，它
+- ，在的间年，它了教万名开，并识别出了万
+- 化理一个开游项目，社区理息，只一个电点可开的先
+- 代码写完了不怕
+
+## 00:04  `f_0003.jpg`
+
+- GitHub-alibaba/open-code
+- github.com/alibaba/open-code-review
+- 无编模式
+- 安装ps1
+- 修复（安装）：在instalLsh中添加资源获取的下载超时（129.
+- 两周前
+- 安装脚本
+- 修复（安装）：在instalsh中添加资源获取的下载超时（#129..
+- 两周前
+- packagejson
+- c：添加插件分发合约保护机制（#1117）
+- 27天前
+- 自述文件
+- 行为守则
+- 贡献
+- Apache-2.0许可证
+- 安全
+- OpenCodeReview
+- #1 Repository Of The Day
+- GITHUB TRENDING
+- #1Repository Of The Week
+- TRENDIHIFT
+- #1 Repository Of The Month
+- 4TREMDSHIFT-G0
+- npm
+- v1.12.11
+- buile
+- Apache-2.0
+- Ask DeepiMki
+- Opensse
+- Windows supported
+- macos supported
+- Lanux
+- supported
+- Claude Code supported
+- Codex supported
+- Cursor supported
+- Kimi Code supported
+- 数据采集
+- English体中文1日本通过0度罗斯
+- 找我！
+- 什么是开放式代码审查？
+- OpenCodeReview是一款基于人工智能的代码审
+- 今夫给大家分享的
+- 助手，在过去的两年里，它服务了数万名开发者
+- 化成一个开源项目，供社区使用。只需配置一个模
+- 关注我
+- 不迷路
+
+## 00:07  `f_0004.jpg`
+
+- packagejson
+- ci：添加插件分发合约保护机制
+- （#1117）
+- 27天前
+- 自述文件
+- 行为守则
+- R3
+- 贡献
+- Apache-2.0许可证
+- 安全
+- OpenCodeReview
+- GITHUB TRENDING
+- #1Repository Of The Day
+- TRENDSHIFT
+- -NTRENDSHIFT-Go
+- #1 Repository Of The Week
+- #1Repository Of The Month
+- npm
+- v1.12.11
+- build
+- passing
+- license
+- Apache-2.0
+- Ask DeepWikci
+- OpenSSF
+- Gold
+- 数据采集
+- 找我！
+- Windowssupported
+- macOs
+- supported
+- Linux
+- supported
+- Claude Code supported
+- Codex supported
+- Cursor
+- supported
+- Kimi Code
+- supported
+- Englis
+- 项目叫做open
+- code
+- review
+- 关注我
+- 不迷路
+- 是开放式代码宙查？
+
+## 00:12  `f_0005.jpg`
+
+- OpenCodeReview
+- GITHUB TRENDING
+- #1Repository Of The Day
+- NTRENDSHIFT
+- TRENDSHIFT·Go
+- #1 Repository Of The Week
+- #1Repository Of The Month
+- npm
+- v1.12.11
+- build
+- passing
+- license
+- Apache-2.0
+- Ask DeepWiki
+- OpenSSF
+- Windows
+- supported
+- macos
+- supported
+- Linux
+- supported
+- Claude Code supported
+- Codex supported
+- Cursor supported
+- Kimi Code supported
+- English简体中文日本语过号0|俄罗斯
+- 什么是开放式代码审查？
+- OpenCodeReview是款基于智能的代码审查命令具。它最初是阿巴巴集团内部的官智能代码审查
+- 助，在过去的两年里，它服务了数万名开发者，并识别出了数百万个代码缺陷。经过大规模的充分验证，我们将其孵
+- 化成一个开源项目，供社区使用。只需配置一个模型端点即可开始使用。
+- 它读取Git差异，通过具备工具使用功能的代理将更改的文件发送到可配置的LLM，并生成精确到行的结构化审查注
+- 释。该代理可以读取完整的文件内容，搜索代码库，检查其他已更改的文件以获取上下文，并生成深度审查一
+- 一而不仅
+- 数据采集
+- 仅是表面的差异反馈。除了差异审查之外，ocrscan它还会审查整个件，以便审计不熟悉的代码库或没有有效差异
+- 找我！
+- 的目录。
+- 请访问官方网站了解更多详情。
+- 个AI代码审查工具
+- 关注我
+- 不迷路
+
+## 00:14  `f_0006.jpg`
+
+- GitHub-alibaba/open-code
+- github.com/alibaba/open-code-revlew
+- 无损式
+- 自述文件
+- 行为守则
+- 贡献
+- Apache-2.0许可证
+- 安全
+- UpenLodeKeview
+- ITHURTRENDING
+- #1 Repository Of The Week
+- TRENDSRIF
+- #1 Repository OfThe Month
+- TREMUSHIFT-G
+- npen
+- V1.12.11
+- buile
+- license
+- Apache-2.0
+- Ask DeepWiki
+- OpenSsF
+- Windows supported
+- macOs supported
+- Limux
+- supported
+- Clsude Code supported
+- Codex supported
+- Cursor supported
+- Kimi Code supported
+- English简体中文日本艺号俄罗斯
+- 什么是开放式代码审查？
+- OpenCodeReview是一款基于人工智能的代码审查命令行工具。它最初是阿里巴巴集团内部的官方人工智能代码审查
+- 助手，在过去的两年里，它服务了数万名开发者，并识别出了数百万个代码缺陷。经过大规模的充分验证，我们将其孵
+- 化成一个开源项目，供社区使用。只需配置一个模型端点即可开始使用。
+- 它读取Git差异，通过具备工具使用功能的代理将更改的文件发送到可配置的LLM，并生成精确到行的结构化审查注
+- 释。该代理可以读取完整的文件内容，搜索代码库，检查其他已更改的文件以获取上下文，并生成深度审查—而不仅
+- 仅是表面的差异反馈。除了差异审查之外，ocrscan它还会审查整个文件，以便审计不熟悉的代码库或没有有效差异
+- 的目录。
+- 请访问方网站了解更多详情。
+- 数据采集
+- 找我！
+- 20K+
+- 3M+
+- 329K+
+- 1/9
+- 25.10%
+- MTEENALACTVEUSERI
+- REAL-WEDRLDTASR
+- TOKENC091
+- 它可以直接读取你的Git代码修改
+- 基准
+- 关注我
+- 不迷路
+
+## 00:18  `f_0007.jpg`
+
+- GITHUB TRENDING
+- #1 Repository Of The Day
+- WTRENDSHIFT
+- TREND SHIFT·Go
+- #1Repository Of The Week
+- #1Repository Of The Month
+- npm
+- v1.12.11
+- build
+- passing
+- license
+- Apache-2.0
+- Ask DeepWiki
+- OpenSsF
+- Windows supported
+- macos
+- supported
+- Linux
+- supported
+- Claude Code supported
+- Codex supported
+- Cursor supported
+- Kimi Code supported
+- English简体中文日本语查号0俄罗斯
+- 什么是开放式代码审查？
+- OpenCodeReview是一款基于人工智能的代码审查命令行工具。它最初是阿里巴巴集团内部的官方人工智能代码审查
+- 助手，在过去的两年里，它服务了数万名开发者，并识别出了数百万个代码缺陷。经过大规模的充分验证，我们将其孵
+- 化成一个开源项目，供社区使用。只需配置一个模型端点即可开始使用。
+- 它读取Git差异，通过具备工具使用功能的代理将更改的文件发送到可配置的LLM，并生成精确到行的结构化审查法
+- 释。该代理可以读取完整的文件内容，搜索代码库，检查其他已更改的文件以获取上下文，并生成深度
+- 仅是表面的差异反馈。除了差异审查之外，ocrscan它还会审查整个文件，以便审计不熟悉的代码库或
+- 数据采集
+- 的目录。
+- 找我！
+- 请访问官方网站了解更多详情。
+- 然后让AI帮你检查代码
+- 关注我
+- 20K+
+- 3M+
+- 329K+
+- 1/9
+- 25
+- 不迷路
+- INTERNAL ACTIVE USERS
+- REAL-WORLD TASKS
+- NPM DOWNLOADS
+- TOKEN COST
+- AACR.
+
+## 00:32  `f_0008.jpg`
+
+- GitHub-alibaba/open-code
+- github.com/alibaba/open-code-review
+- 无模式
+- 自述文件
+- 行为守则
+- 贡献
+- 中Apache-2.0许可证
+- 安全
+- npm
+- v1.12.11
+- build
+- passin
+- license
+- Apache-2.0
+- Ask Deepiwiki
+- OpenSsF
+- Cold
+- Windowssupported
+- macos supported
+- Lanux
+- supported
+- Clsude Code supported
+- Codex supported
+- Cursor supported
+- Kimi Code
+- sapported
+- English体中文日本语0俄罗斯
+- 什么是开放式代码审查？
+- OpenCodeReview是一款基于人工智能的代码申查命令行工具。它最初是阿里巴巴集团内部的官方人工智能代码审查
+- 助手，在过去的两年里，它服务了数万名开发者，并识别出了数百万个代码缺陷。经过大规模的充分验证，我们将其孵
+- 化成一个开源项目，供社区使用。只需配置一个模型端点即可开始使用。
+- 它读取Git差异，通过具备工具使用功能的代理将更改的文件发送到可配置的LLM，并生成精确到行的结构化申查注
+- 释。该代理可以读取完整的文件内容，接索代码库，检查其他已更改的文件以获取上下文，并生成深度审查——而不仅
+- 仅是表面的差异反馈。除了差异审查之外，ocrscan它还会审查整个文件，以便审计不熟悉的代码库或没有有效差异
+- 的目录。
+- 请访问官方网站了解更多详情。
+- 20K+
+- 3M+
+- 329K+
+- 1/9
+- 25.10%
+- INTENMALAETIVEUAERT
+- APVDOWWLOADT
+- TOKEN COST
+- AAGH-BINCH
+- 数据采集
+- 基准
+- 找我！
+- 与通用智能体（ClaudeCode）相比，OpenCodeReview在相同的脏层模型下，实现了更高的精确率和F1值，同
+- 时消耗的token数量仅为其约1/9，且审查速度更快。需要注意的是，它的召回率低于通用智能体
+- －这是为了在
+- 保证精确率的前提下降低噪声而做出的有意权衡。
+- 一个基于50个流行的开源代码库
+- 甚至呢它还可以自定义审查规则
+- 20o个真实的PulRequest和10种维程语言
+- 高级工程师交叉验证
+- 深素AACR-Bench数
+- 关注我
+- 不迷路

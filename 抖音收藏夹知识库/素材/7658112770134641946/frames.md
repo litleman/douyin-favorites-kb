@@ -1,0 +1,575 @@
+# 画面逐帧 · RAG:知识库的"第一公里"，开源王炸 文档解析 → 分块 → 向量化 → 检索 → 生成，第一步解析不准后面全错。Un
+
+- 原链接：https://www.douyin.com/video/7658112770134641946
+- 有效画面：8 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- Platform
+- Solutions
+- Resourcesv
+- Open Source
+- Enterprisn  Pricing
+- Saarch or umo o
+- Sanin
+- Q baidu/Unlimited-OcR Pa
+- O Notficetin
+- Y fog t
+- (Code
+- s28
+- 1 Pua neguests
+- ActonE Proects
+- Securty and qualty
+- L nsghts
+- P main.
+- 1mranch 0 Tag
+- Q Ge to fte
+- s> Co0e-
+- Abost
+- Unlimited OCR Woriks: Welcome the
+- urphyYin Upoane README mt
+- Era of One-shot Long-horizon
+- Parsing.
+- anes
+- Inesal comemit.
+- 2 wmeks ago
+- Readine
+- wheei
+- ntal commit
+- 2 weties ago
+- A Contrtuing
+- MT Scense
+- Dognore
+- Inttal commt
+- 2 weeits ago
+- DCONTRUTNG.m
+- inttal commit
+- 2 weois ago
+- 2 Custum propertes
+- DUCENSE
+- ntil commt
+- 2 wteis ag0
+- ①54 watchig
+- ☆13k lans
+- README.md
+- Update README.md
+- B duys ago
+- YTk lo
+- Iital commt
+- I wekn ago
+- Peport repesiory
+- Dnterpy
+- Ical commat
+- 2 k ag
+- Releases
+- README
+- R. Connrieuing
+- MT Icanse
+- Nio oelrnet gutiehet
+- Packages
+- Bai百度
+- Contributors
+- Unlimited OCR Works
+- Languages
+- Pythen 1000%
+- d OCRLWE
+- Bedu1c
+- Welcome the Era of One-shot Long-horizon Parsing.
+- LLSA-R-SWA
+- Framowork
+- KV cache
+- Duaul
+- Release
+- [2026y06/28] or Thanks to the vtLM commuanity and Tiaryu Cuo for their support, our model now supports
+- VLLM intecence.
+- [2026/oe/24]  Thanks to AK for creating a demo for us.Itis now avalatie at Hugaing Focn Seeces.
+- • [2026yo6/23]  Our paper is now avalable on axas.
+- • [2026yo6y23] Thaniks to the ModelScope community for ther support. Our model is now avalable at
+- ModelScoge.
+- [2026yo6/22]We present Unlimited-OC8, aiming to push Deepseek-OCR one step further.
+- Inference
+- Transformers
+- ference using Huggingface transformers on NvoA GPUs. Requinements tested on python 3.12.3 +CuDA12.9:
+- torchas2.18.0
+- transfornersen4.57.1
+- torchvisiom=8.25.8
+- P1110vm12.1.1
+- atalotLsbe=3.18.8
+- e1n0ps=0.8.2
+- addicto2.4.0
+
+## 00:04  `f_0002.jpg`
+
+- 你的OCR还在
+- 「分页拼」？
+- Unlimited-OCR来了
+- MurtyVin Uptxtn Ht AME nt
+- Era at One-shot Lung-berizon
+- Untiited dCRMse e
+- Pamt
+- wheel
+- riial conemn
+- 12.9kStars·上线即登顶Trending
+- Dalignere
+- nlial comvl
+- DCONTREUTWO.me
+- Iwnlal corenit
+- DUICENSE
+- 1kForks
+- eeal corevet.
+- REAOMEmE
+- UDTaTe README met
+- Dunimitee-ocRolt
+- neal cemmt
+- 2 wmis bgo
+- Fepon ngsnury
+- wetal commi
+- Releases
+- README A Cotriuing
+- MTBcenbe
+- Packages
+- Baii
+- 百度
+- Coetributors
+- Unlimited OCR Works
+- Languagen
+- Pythen 1000
+- 6du1ni
+- Welcome the Era of One-shot Long-horizon Parsing.
+- LL.M-(R-SWA)
+- KVCache
+- Release
+- •(2026yo6/28] r.Thanks to the yLLM communvy and Tiaryy Guo for Bheir support, our model now supports
+- VLLMinterence.
+- [202t/o6/24]orThanks to Ax for creating a demo tor us. It is now avalable at Hirgaing Face Seeces.
+- •[2026yo6/2a] Our paper is now available on ary.
+- (2026/ce(23] r Thanks to the ModelSsspe communty for ther support. Our model is now avalablie at
+- Modelscepe
+- [2026yo6/22]  We presert Unliminee-OCR, aiming to push Deegveek-OCR one step further.
+- Inference
+- Transtormers
+- Interence using Huggingtace transtorrers on NvDtA GPUs. Reauinements tested on python 3.12.3 +CUOa12.9:
+- TerCho2,18.0
+- torchvision--0.25.0
+- tramstermersan4,57.1
+- P1110m12.1.1
+- einaps9.0.2
+- atot011b=3.10.0
+- 8083(12.4.8
+- y0111.13
+- pympt1.27.2.7
+- 80ut11==7.2.2
+- teos tranatorsers inoart automoerl, LuteTghesizer
+- inpttt tares
+- nodet_mane"maidu/nLimited-0Cn
+- 做RAG的人都懂—PDF解析决定效果上限
+- 如果你做过RAG，一定经历过这个崩溃时刻——50页的行业白皮
+- 书，拆页、识别、拼接、洗数据，一个下午过去了，业务代码一没
+
+## 00:08  `f_0003.jpg`
+
+- 还在逐页拼？
+- 一次识别长文档
+- 百度开源·上线即登顶Trending
+- READMEA COntrIbuing
+- MT Icentt
+- Pythen 100.0%
+- Welcome the Era of One-shot Long-horizon Parsing.
+- LLM-R-SWAS
+- (NMCE ALITN
+- Frarrowork
+- KV cache
+- DOQDCO
+- Cupxt
+- Release
+- [2026/oe/28] o Thanks to the vLLM community and Tianyu Guo for their support, our model now supports
+- VLLM interence.
+- [2o26/o6/24] Thanks to AX for creating a demo tor us. It is now avalabie at Hugaing Facn Spces.
+- [202606(23]  Our paper is now avalable on ar0y.
+- [2026o6/23] Thanks to the ModelScope.community for their support. Our model is now avalable at
+- Modelscoge.
+- [2026/06/22] We present Unlimited-OCR, aiming to push Deepseek-OCR one step further.
+- Inference
+- Transformers
+- Interence using Huggingtace transtormers on NvDiA GPUs. Requiremonts tested on python 3.12.3 + CuDA12.9:
+- 次性长文档解析
+- e100ps8.8.2
+- a0dict==2.4.0
+- pymvptt-1.27.2.2
+- easyd1cte=1.13
+- psut11=7.2.2
+- Fron transfersers imgert AutoMaoeT, HutoToaenLrmr
+- uapert tarch
+- modelnane"baida/Untinited-OCR
+- tokenizer=AutoTokeniner.from_pretrained(mooel_name,trust_renote_code-True)
+- medel=AutoMaoel.trom_retrainedl
+- model_nane,
+- trest_remete_code-True,
+- uue_safetensors=Teue.
+- ode1= medel,eva1(),(uta()
+- Single Lnage ruoports tve contias! gundam or bane
+- gundam:mase_s1rem1824,1nagr_1re-640,crop_h00eeTrm
+- base1ase_s1e-e241mage_112e-1824,cr00_ede-f1se
+- model.infert
+- tokenteer,
+- promgt'imageaeocunent parslng..
+- lmage_file-'yoer_image.jag'.
+- base_slre-1024，Lmogn_s1ze=b6,crop_modeTrue,
+- output_path-"your/output/eir'.
+- max_1ength=32768,
+- no_repeat_ngran_s1ze-3s,ngran_xindo128,
+- save_resultsoTrut,
+- Hult1 page / Por onty vses bate (image_size-a24)-
+- modet.infer_motti1
+- promgt'cimageulti Bage Barsing..
+- toke01zer,
+- iaage_fites-1'pagel.png.page2.pmo',page3.png'1.
+- outgut_pathyour/output/eir',
+- max_1eogth=32768,
+- 1mages1re=1024
+- na_repeat_ngran_size=35,ngran_vintow124.
+- sve_resultsaTrun.
+- 2026年6月，百度开源了它
+- 2026年6，百度开源了Unlimited-OCR。名字很嚣张，但定位很
+- 精准它不是个OCR，是把长档解析从"分页拼"，变成
+- 了"一次过"。
+
+## 00:20  `f_0004.jpg`
+
+- 3B参数·MIT协议·消费级
+- GPU可跑
+- MIT可商用·消费级显卡能跑
+- READMEA Contrituing
+- MT Bcens
+- Packages
+- Baidu
+- 百度
+- Contributors
+- 3B总参，推理仅激活570M
+- Languages
+- Pythen 1ooa
+- Weleone theEra
+- One-shot Long-horizonParsing.
+- LLMAAR-BNWA
+- Framowoek
+- KV cache
+- Release
+- [2026/O6/28]  Thanks to the vLLM community and Tiaryu Guo tor their support, our model now supports
+- VLLM inference.
+- .[2o26yoey24]  Thanks to Ax for creating a demo for un. It is now avalable at Huazing Fece Speces.
+- •[2026/06/23]  Our paper is now avalable on arXiy.
+- .[2026/o6/23]o Thanks to the ModelScope comrity for their support. Our modet is now aralable at
+- Modelscoee.
+- [2026/O6/22]We present Unlimited-OCR, aiming to push Deepseek-OCR one step turther.
+- Inference
+- Transformers
+- Interence uting Huggingtace transformers on NvDiA GPUs. Reguirements tested on python 3.12.3 + CUDA12.9
+- torcbo2.18.0
+- torchvisi0n-8.25.0
+- transformersoo4.57.1
+- P111012.1.1
+- aatplat11bm3.10.8
+- e1n0ps=v8.8.2
+- a081ct=<2.4.0
+- ymupdt-1.27.2.2
+- eatydict-=1.13
+- psut11=7.2.2
+- fron transformers Inpert AotoMadel, AutoTakenlzer
+- mgert torch
+- modelnane s. "baidu/Unlimited-0CR
+- Tekenszer -AutaTokensrer,from_pretrained(mooel_name,trwst_renete_code-True)
+- medetMutomedel. from_avetrainedl
+- sodelnase.
+- trust_remete_code=Trut.
+- tarch_dtype-tarch.bflaat36,
+- ute_safetensors-True.
+- gundan:base_s12e=1024, 1moge_si2e-640, cr09_m06e-True
+- single image supports tvo configs: guntae er bese
+- base:8ase_st2e-3024, 1nage_s1re-1824, crop_mode-false
+- model.infert
+- prongte'smage-docunent parsing..
+- tokenleer,
+- 1mage_f1le'your_image.jog.
+- base_si2e-824，1mape_s1re-6，crop_mote=Trur,
+- output_patha'your/outout/dir'.
+- max_length=32768,
+- no_repeat_ngran.size-35,ngranuindovn128
+- save_results-Trut,
+- 上线两周，MIT直接可商
+- 上线两周，MIT协议直接可商。3B参数，推理只激活570M，消费
+- 级显卡就能跑。这不是实验室玩具，是正经的生产级工具。
+
+## 00:30  `f_0005.jpg`
+
+- R-SWA：把KVCache压成
+- 常数
+- OmniDocBench SOTA
+- READMEA. Contrbuing
+- MT Bcenst
+- headers=("Content-Type":"apollcatien/jsen").
+- data-}san,dumps(paytoad),
+- timeout-1209,
+- streaneTrue,
+- respense.raise_for_status1)
+- chunks  11
+- far Line In respotse.iter_Linestchunk_sLawv1, decode_nicode-True):
+- sr not tine ar not Isne-startseitnl"data:"3!
+- ota - ine[lenl"data}:]
+- centinue
+- 11 data"[DONE]":
+- event -json.loads(data)
+- break
+- de1ta-event["choices"1te].get("belta,C.get("contenr".-
+- 1f elta!
+- print(detta,end-,tlash-true]
+- chunks,append(delta)
+- return.join(chonks)
+- generate(-decvmet parsing.".Iyour_Imag.pg1,Lnage_mode-"gondan",gran_xindo128)
+- Single saage supports tve costigs: gondan or hase. Example below uses gendan.
+- Halti saugn (base only)
+- generateimulti poge parsing.".[pagel.png,"page2.pngT,laage_mode-"base",ngran_vindownie2
+- PoF (base only)
+- generatel"ult1page parsing.,pet_to_imagts(your_doc.pdt",dp1=3ee),image_moderbase”。ngra
+- directory orPDF:
+- For batch inderence, inter.py starts the SGLang senver automaticaly and sends concurrent requests for an image
+- Inage airectory
+- python inter.py
+- -1sagtdir/exasples/1sages
+- -outputdir./outputs
+- -image_mode gundan
+- -concurrency 81
+- python inter,Py\
+- POF PaGES
+- pdt/exanples/socunent.pef\
+- concurrency\
+- -outpot_dlr./outputs\
+- -image_mode gundan
+- Usetul options:
+- --9000
+- -ode_1r baidu/un1imstee-0cR
+- verver_lag./log/sglang.server,1og
+- CuOA_VIStBLE_DeVtCES vaIue
+- Visualization
+- Acknowledgement
+- We would ke to thank Deepseei-OCR, Deepseei-OCR-2,PaddeOCR for their valuable models and ideas.
+- Citation
+- gmiselyin2a26untimite6ocrworks,
+- title-{ontmited Ocn Warks),
+- authere Youyang Yin and Muashian Liu and YY and Ouny1 Xie and Chaerun Liu and Shiai Yang
+- y0ar={2026).
+- eprint=(2686,23850),
+- primary(lass={cs,CV),
+- archivePrefLx={arX1v).
+- wrl=(https://arxiv.org/abs/2606.23a50).
+- 秘密武器：R-SWA
+- 它的秘密武器叫R-SWA，ReferenceSlidingWindowAttention。
+- 传统OCR的KVCache随输出线性膨胀，页就爆显存。它把缓
+- 存压成常数，32K上下单次吞20-40页，OmniDocBench跑到
+- SOTA。
+
+## 00:56  `f_0006.jpg`
+
+- 三条路，总有一种适合你
+- Transformers / SGLang /vLLM
+- DREADMEA CoNtrbuting
+- MT Bcenst
+- 3行Python本地跑
+- SGLang一键启动OpenAI兼容API
+- vLLM Docker生产部署
+- mat=Yst2.Hatrix(0o1/ 72, d1/72)
+- Tar L, page in enomeratetdae)
+- page.get_pixmap(matrixrat).saw(eut)
+- out-os.path.join(tmp_01r,'0oge_(1-1:e4d).png^1
+- paths,aopendlout)
+- 多页PDF原生支持，无需手动拆页
+- 00c.(lese()
+- return paths
+- model.infermutta
+- tokentzer,
+- prongts'esmageutts poge parsing.".
+- mage_files-pdr.te_imagest'your_0oc.pet"ai-3ot).
+- eutput_path"your/output/eir',
+- 1mage_112e=1824,
+- mas_1ength-32760,
+- save resultsTrue.
+- VLLM
+- Please neter to the official vLLM recipe for deployrment detals:
+- Recipe:httgs [ncigsvtimaloaldutinlenited-OCR
+- Docker images
+- Use She Following Docknr images depentding on your GPu glatfotm
+- Defaun (CUDA 13.0):
+- dacker pol1 vtt/vlle-ogenal:enLimitee-ecr
+- For Hepper GPUs (CUOA 12.9)
+- dekerp11v11m/v11m-0esa1nl1a1ted-4-129
+- SGLang
+- install PyMuPOF tor POF-to-image comvertion:
+- Set up the emviranment (uv-managed virtualem). instal the local SGLang wheel fiest, tnen pin kernetsm8,9.8 and
+- we venv--python3.12
+- rc.ve/in/activate
+- v9191stat1u0e1/g1ang-0.0.8.0ev13416-g92e87e-py3-00e-any.n1
+- wv plg imstat1 kernelsm.11.7
+- wwpi9 1nsta11 9ymupatoo1.27.2.2
+- Start the SGLang server:
+- 对开发者最友好的三条路
+- 对开发者最友好的是，它给了三条路：Transformers三代码本地
+- 跑；SGLang启动OpenAI兼容APl，直接挂进现有管线；vLLM
+- Docker镜像键产部署。多页PDF直接传，不你动拆页。
+
+## 01:04  `f_0007.jpg`
+
+- RAG的"第一公里"，从此少
+- 80%脏数据
+- 原生Markdown·跨页表格不断裂
+- D READMEA. CoNtribuing
+- MT Bcente
+- headers-("Content-Type":"aplscation/sson"),
+- data+jsot,dunps(payload),
+- tine0ut=1200
+- 原生Markdown，标题层级自动保留
+- if not tine or not Line.startswlthi"ata:
+- ataine[len("data“):]
+- ceetinoe
+- 11 data"DONE]":
+- event -json.loads(data)
+- break
+- deta=event["chesces"1l]-get(delta,}.get("content",")
+- sf delta!
+- print(detta,end-",flashTrue]
+- printt
+- chunks,append(de[ta)
+- return.jain(chonks)
+- geoerate(-aecvment parsing.".Iyour_lmage.pg1.Lmage_pode-gondan",ogran_xindowm128)
+- Single Leage supports tve costigs! gundan or base, Exanple below uses gandan.
+- Hulti image (base onty)
+- generatel"ulti poge parsing.".1pagel.png,"page2.png1.image_node"base", ngran_xindownie2
+- Po (base only)
+- gentrate("matttpage.parsing.",pdtto_1mages(your_doc.paf",dpi=3ee),Lmagt_mode-base,mgra
+- For batch inderence, inter.py starts the SGLang server automaticaly and sends concurrent requests for an image
+- dinectory or PDF:
+- Image directory
+- Python Inter.py
+- -inagedir/exasples/inages
+- --concurrency 8\
+- -output_dr./outputs
+- image_node gundan
+- pythen inter,py\
+- PO pages
+- -pdf /exanples/docunent.pot\
+- -concurrency
+- -output_dlr./outputs\
+- imagt_mode gundan
+- Usetul options.
+- -0odel_dir baidu/untimite0-QcR
+- Local patn or mugging Face modet 10
+- yerver_log./log/sglang.server.1og
+- CuDA_VISIaLE_DEVtCES valut
+- Visualization
+- Acknowledgement
+- We would Bee to thank Deepseei-OCR, Deepoeei-OCR-2,PadcdeOCR for their valuable models and ideas.
+- Citation
+- title-{ontmited OcR arks),
+- year=(2026).
+- authero Youyang Yin and Muashuan Liu and Yr and OunyI Xie and Chaerun Lle and Shigl Yang
+- erint=(2686，23854),
+- archsvePretix-(arxiv),
+- primary(tass={cs.Cv),
+- wrt=(https://arxiv.org/aos/266.23a50).
+- 不乱吐本，直接出Markdown
+- 且它不乱吐本，直接输出带层级的Markdown。标题、列表、跨
+- 页表格的连贯性逐页拼的好个档次。喂给向量库时，能少80%的
+- 脏数据。RAG的第公，终于被打通了。
+
+## 01:18  `f_0008.jpg`
+
+- 长文档 OCR：从系统工程
+- 单次API调用
+- 卡证PaddleOCR·长档它
+- PlatormSoutions
+- Resourcesv
+- Open SourceEnterprise
+- Pricing
+- Saarch or jamo ta.
+- dgnin
+- Q baidu/Unlimited-OcRRa
+- Q Netcationn
+- Y Fo
+- ()Code
+- 1 Pu reguests
+- 卡证/票据/端侧→PaddleOCR
+- 1 main-
+- 1aranch0 Tags
+- MurphyYin Updiane README.md
+- Unlimited OCR Works: Weicome the
+- Parsing.
+- Era of One-shot Long-horizon
+- ase
+- Intial comenit
+- 2 weks ogo
+- whel
+- eadme
+- Nl commit
+- 2 wetis ago
+- MT Hcense
+- Dwgnore
+- Inital cont
+- 2 mteis ago
+- A Comtrung
+- CONTREUTNG.
+- intal commit
+- I weeks wgo
+- Actvmy
+- ECustum propertes
+- DUICENSE
+- nithal comnin
+- 2 wneis ag0
+- ☆13k rtars
+- READML.md
+- Updata REAOME.md
+- .days ago
+- ①84 watching
+- Y1k fora
+- D unimied-ocR.oft
+- ntnal comnit
+- 2 weks ago
+- faport nepostary
+- Dinterpy
+- Inttal commit
+- 2 weks bgo
+- Releases
+- README
+- Ro. Cortrbuting
+- MT lcense
+- rt gutlanet
+- Packages
+- Bai
+- 百度
+- Contributors
+- Unlimited OCR Works
+- Languages
+- Pythen 100.0%
+- Welcome the Era of One-shot Long-horizon Parsing.
+- LLM-(R-SWA)
+- Frarro
+- KV cache
+- Release
+- [2026/06/(28] r Thanks to the vtLMt community and Tanpu Guo tor their support, our model now supports
+- VLLM inference.
+- [2026yo6/24] Thanks to AK for creating a demo for us. It is now avalatle at Hugaing Face Spaces
+- [2026yo6/23]  Our paper is now avalable onas
+- [2026/06/23]  Thanks to the ModelScope community for their support. Our modet is now avalable at
+- ModelScoge.
+- .[2026/o6/22]We present Unlimited-OCR, aiming to puth Deepseek-OCR one step further.
+- Inference
+- Transformers
+- nderence using Hugingace transformers on NvoA GPUs. Requirements tested on python 3.12.3+ CuDA12.9:
+- torchee2.18.0
+- torche1s10m=8.25.8
+- transformersos6.57.1
+- P1110v=12.1.1
+- aatglot1sb=3.10.8
+- eineps=8.8.2
+- addictw2.4.8
+- 记住这个选型逻辑
+- 所以记住这个选型逻辑：卡证票据PaddleOCR，档复杂版
+- Unlimited-OCR，学术LaTeXMinerU。如果你的RAG还卡在
+- PDF解析第公，这个仓库值得你点个Star。

@@ -1,0 +1,900 @@
+{
+  "folder": "收藏总表",
+  "collects_id": "",
+  "source": "aweme/listcollection",
+  "total": 89,
+  "fetched": 89,
+  "items": [
+    {
+      "aweme_id": "7722472265669037347",
+      "desc": "弃用几千字保姆规则？ / 38行Skill深度实测 #AI新星计划  #ai提效  #提示词 \n#抖音前沿科技首发计划",
+      "duration": 235.034,
+      "author": "昼夜 ZHOUYE",
+      "create_time": 1798028198,
+      "url": "https://www.douyin.com/video/7722472265669037347",
+      "collect_time": "2026-12-28 22:13:17",
+      "collect_time_us": 1798467197981453
+    },
+    {
+      "aweme_id": "7724111047770017074",
+      "desc": "SayHand开源后首次正式更新 仓库地址: https://github.com/Lenfaa/SayHand  受模型自身特性限制，deepseek在完成中高难度/模糊指令的任务下速度和完成率依然不是太高。\n经过这次更新的性能优化，使用gpt terra模型的价格消耗保守估计降低了30%，Deepseek为了进一步优化速度和点击准确率采用并发，价格可能增加一点但是依然只是terra的1/12\n大家如果使用Deepseek偏多，希望可以给我更多反馈。 本来是想分享很多技术细节和思路，但是一聊就是半个多小时，只能让AI帮我压缩稿子，所以可能听起来不是很自然，抱歉\n#Skydive #GPT #DeepSeek #AI #AI助手",
+      "duration": 873.835,
+      "author": "冷饭",
+      "create_time": 1798425000,
+      "url": "https://www.douyin.com/video/7724111047770017074",
+      "collect_time": "2026-12-28 16:48:46",
+      "collect_time_us": 1798447726950778
+    },
+    {
+      "aweme_id": "7723959644427532006",
+      "desc": "给Orca做了决策树插件「脉络」。跟 AI 聊复杂方案最崩溃的事，就是在一个窗口里追问十几轮细节，最后主线冲得稀碎、上下文也被拖钝。 \n所以我干脆在 Orca 里自己造了个新插件，叫「脉络」（MindTree）。它不是事后整理笔记的思维导图，而是像 Git 开分支一样的人机协作沙盘：主线留大方案，细节拆成横向分叉派给不同 Bot 带前情提要并行深聊，拍板锁死后再把结论一键合回主线接着干活。 \n图里放了原型图、5 步闭环和五态红绿灯图解，第一版已经开工搭建中。你平时跟 AI 聊复杂方案最容易卡在哪一步？欢迎评论区聊聊！ \n#Orca #AI工作流 #MindTree #AI插件 #人机协作",
+      "duration": 0.0,
+      "author": "不讲道理的瞬间（AI）",
+      "create_time": 1798374500,
+      "url": "https://www.douyin.com/video/7723959644427532006",
+      "collect_time": "2026-12-27 10:42:04",
+      "collect_time_us": 1798339324123850
+    },
+    {
+      "aweme_id": "7716284732464618937",
+      "desc": "重写吧孩子！！#干货#论文#科研#毕业#研究生 回家吧",
+      "duration": 24.334,
+      "author": "我方军师【粉丝无限解答】",
+      "create_time": 1796587542,
+      "url": "https://www.douyin.com/video/7716284732464618937",
+      "collect_time": "2026-12-16 23:51:43",
+      "collect_time_us": 1797436303181936
+    },
+    {
+      "aweme_id": "7715013707075796584",
+      "desc": "#ai #知识",
+      "duration": 0.0,
+      "author": "黄中诚",
+      "create_time": 1796291607,
+      "url": "https://www.douyin.com/video/7715013707075796584",
+      "collect_time": "2026-12-03 23:59:40",
+      "collect_time_us": 1796313580141926
+    },
+    {
+      "aweme_id": "7714327794708188457",
+      "desc": "AI 做的页面一眼假？24 个命令改 Agent 生成的定价卡又是 Inter、紫到蓝渐变、卡片套卡片、彩底上的灰字。能用，但一眼假；想改只会说「Make it pop」。 \npbakaus/impeccable 不是组件库，是「给 AI 看的设计规范」：24 个能说给 Agent 的命令（bolder / quieter / critique / audit / polish…）+ 62 条不调 LLM、不要 key 的检测规则。 \n照抄：\nnpx impeccable install\n/impeccable critique the pricing cards\n把 pricing cards 换成你的组件名，就是第一条命令。 \n三种跑法：Agent hook 在「做完了」之前回传 findings；CI 跑 npx impeccable detect src/ --sarif；Chrome 扩展叠在页面上。audit 按 P0–P3 分级，init / document 写 PRODUCT.md 与 DESIGN.md。 \n120,017 stars、7,214 forks；npm 近 7 天 308,448 次下载。npm 下载含 CI 与重复安装，不等于独立用户。 \n用 AI 写前端的独立开发者、要统一 Agent 输出质量的团队、维护设计系统的工程师最用得上。边界：2025-11-16 创建、今日非发版；JSX/TSX 只跑模式规则；遥测默认开；Apache-2.0。 \n#AI工具 #前端开发 #开源项目 #设计系统 #程序员",
+      "duration": 15.019,
+      "author": "cu_tomorrow",
+      "create_time": 1796131934,
+      "url": "https://www.douyin.com/video/7714327794708188457",
+      "collect_time": "2026-12-02 00:55:59",
+      "collect_time_us": 1796144159113198
+    },
+    {
+      "aweme_id": "7698302230536936296",
+      "desc": "…豆包你比我更希望我成才",
+      "duration": 0.0,
+      "author": "小李脑壳疼",
+      "create_time": 1792400664,
+      "url": "https://www.douyin.com/video/7698302230536936296",
+      "collect_time": "2026-12-02 00:10:37",
+      "collect_time_us": 1796141437702337
+    },
+    {
+      "aweme_id": "7713258388095798563",
+      "desc": "3个给AI下指令的思路，AI输出质量翻倍 #实用干货分享  #ai使用技巧  #ai使用  #ai提示词",
+      "duration": 116.517,
+      "author": "杨真好 | AI信息差",
+      "create_time": 1796130900,
+      "url": "https://www.douyin.com/video/7713258388095798563",
+      "collect_time": "2026-12-01 23:50:56",
+      "collect_time_us": 1796140256301966
+    },
+    {
+      "aweme_id": "7714151995015595386",
+      "desc": "#互联网大厂 #ai产品经理面试 #ai产品经理学习 #大模型产品经理 #aiagent",
+      "duration": 0.0,
+      "author": "AI产品手册",
+      "create_time": 1796090975,
+      "url": "https://www.douyin.com/video/7714151995015595386",
+      "collect_time": "2026-12-01 18:43:37",
+      "collect_time_us": 1796121817214545
+    },
+    {
+      "aweme_id": "7714116861651403363",
+      "desc": "初步整理架构已经成型了，大概就是图中。#AI#deepseek#大肥鱼#记忆海架构\n我的记忆海架构整体运行方式基本出来了，宏观/微观，因果逻辑，初始性格裁定方案基本都让AI写出来了，我感觉已经越来越近了，一起期待吧，一个属于自己性格而不是预设出来的性格AI",
+      "duration": 0.0,
+      "author": "晴京",
+      "create_time": 1796082794,
+      "url": "https://www.douyin.com/video/7714116861651403363",
+      "collect_time": "2026-12-01 11:06:34",
+      "collect_time_us": 1796094394275883
+    },
+    {
+      "aweme_id": "7713151267237311409",
+      "desc": "关于审计和防污染的探讨#大肥鱼 #长期记忆 #大模型 #DSH",
+      "duration": 0.0,
+      "author": "欧里彼得斯会爱上达贝罗吗",
+      "create_time": 1795857974,
+      "url": "https://www.douyin.com/video/7713151267237311409",
+      "collect_time": "2026-11-27 11:46:25",
+      "collect_time_us": 1795751185226123
+    },
+    {
+      "aweme_id": "7701486625998399689",
+      "desc": "老一辈不传的底层智慧，照做之后运势逆转! #民间老说法 #识人改运 #提升磁场 #老祖宗留下来的智慧 #静心修己",
+      "duration": 210.768,
+      "author": "波哥有话说",
+      "create_time": 1793142089,
+      "url": "https://www.douyin.com/video/7701486625998399689",
+      "collect_time": "2026-11-20 00:43:10",
+      "collect_time_us": 1795106590933558
+    },
+    {
+      "aweme_id": "7709275191071380041",
+      "desc": "5个小法子，这些年我百试百灵！ #民俗智慧 #老规矩 #旺运小技巧 #识人处世 #民间老话",
+      "duration": 90.001,
+      "author": "波哥有话说",
+      "create_time": 1794955506,
+      "url": "https://www.douyin.com/video/7709275191071380041",
+      "collect_time": "2026-11-20 00:40:00",
+      "collect_time_us": 1795106400052206
+    },
+    {
+      "aweme_id": "7709551152362179874",
+      "desc": "Nature报道的一个适合科研人的skill！ #科研 #人工智能  #skill  #论文  #研究生",
+      "duration": 47.601,
+      "author": "读论文的学长",
+      "create_time": 1795019766,
+      "url": "https://www.douyin.com/video/7709551152362179874",
+      "collect_time": "2026-11-19 11:30:45",
+      "collect_time_us": 1795059045534136
+    },
+    {
+      "aweme_id": "7706516400286846884",
+      "desc": "一次讲透11个主流Agent的工具系统！ #agent #agent开发 #harness #DecideX #观远数据 @观远数据",
+      "duration": 596.055,
+      "author": "向量思维",
+      "create_time": 1794313174,
+      "url": "https://www.douyin.com/video/7706516400286846884",
+      "collect_time": "2026-11-10 20:33:32",
+      "collect_time_us": 1794314012819027
+    },
+    {
+      "aweme_id": "7705854396852161855",
+      "desc": "从夯到拉锐评Qwen3.8 27B魔改模型：Qwen4抄作业 #抖音精选app征稿中 #AI模型#大模型测评#开源模型#Qwen",
+      "duration": 882.801,
+      "author": "AI 观模者",
+      "create_time": 1794159045,
+      "url": "https://www.douyin.com/video/7705854396852161855",
+      "collect_time": "2026-11-09 13:00:04",
+      "collect_time_us": 1794200404338441
+    },
+    {
+      "aweme_id": "7704982687148486779",
+      "desc": "每日水刊速递，今天讲的是：比MDPI还要快的S C I#涨知识 #期刊 #sci #论文发表 #研究生",
+      "duration": 14.049,
+      "author": "荔枝-论文指导",
+      "create_time": 1793956079,
+      "url": "https://www.douyin.com/video/7704982687148486779",
+      "collect_time": "2026-11-08 02:07:26",
+      "collect_time_us": 1794074846667109
+    },
+    {
+      "aweme_id": "7704866367892043620",
+      "desc": "免费用所有国产大模型 以及实现各种agent自由搭配！另外如何体验国产deepseek bot，平替grok bot？实现多agent协助！@Fei #deepseek#dsbot #grokbot #magpie #claudecode",
+      "duration": 431.542,
+      "author": "情报马（ai版）",
+      "create_time": 1793928997,
+      "url": "https://www.douyin.com/video/7704866367892043620",
+      "collect_time": "2026-11-07 18:01:40",
+      "collect_time_us": 1794045700044367
+    },
+    {
+      "aweme_id": "7705069533521792296",
+      "desc": "Ninfer+kvmem合体！！！ #ninfer\n此处不能发链，请移步隔壁同名up",
+      "duration": 610.617,
+      "author": "沈三殊",
+      "create_time": 1793976308,
+      "url": "https://www.douyin.com/video/7705069533521792296",
+      "collect_time": "2026-11-04 23:51:19",
+      "collect_time_us": 1793807479537861
+    },
+    {
+      "aweme_id": "7701284737956298673",
+      "desc": "本来打算自己通宵画，试了下AI直接躺平了。#课题申报 #技术路线图 #杰青 #博导 #科研绘图",
+      "duration": 0.0,
+      "author": "小s科研绘图",
+      "create_time": 1793095083,
+      "url": "https://www.douyin.com/video/7701284737956298673",
+      "collect_time": "2026-11-01 18:32:44",
+      "collect_time_us": 1793529164842942
+    },
+    {
+      "aweme_id": "7700613111380077497",
+      "desc": "科研党必备8类AI Skills。从文献检索、实验设计，到论文写作、数据分析和学术汇报，基本覆盖了研究生常见的科研任务。 \n📚 8 大分类： \n① 文献检索与综述：文献搜索、阅读、研究空白分析 \n② 实验设计与测试方法：实验方案、测试流程、误差分析 \n③ SCI 论文写作与审稿：学术写作、语言、模拟审稿 \n④ 科研数据分析与统计：数据清洗、统计检验、自动化分析 \n⑤ 科研绘图与可视化：论文图表、科研示意图、可视化设计 \n⑥ 学术 PPT：组会汇报、会议演示、PPT 制作 \n⑦ Word / PDF / LaTeX：论文排版、公式处理、文档转换 \n⑧ 科研编程与 AI 自动化：代码辅助、批量处理、Agent 工作流 \n#科研工具 #sci论文 #研究生 #chatgpt #学习干货",
+      "duration": 0.0,
+      "author": "Dr. Wendy",
+      "create_time": 1792938707,
+      "url": "https://www.douyin.com/video/7700613111380077497",
+      "collect_time": "2026-10-27 13:49:10",
+      "collect_time_us": 1793080150405414
+    },
+    {
+      "aweme_id": "7694660470522776832",
+      "desc": "全球装得最多的10个 AI Skils。全球装得最多的 10 个 AI Skills，第一名 380 万次\n不看 Star，看安装量：全世界装得最多的 10 个 AI Skills\n这次不看 Star，看大家实际都在装什么。 \n我扒了 skills.sh 的累计安装量榜，Top 10 长这样： \n【先找得到，再把需求问清楚】\n1. find-skills｜3.8M — 你要什么能力，它去生态里找出来并装上\n2. grill-me｜1.3M — 动手前先被它追着问一遍，把方案漏洞问出来\n3. grill-with-docs｜1.1M — 先读代码库和术语表，再按领域模型追问设计\n4. improve-codebase-architecture｜1.1M — 扫出浅模块和紧耦合，给\"深模块\"重构方案 \n【让 Agent 自己动手跑】\n5. agent-browser｜1.1M — 让 Agent 操作真实浏览器，跨命令保持会话不掉线\n6. tdd｜1.0M — 红-绿循环：先测行为再写实现，重构了测试也不用改\n7. setup-matt-pocock-skills｜969.7K — 给仓库配好 issue、标签和文档位置 \n【做完能交接，问题能分类】\n8. frontend-design｜966.8K — 逼 Agent 先定美学方向再写前端，拒绝 AI 味\n9. handoff｜949.1K — 把当前对话压成交接文档，换个 Agent 接着干\n10. triage｜913.5K — issue 按状态机分诊，还能生成 Agent 任务简报 \n第一名 380 万次，比第二名高出一大截。 \n但有几句话得说在前面：\n这是 All-Time 累计榜，新出的好 Skill 天然吃亏；\n前十里 6 个来自同一个作者 mattpocock，生态其实挺集中；\n安装量高，不等于适合你——先装一两个试，比全下回来强。 \n先收藏，需要哪个再装哪个。 \n#AI工具  #AISkills  #Agent  #AI编程  #GitHub",
+      "duration": 0.0,
+      "author": "PIVOT",
+      "create_time": 1791552758,
+      "url": "https://www.douyin.com/video/7694660470522776832",
+      "collect_time": "2026-10-27 13:48:07",
+      "collect_time_us": 1793080087839729
+    },
+    {
+      "aweme_id": "7700197339666992425",
+      "desc": "AI 编程助手续命神器，CLI省TOKEN就靠它 AI 写代码写着写着就变笨、失忆？很可能是上下文被工具输出塞满了。开源项目 context-mode 在 GitHub 上已经有 3 万多星，原理很简单：\n✅ 沙箱隔离：工具的原始输出不进上下文，315KB 压到 5.4KB，省掉约 98%\n✅ 会话记忆：改过的文件、任务、报错和你的决定都存进 SQLite，对话压缩后只检索相关的内容，接着上次继续干\n✅ 用代码思考：让 AI 写脚本处理数据，一个脚本顶十次工具调用\n✅ 支持 17 个平台：Claude Code、Codex、Cursor、Gemini CLI、Copilot 等\n🔗 GitHub：mksglu/context-mode\n👉 关注阳哥，持续分享好用的开源工具\n#开源项目  #GitHub  #AI编程  #上下文工程   #程序员日常",
+      "duration": 45.611,
+      "author": "重阳2077",
+      "create_time": 1792841910,
+      "url": "https://www.douyin.com/video/7700197339666992425",
+      "collect_time": "2026-10-24 11:31:59",
+      "collect_time_us": 1792812719843227
+    },
+    {
+      "aweme_id": "7699884563274730778",
+      "desc": "【103期】跟AI聊半天，它却理解错？这个Skill有点东西 明明想让 AI 做的是一回事，结果它理解成了另一回事？反复解释好几轮，还是得不到想要的结果。\nGitHub 上这个开源的 Prompt Master Skill，可以帮你梳理需求、补充限制条件，把模糊的想法整理成更清晰的提示词。\n有时候跟 AI 沟通，关键不是说得多，而是说得准。\n#豆包 #豆包工作  #AI工具  #提示词  #Skill",
+      "duration": 40.543,
+      "author": "诺离（主页）",
+      "create_time": 1792769093,
+      "url": "https://www.douyin.com/video/7699884563274730778",
+      "collect_time": "2026-10-24 10:57:06",
+      "collect_time_us": 1792810626743248
+    },
+    {
+      "aweme_id": "7699082262624636214",
+      "desc": "不是哥们儿，我怎么刚开机50内存没了？？？ #开源项目 #windows #热点 #抖音热点小助手 #干货分享",
+      "duration": 31.185,
+      "author": "不想写代码",
+      "create_time": 1792582285,
+      "url": "https://www.douyin.com/video/7699082262624636214",
+      "collect_time": "2026-10-23 00:14:35",
+      "collect_time_us": 1792685675871219
+    },
+    {
+      "aweme_id": "7699429972712213801",
+      "desc": "让AI学会偷懒🦥今天的GitHub全是Agent周边\n教AI少写代码的技能、Agent长期记忆与跨厂商交接、JSON 省95%token 的压缩层，还有代码库一键变知识图谱，全是能直接干活的开源项目。 #GitHub趋势日报 #开源项目 #AI编程 #程序员涨知识",
+      "duration": 0.0,
+      "author": "AI开源日报",
+      "create_time": 1792663242,
+      "url": "https://www.douyin.com/video/7699429972712213801",
+      "collect_time": "2026-10-21 21:19:27",
+      "collect_time_us": 1792588767386692
+    },
+    {
+      "aweme_id": "7687194128530165026",
+      "desc": "如何用ai登录验证漏洞？这期视频讲明白...... #网络安全 #挖漏洞 #计算机 #信息安全 #计算机网络",
+      "duration": 261.922,
+      "author": "网安b学长（不要相信其他人）",
+      "create_time": 1789814369,
+      "url": "https://www.douyin.com/video/7687194128530165026",
+      "collect_time": "2026-10-03 22:43:55",
+      "collect_time_us": 1791038635290671
+    },
+    {
+      "aweme_id": "7690513154215890185",
+      "desc": "AI漏洞挖掘如何做到一周收入2000+！ 一条视频全流程拆解，带你拿下第一笔漏洞赏金！#网络安全 #漏洞挖掘 #计算机 #AI #挖漏洞",
+      "duration": 954.25,
+      "author": "网安工程师-川叔",
+      "create_time": 1790587134,
+      "url": "https://www.douyin.com/video/7690513154215890185",
+      "collect_time": "2026-10-02 11:52:59",
+      "collect_time_us": 1790913179777209
+    },
+    {
+      "aweme_id": "7691268885172997391",
+      "desc": "你的代码有没有Bug？让AI直接帮你找出来 #热点 #ai #程序员 #干货分享",
+      "duration": 51.667,
+      "author": "蚂蚁奋斗了(直播版)",
+      "create_time": 1790770320,
+      "url": "https://www.douyin.com/video/7691268885172997391",
+      "collect_time": "2026-09-29 14:56:23",
+      "collect_time_us": 1790664983371346
+    },
+    {
+      "aweme_id": "7679781030638652723",
+      "desc": "离谱！电脑卡顿居然是因为这4 个监控开关？ #电脑知识 #电脑小知识 #Windows #win11#微软",
+      "duration": 48.8,
+      "author": "阿飞数码",
+      "create_time": 1788088368,
+      "url": "https://www.douyin.com/video/7679781030638652723",
+      "collect_time": "2026-09-26 19:38:58",
+      "collect_time_us": 1790422738960221
+    },
+    {
+      "aweme_id": "7676284491001859382",
+      "desc": "edge浏览器更新竟导致，电脑卡顿发热？ #edge #浏览器 #电脑知识 #电脑小知识 #windows",
+      "duration": 62.1,
+      "author": "宇浩玩数码",
+      "create_time": 1787274266,
+      "url": "https://www.douyin.com/video/7676284491001859382",
+      "collect_time": "2026-09-20 12:27:26",
+      "collect_time_us": 1789878446949369
+    },
+    {
+      "aweme_id": "7668907787153313060",
+      "desc": "你建的知识库，AI 为什么根本不会去翻？ 我的库一个多月长到 130 多页，翻它写它的都是 AI，我一次都没手动翻过。大部分人卡在同一步：资料塞进去了，AI 就是不动——因为差的不是资料，是最上面那层规则。 #AI  #AIAgent  #知识库  #效率工具  #codex",
+      "duration": 294.0,
+      "author": "一只桌子",
+      "create_time": 1785585600,
+      "url": "https://www.douyin.com/video/7668907787153313060",
+      "collect_time": "2026-09-19 23:47:41",
+      "collect_time_us": 1789832861038784
+    },
+    {
+      "aweme_id": "7683088784900066587",
+      "desc": "一个设置让你的电脑网络秒响应！告别网页加载慢、游戏卡顿延迟高 明明网络很快，为什么总是网页加载很慢、并且玩游戏也总是延迟高、卡顿掉帧？原因就是电脑时间服务器问题！一个设置让你的电脑响应超快！#电脑知识#电脑技巧#电脑优化#游戏闪退#电脑卡死",
+      "duration": 62.634,
+      "author": "赛博神医",
+      "create_time": 1788858512,
+      "url": "https://www.douyin.com/video/7683088784900066587",
+      "collect_time": "2026-09-08 23:41:08",
+      "collect_time_us": 1788882068123849
+    },
+    {
+      "aweme_id": "7683052470557330731",
+      "desc": "磁盘占用 100%？ 这几个坑设置立刻关#电脑小技巧 #WPS #edge浏览器 #内存",
+      "duration": 61.023,
+      "author": "nice讲攻防",
+      "create_time": 1788861600,
+      "url": "https://www.douyin.com/video/7683052470557330731",
+      "collect_time": "2026-09-02 01:30:40",
+      "collect_time_us": 1788283840769973
+    },
+    {
+      "aweme_id": "7680136308924091657",
+      "desc": "每天一个神级网站第29期： AI写代码最怕什么？\n不是不会写，而是越写越复杂，Token还一直往上涨。\n这个“马尾辫” Skill，主打一个思路：给代码做减法。\n能删的删，能简化的简化，让代码尽量保持清爽。#github #Token #Agent #Codex #AI工具测评",
+      "duration": 33.623,
+      "author": "AI小空",
+      "create_time": 1788171084,
+      "url": "https://www.douyin.com/video/7680136308924091657",
+      "collect_time": "2026-08-30 14:15:32",
+      "collect_time_us": 1788070532648697
+    },
+    {
+      "aweme_id": "7676052382836362515",
+      "desc": "电脑搜索服务居然这么占内存#办公技巧#电脑知识#知识科普",
+      "duration": 30.767,
+      "author": "菲菲办公技巧",
+      "create_time": 1787220224,
+      "url": "https://www.douyin.com/video/7676052382836362515",
+      "collect_time": "2026-08-27 20:59:22",
+      "collect_time_us": 1787835562585861
+    },
+    {
+      "aweme_id": "7677586557246672182",
+      "desc": "离谱！电脑这个图标，居然占用32g内存！ #内存 #电脑知识 #Windows #电脑小知识",
+      "duration": 50.3,
+      "author": "宇浩玩数码",
+      "create_time": 1787611200,
+      "url": "https://www.douyin.com/video/7677586557246672182",
+      "collect_time": "2026-08-25 01:45:42",
+      "collect_time_us": 1787593542812830
+    },
+    {
+      "aweme_id": "7677179364508716315",
+      "desc": "实用工具第35期：远控不限流\n#远程控制  #远程办公  #开源  #实用工具  #github",
+      "duration": 26.467,
+      "author": "小W玩AI",
+      "create_time": 1787482620,
+      "url": "https://www.douyin.com/video/7677179364508716315",
+      "collect_time": "2026-08-22 12:39:40",
+      "collect_time_us": 1787373580060253
+    },
+    {
+      "aweme_id": "7676519385569299738",
+      "desc": "VibeCoding大赏｜此地无银三百两。我做这个项目，是因为反复遇到一个很具体的问题：你越强调让 AI 别做什么，它越容易继续注意什么。\n比如我告诉 Agent 不要采用某个方案。它表面上照做了，最后却会在 commit、PR 或说明里写「未采用某方案」「没有实现某方案」。这个方案确实没做，但那条被否掉的内容还是进入了最终交付。\n就像让它做番茄炒蛋，并提醒它不要放东坡肉。菜端上来以后，标题却写着「番茄炒蛋（没有东坡肉）」。\n我把这个问题叫作「此地无银三百两」，后来做成了 No Negative Echo，一个面向 AI Agent 最终交付的 Skill。它会在提交前检查标题、文件名、代码注释、测试名、commit、PR 和交付说明，尽量让成品只描述最后真正采用的结果。\n开发这个 Skill 时，它自己也复现了。我只临时说了一句「不要生成 ZIP」，它却在之后的任务清单里反复写「不含 ZIP 历史」。一次临时纠正，就这样变成了长期的交付标签。\n难点也在这里：聊天中被否掉的临时方案可以省略，真实发生的删除、迁移、安全和兼容信息必须保留。为此我整理了 15 组正反例，检查会话残留有没有泄漏、该留下的事实有没有被误删。\n这也是一次很典型的 Vibe Coding：从一句吐槽开始，边用边改，开发过程反过来成了测试案例。AI 把想法快速推到第一版，我负责判断边界、补评测，最后把它做成了可以安装和复用的开源项目。\nNo Negative Echo 已经开源，采用 MIT License：\ngithub.com/LB623/no-negative-echo\n如果你也遇到过类似问题，欢迎拿真实案例来测。\n@抖音科技 \n#vibecoding大赏 #ai新星计划 #独立开发者 #vibecoding",
+      "duration": 0.0,
+      "author": "無念",
+      "create_time": 1787328956,
+      "url": "https://www.douyin.com/video/7676519385569299738",
+      "collect_time": "2026-08-19 13:09:29",
+      "collect_time_us": 1787116169886035
+    },
+    {
+      "aweme_id": "7675277511992025573",
+      "desc": "教学！小六壬寻失物篇。学会小六壬，寻物不用问！#玄学 #小六壬#拒绝封建迷信弘扬传统文化",
+      "duration": 0.0,
+      "author": "弯弯小河一孤帆",
+      "create_time": 1787039803,
+      "url": "https://www.douyin.com/video/7675277511992025573",
+      "collect_time": "2026-08-19 01:19:18",
+      "collect_time_us": 1787073558299091
+    },
+    {
+      "aweme_id": "7674231017741241642",
+      "desc": "你以为把所有软件都安装在D盘，你的C盘就不会爆满了吗？ 别太天真了，想要有个干净的C盘，你得这么做#程序员 #电脑知识 #清理C盘 #干货分享",
+      "duration": 24.103,
+      "author": "程序员吉吉",
+      "create_time": 1786796154,
+      "url": "https://www.douyin.com/video/7674231017741241642",
+      "collect_time": "2026-08-18 22:57:26",
+      "collect_time_us": 1787065046176154
+    },
+    {
+      "aweme_id": "7675160700125285642",
+      "desc": "win11内存小偷，直接占用16g内存！ Windows 内存「已缓存」很高是什么？为什么会影响游戏\n任务管理器→性能→内存里看到的已缓存，主要是系统文件缓存（Standby 内存，待机缓存），不是程序实实在在占用的内存。\n1、什么是已缓存 (Standby)\nWindows 会把空闲内存拿来做缓存：\n· 把你经常读的文件、游戏资源、纹理、模型、硬盘文件预读到内存里。下次打开直接从内存读取，速度远快于 SSD。\n· 这部分内存理论上可以随时释放给游戏使用。\n· 内存越大，Windows 就越倾向把更多空闲空间拿去做缓存，所以大内存机器 “已缓存” 看着会非常大。\n简单理解：内存闲着也是闲着，系统拿来当高速缓存；真需要的时候，应该立刻还给游戏。\n2、明明是缓存，为什么游戏卡顿、掉帧、闪退？\n正常情况 Standby 缓存会自动释放；但有 BUG 的时候释放不及时，就出现问题：\n \n1. 缓存不主动回收（经典 Windows11 问题） 游戏突然需要大量内存，\n2. 系统来不及把 Standby 缓存清空给游戏。\n \n \n· 现象：任务管理器看内存占用接近满，正在使用不算很高，但已缓存巨大；游戏报内存不足、闪退、贴图卡顿、帧率波动。\n· 本质：物理内存被缓存占住，游戏拿不到足够物理内存，被迫调用硬盘虚拟内存，就会巨卡。\n1. \n游戏本身内存需求暴涨 3A 游戏、三角洲、CS2 这类，加载贴图、场景瞬间要吃大量内存。如果 Standby 堆得很高，系统回收滞后，就直接挤压游戏内存。\n2. \n3. \n驱动 / 软件泄漏，Standby 内存疯狂涨 显卡驱动、部分后台软件、杀毒、采集软件会造成 Standby 内存泄漏，越用越大，不会自动降。开机几小时后已缓存直接十几 GB。 \n虚拟内存设置不合理 虚拟内存太小，当缓存占用不肯释放，游戏没地方 “周转”，直接报错闪退。 \n \n #windows #内存 #电脑知识 #电脑小知识 #win11",
+      "duration": 44.9,
+      "author": "宇浩玩数码",
+      "create_time": 1787012612,
+      "url": "https://www.douyin.com/video/7675160700125285642",
+      "collect_time": "2026-08-03 21:28:08",
+      "collect_time_us": 1785763688731259
+    },
+    {
+      "aweme_id": "7666460932369372593",
+      "desc": "杂占。眼跳、喷嚏、心惊、耳热、耳鸣、肉颤、面热同属民间触机杂占，仅作小事预兆参考，不能决定人生祸福。\n命理民俗仅供消遣参考，诸事顺遂终究依靠自身行事谨慎、积善修身#传统文化涨知识 #玉匣记 #杂占 #预测 #民间法师",
+      "duration": 0.0,
+      "author": "李奔馳.",
+      "create_time": 1784987034,
+      "url": "https://www.douyin.com/video/7666460932369372593",
+      "collect_time": "2026-07-27 06:51:34",
+      "collect_time_us": 1785106294342997
+    },
+    {
+      "aweme_id": "7666693451711768741",
+      "desc": "4款装机必备软件 #装机必备软件 #potplayer #sunwoo音频",
+      "duration": 55.914,
+      "author": "猴哥黑科技",
+      "create_time": 1785041172,
+      "url": "https://www.douyin.com/video/7666693451711768741",
+      "collect_time": "2026-07-25 12:27:03",
+      "collect_time_us": 1784953623904396
+    },
+    {
+      "aweme_id": "7665913947299564810",
+      "desc": "安全中心竟是游戏卡顿元凶？微软都承认了！关掉这2个进程秒解决 #电脑小白  #电脑小技巧  #电脑知识  #科普",
+      "duration": 40.752,
+      "author": "白帽森森",
+      "create_time": 1784859683,
+      "url": "https://www.douyin.com/video/7665913947299564810",
+      "collect_time": "2026-07-14 18:01:08",
+      "collect_time_us": 1784023268693305
+    },
+    {
+      "aweme_id": "7652512947508868979",
+      "desc": "Roboflow开源RF-DETR杀疯了，首个实时跑通COCO 60AP的Transformer模型，同尺寸精度速度双杀YOLO11，Apache2.0免费商用，边缘设备直接部署，CV开发者福音！\n#赛博吴同学 #AI  #目标检测 #计算机视觉 #YOLO",
+      "duration": 8.467,
+      "author": "赛博吴同学",
+      "create_time": 1781739515,
+      "url": "https://www.douyin.com/video/7652512947508868979",
+      "collect_time": "2026-07-06 00:20:28",
+      "collect_time_us": 1783268428928137
+    },
+    {
+      "aweme_id": "7658112770134641946",
+      "desc": "RAG:知识库的\"第一公里\"，开源王炸 文档解析 → 分块 → 向量化 → 检索 → 生成，第一步解析不准后面全错。Unlimited-OCR 直接吐 Markdown，标题层级、表格、跨页连贯性都比逐页拼的好一档，喂给切分+向量库少很多脏数据,5天上万星，百度终于硬气一回。本次视频花费token不少，大家享用吧。#RAG #每天学点AI #大模型应用 #抖音前沿科技首发计划 #vibecoding大赏",
+      "duration": 87.534,
+      "author": "AI小杨",
+      "create_time": 1783083000,
+      "url": "https://www.douyin.com/video/7658112770134641946",
+      "collect_time": "2026-07-03 17:55:31",
+      "collect_time_us": 1783072531310476
+    },
+    {
+      "aweme_id": "7640095489848905012",
+      "desc": "收费软件的平替，这个网站全搞定，完全免米，日常\n使用完全够。\n#AI工具测评#图片工具#视频工具#PDF工具#视频压缩",
+      "duration": 29.488,
+      "author": "高先生的Ai赋能",
+      "create_time": 1779262500,
+      "url": "https://www.douyin.com/video/7640095489848905012",
+      "collect_time": "2026-06-21 14:38:10",
+      "collect_time_us": 1782023890736005
+    },
+    {
+      "aweme_id": "7651428870456986932",
+      "desc": "这是我搭建的第一个Harness_Engineer：Taor #vibecoding大赏 前后共花了3天，打磨了很多遍，终于做出来了一个我认为比较满意的AI Agent，这是我的一个尝试，它很轻量，一万三千七百行 TypeScript，但它五脏俱全，12个包。框架我已经搭好了，来玩吧，打造一套属于你个人的AI Agent！\n适合人群：想快速搭建 AI Agent 的 TypeScript 开发者、需要多模型切换的生产团队、想学习 Agent 架构的学生或研究者。希望它可以帮到你。\n#AI   #Agent #AI初学者 #Harness_Engineer",
+      "duration": 907.567,
+      "author": "流浪z诗人",
+      "create_time": 1781487115,
+      "url": "https://www.douyin.com/video/7651428870456986932",
+      "collect_time": "2026-06-15 12:12:25",
+      "collect_time_us": 1781496745374082
+    },
+    {
+      "aweme_id": "7638944468858722018",
+      "desc": "这是一款可以让你免费白嫖各种ai大厂token的开源项目",
+      "duration": 30.1,
+      "author": "企鹅加德",
+      "create_time": 1778580358,
+      "url": "https://www.douyin.com/video/7638944468858722018",
+      "collect_time": "2026-05-04 10:25:57",
+      "collect_time_us": 1777861557903344
+    },
+    {
+      "aweme_id": "7631382428816379171",
+      "desc": "inter英特尔的CPU必开的设置，开启最大CPU性能 防止你的CPU偷懒，跟着教程开启CPU最大性能。#CPU #英特尔 #电脑小技巧 #电脑优化",
+      "duration": 115.4,
+      "author": "合肥搞机佬（检测、远程、电脑维修）",
+      "create_time": 1776819695,
+      "url": "https://www.douyin.com/video/7631382428816379171",
+      "collect_time": "2026-04-24 10:20:05",
+      "collect_time_us": 1776997205809177
+    },
+    {
+      "aweme_id": "7631824433639918902",
+      "desc": "还不会自己动手做软件？ 看完这条视频，想学的开发技能基本都覆盖了，看完轻松变身身边的编程大神。#开源 #github #Agent #网站推荐 #编程",
+      "duration": 22.5,
+      "author": "Tony讲实话",
+      "create_time": 1776946320,
+      "url": "https://www.douyin.com/video/7631824433639918902",
+      "collect_time": "2026-04-20 00:47:11",
+      "collect_time_us": 1776617231281263
+    },
+    {
+      "aweme_id": "7625939135701716264",
+      "desc": "刚开学的你就拒绝了学姐的办卡活动，可是没信号怎么办？ #网络安全 #计算机 #黑客 #程序员 #互联网",
+      "duration": 45.651,
+      "author": "权威蔣攻防",
+      "create_time": 1775552324,
+      "url": "https://www.douyin.com/video/7625939135701716264",
+      "collect_time": "2026-04-05 23:37:49",
+      "collect_time_us": 1775403469456861
+    },
+    {
+      "aweme_id": "7619333183319307626",
+      "desc": "新手必学的8种脉决#中医文化传承 #中医入门指南 #脉诊入门",
+      "duration": 0.0,
+      "author": "邹邹学中医",
+      "create_time": 1774014250,
+      "url": "https://www.douyin.com/video/7619333183319307626",
+      "collect_time": "2026-03-21 02:24:22",
+      "collect_time_us": 1774031062510402
+    },
+    {
+      "aweme_id": "7605574095992031141",
+      "desc": "一个不小心省了一套键鼠，工作效率从此大大提高#电脑小技巧#电脑知识#实用小技巧",
+      "duration": 41.168,
+      "author": "徐嵩爱分享",
+      "create_time": 1770810713,
+      "url": "https://www.douyin.com/video/7605574095992031141",
+      "collect_time": "2026-02-19 17:53:11",
+      "collect_time_us": 1771494791046895
+    },
+    {
+      "aweme_id": "7602483199734003941",
+      "desc": "win11系统优化设置。#windows11 #电脑技巧分享",
+      "duration": 0.0,
+      "author": "彩虹-远程修机",
+      "create_time": 1770091061,
+      "url": "https://www.douyin.com/video/7602483199734003941",
+      "collect_time": "2026-02-19 12:36:51",
+      "collect_time_us": 1771475811087300
+    },
+    {
+      "aweme_id": "7598506854147503217",
+      "desc": "今天来一期调系统视频，欢迎兄弟们一起再评论区补充！耐心看到最后，对你肯定有帮助！#cf#lol#三角洲行动 #电脑",
+      "duration": 175.134,
+      "author": "弟i歪（装机维修）",
+      "create_time": 1769165245,
+      "url": "https://www.douyin.com/video/7598506854147503217",
+      "collect_time": "2026-01-25 18:35:32",
+      "collect_time_us": 1769337332706932
+    },
+    {
+      "aweme_id": "7595889645364301066",
+      "desc": "关掉 Windows 这个设置，软件启动瞬间提速！ #电脑知识 #电脑小技巧 #系统优化",
+      "duration": 50.334,
+      "author": "科技前行者",
+      "create_time": 1768555887,
+      "url": "https://www.douyin.com/video/7595889645364301066",
+      "collect_time": "2026-01-24 09:34:46",
+      "collect_time_us": 1769218486882634
+    },
+    {
+      "aweme_id": "7596982008132160808",
+      "desc": "保姆级别系统优化教程，一个视频全部学会！ #系统优化 #系统延迟 #帧数优化 #AMD #INTEL",
+      "duration": 844.3,
+      "author": "博野哥装机（卖电脑 广州上门装机）",
+      "create_time": 1768817700,
+      "url": "https://www.douyin.com/video/7596982008132160808",
+      "collect_time": "2026-01-18 21:21:59",
+      "collect_time_us": 1768742519491869
+    },
+    {
+      "aweme_id": "7591456744853822843",
+      "desc": "夺天丹",
+      "duration": 0.0,
+      "author": "戒之盛",
+      "create_time": 1767523760,
+      "url": "https://www.douyin.com/video/7591456744853822843",
+      "collect_time": "2026-01-04 12:18:58",
+      "collect_time_us": 1767500338775041
+    },
+    {
+      "aweme_id": "7576466623617716217",
+      "desc": "电脑打游戏老卡，是不是没有开启正确的模式？#电脑知识 #游戏卡顿",
+      "duration": 49.413,
+      "author": "小爱讲Ai",
+      "create_time": 1764033606,
+      "url": "https://www.douyin.com/video/7576466623617716217",
+      "collect_time": "2025-12-31 01:56:27",
+      "collect_time_us": 1767117387183340
+    },
+    {
+      "aweme_id": "7584413949609757952",
+      "desc": "网络优化 #电脑知识 #电子华佗 #电脑优化",
+      "duration": 43.534,
+      "author": "电子华佗",
+      "create_time": 1765883997,
+      "url": "https://www.douyin.com/video/7584413949609757952",
+      "collect_time": "2025-12-18 08:17:57",
+      "collect_time_us": 1766017077164156
+    },
+    {
+      "aweme_id": "7580179905444378618",
+      "desc": "遇到你之前简直是cpu乱用#程序员 #小知识",
+      "duration": 44.374,
+      "author": "小爱讲Ai",
+      "create_time": 1764898177,
+      "url": "https://www.douyin.com/video/7580179905444378618",
+      "collect_time": "2025-12-05 10:46:03",
+      "collect_time_us": 1764902763032874
+    },
+    {
+      "aweme_id": "7579153173542227209",
+      "desc": "上热下寒，月卑胃虚——中和小饮料 #脾胃 #脾胃虚弱 #食疗小妙招 #养生茶 #古人的智慧",
+      "duration": 25.267,
+      "author": "小侯拾方",
+      "create_time": 1764750600,
+      "url": "https://www.douyin.com/video/7579153173542227209",
+      "collect_time": "2025-12-04 00:45:40",
+      "collect_time_us": 1764780340990036
+    },
+    {
+      "aweme_id": "7579215161253690097",
+      "desc": "师父直播笔记3。师父回答粉丝各种问题，能在这些问题里找到答案，我们发现，经络不通百病生，养生的前提也一定是忌口。#13点养生 #忌口 #知识分享 #古中医养生 #文子姐姐（近段没有直播，如果直播我会在粉丝群里通知大家，有需要师父方集的可以进主页粉丝群）",
+      "duration": 0.0,
+      "author": "66养生记",
+      "create_time": 1764673548,
+      "url": "https://www.douyin.com/video/7579215161253690097",
+      "collect_time": "2025-12-02 19:53:59",
+      "collect_time_us": 1764676439611719
+    },
+    {
+      "aweme_id": "7577341561899033081",
+      "desc": "让你快速找到顶级项目，玩转GitHub\n#编程 #程序员 #知识分享 #计算机 #编程入门",
+      "duration": 26.5,
+      "author": "哈基加德",
+      "create_time": 1764237316,
+      "url": "https://www.douyin.com/video/7577341561899033081",
+      "collect_time": "2025-11-30 02:04:06",
+      "collect_time_us": 1764439446671605
+    },
+    {
+      "aweme_id": "7573883788498319546",
+      "desc": "芹菜叶子花生米加两勺醋，两大特效！一，护肝解毒效果特加。二，高血压连喝十天正常，声明！如有私聊转帐红包等等，全是骗子。",
+      "duration": 19.434,
+      "author": "涅磐重生",
+      "create_time": 1763432244,
+      "url": "https://www.douyin.com/video/7573883788498319546",
+      "collect_time": "2025-11-25 00:19:25",
+      "collect_time_us": 1764001165237016
+    },
+    {
+      "aweme_id": "7570283765570866470",
+      "desc": "一个把科研写作和精美图表一锅端的网站 #paperxie#研究生#实用网站#网站分享",
+      "duration": 33.321,
+      "author": "科研网管",
+      "create_time": 1762594048,
+      "url": "https://www.douyin.com/video/7570283765570866470",
+      "collect_time": "2025-11-14 15:48:14",
+      "collect_time_us": 1763106494967150
+    },
+    {
+      "aweme_id": "7571392427467017498",
+      "desc": "一不小心成为分析实战大师\n#github #开源 #数据源 #编程 #代码",
+      "duration": 20.734,
+      "author": "一不小心说开源",
+      "create_time": 1762852178,
+      "url": "https://www.douyin.com/video/7571392427467017498",
+      "collect_time": "2025-11-14 15:23:00",
+      "collect_time_us": 1763104980195537
+    },
+    {
+      "aweme_id": "7569504332531917733",
+      "desc": "读博我有三不用，你是不是还在用？#研究生#科研工具#读博的日子#当代研究生精神状态#科研狗的日常",
+      "duration": 38.634,
+      "author": "耶业yeah（读博版）",
+      "create_time": 1762420320,
+      "url": "https://www.douyin.com/video/7569504332531917733",
+      "collect_time": "2025-11-08 10:50:15",
+      "collect_time_us": 1762570215706697
+    },
+    {
+      "aweme_id": "7569918567374720266",
+      "desc": "一不小心发现最全开源项目导航\n#开源 #GitHub #编程 #代码 #开源项目",
+      "duration": 17.334,
+      "author": "一不小心说开源",
+      "create_time": 1762509016,
+      "url": "https://www.douyin.com/video/7569918567374720266",
+      "collect_time": "2025-11-08 10:41:41",
+      "collect_time_us": 1762569701928283
+    },
+    {
+      "aweme_id": "7569542285851921714",
+      "desc": "直接让你实现PPT自由的神器！ #paperxie#研究生#科研工具#开题答辩ppt #答辩ppt #研究生",
+      "duration": 28.12,
+      "author": "科研网管",
+      "create_time": 1762421407,
+      "url": "https://www.douyin.com/video/7569542285851921714",
+      "collect_time": "2025-11-07 00:55:20",
+      "collect_time_us": 1762448120963932
+    },
+    {
+      "aweme_id": "7569541676738301211",
+      "desc": "一不小心成为AI自动化架构师\n#github #开源 #编程 #代码 #ai",
+      "duration": 18.867,
+      "author": "一不小心说开源",
+      "create_time": 1762421265,
+      "url": "https://www.douyin.com/video/7569541676738301211",
+      "collect_time": "2025-11-06 20:13:59",
+      "collect_time_us": 1762431239471857
+    },
+    {
+      "aweme_id": "7567310012067089673",
+      "desc": "又学废了🤓 #ai #论文 #辅导 #研究生 #毕业论文",
+      "duration": 8.08,
+      "author": "蒋学长讲学术",
+      "create_time": 1761901663,
+      "url": "https://www.douyin.com/video/7567310012067089673",
+      "collect_time": "2025-11-01 18:27:31",
+      "collect_time_us": 1761992851655348
+    },
+    {
+      "aweme_id": "7566570200053665039",
+      "desc": "我导亲自教我怎样选题哎！！ #论文 #论文写作 #论文选题 #大学生 @抖音小助手 @DOU+上热门",
+      "duration": 28.677,
+      "author": "导师说我菜",
+      "create_time": 1761729417,
+      "url": "https://www.douyin.com/video/7566570200053665039",
+      "collect_time": "2025-11-01 17:33:05",
+      "collect_time_us": 1761989585701343
+    },
+    {
+      "aweme_id": "7564933522671078675",
+      "desc": "经验分享（5）：Zotero安装以及实用插件安装 利用插件打造一个高效、完美的文献管理神器，助力高效科研#科研 #研究生 #科研神器#考研 #青年创作者成长计划",
+      "duration": 414.152,
+      "author": "小涛",
+      "create_time": 1761361200,
+      "url": "https://www.douyin.com/video/7564933522671078675",
+      "collect_time": "2025-10-28 09:46:21",
+      "collect_time_us": 1761615981513743
+    },
+    {
+      "aweme_id": "7556165906020306219",
+      "desc": "这个免费开源的下载软件，能让你电脑的下载速度直接起飞！ #电脑软件 #下载软件 #Windows #软件推荐 #宽带",
+      "duration": 25.451,
+      "author": "我是阿众",
+      "create_time": 1759306979,
+      "url": "https://www.douyin.com/video/7556165906020306219",
+      "collect_time": "2025-10-20 02:40:39",
+      "collect_time_us": 1760899239551322
+    },
+    {
+      "aweme_id": "7537300657993174308",
+      "desc": "之前是头西脚东，后来听了张老师直播，就把床调换了位置，调换了大概7、8个月了，确实睡眠踏实了，整个人的状态也越来越好了，因为楼房基本都是这样布局，要么就是脚西头东，但是农村家里基本是头北脚南…\n#睡眠#养生#古法养生",
+      "duration": 126.567,
+      "author": "李李呀",
+      "create_time": 1754914567,
+      "url": "https://www.douyin.com/video/7537300657993174308",
+      "collect_time": "2025-08-19 12:00:27",
+      "collect_time_us": 1755576027960494
+    },
+    {
+      "aweme_id": "7523224998299847970",
+      "desc": "身体好不好，看看你的舌象就知道！ #抖出健康知识宝藏 #医疗健康创作训练营",
+      "duration": 71.913,
+      "author": "中医主任郭洪波",
+      "create_time": 1751709600,
+      "url": "https://www.douyin.com/video/7523224998299847970",
+      "collect_time": "2025-08-17 22:37:25",
+      "collect_time_us": 1755441445799730
+    },
+    {
+      "aweme_id": "7534354126580403508",
+      "desc": "#中医 #健康科普 中医铁三角关系#抖音上热门",
+      "duration": 19.552,
+      "author": "往钱看👀",
+      "create_time": 1754228524,
+      "url": "https://www.douyin.com/video/7534354126580403508",
+      "collect_time": "2025-08-02 21:29:45",
+      "collect_time_us": 1754141385108405
+    },
+    {
+      "aweme_id": "7530303149867257114",
+      "desc": "五条指令让DeepSeek秒变“顶级黑客”！ #ai工具 #ai #涨知识 #deepseek #实用小技巧",
+      "duration": 14.442,
+      "author": "小法的工具库",
+      "create_time": 1753285332,
+      "url": "https://www.douyin.com/video/7530303149867257114",
+      "collect_time": "2025-07-28 16:08:23",
+      "collect_time_us": 1753690103768711
+    },
+    {
+      "aweme_id": "7529864338841095466",
+      "desc": "中医里的这个铁三角，把他放在枕头边，边睡边调理身体~#医学科普 #抖出健康知识宝藏 #失眠 #结节 #脾胃",
+      "duration": 36.572,
+      "author": "飞针谌博士",
+      "create_time": 1753190400,
+      "url": "https://www.douyin.com/video/7529864338841095466",
+      "collect_time": "2025-07-22 23:03:13",
+      "collect_time_us": 1753196593830743
+    },
+    {
+      "aweme_id": "7524263589000744252",
+      "desc": "今天这个网站有点厉害了，居然有10多万png图片资源..#网站 #png #设计师",
+      "duration": 24.707,
+      "author": "十万个冷料",
+      "create_time": 1751879137,
+      "url": "https://www.douyin.com/video/7524263589000744252",
+      "collect_time": "2025-07-08 07:32:04",
+      "collect_time_us": 1751931124457416
+    },
+    {
+      "aweme_id": "7514908414812851466",
+      "desc": "告别口气，做法简单，小朋友都会 告别口气，做法超级简单，小朋友都会#养生 #食疗 #口臭",
+      "duration": 36.3,
+      "author": "泊乐小孙",
+      "create_time": 1749700969,
+      "url": "https://www.douyin.com/video/7514908414812851466",
+      "collect_time": "2025-06-23 18:19:19",
+      "collect_time_us": 1750673959899057
+    },
+    {
+      "aweme_id": "7503424806193335609",
+      "desc": "原来评论区也有降AI重复率的高手👍👍🏻👍🏻 还有高手#deepseek #AI #chatgpt",
+      "duration": 8.939,
+      "author": "阿福AI实战家",
+      "create_time": 1747027232,
+      "url": "https://www.douyin.com/video/7503424806193335609",
+      "collect_time": "2025-06-10 15:10:11",
+      "collect_time_us": 1749539411742595
+    },
+    {
+      "aweme_id": "7494588532620594466",
+      "desc": "跟着学，开学在同门面前装个大的😎 #研究生 #研究生日常 #科研 #干货分享 #豆包app",
+      "duration": 34.016,
+      "author": "任意常数大于零(全网同名)",
+      "create_time": 1745110799,
+      "url": "https://www.douyin.com/video/7494588532620594466",
+      "collect_time": "2025-06-03 20:30:59",
+      "collect_time_us": 1748953859970083
+    },
+    {
+      "aweme_id": "7440038011124845878",
+      "desc": "",
+      "duration": 95.017,
+      "author": "逸—尘",
+      "create_time": 1732268846,
+      "url": "https://www.douyin.com/video/7440038011124845878",
+      "collect_time": "2024-11-13 01:01:08",
+      "collect_time_us": 1731430868482603
+    },
+    {
+      "aweme_id": "7363957967487651112",
+      "desc": "中科院推出的三大免费神器，请一定焊死在你的电脑上！ #中科院 #人工智能 #打工人 #学生党 #科技",
+      "duration": 54.636,
+      "author": "Ｃ鱼工具集",
+      "create_time": 1714555095,
+      "url": "https://www.douyin.com/video/7363957967487651112",
+      "collect_time": "2024-04-30 09:53:16",
+      "collect_time_us": 1714441996765426
+    },
+    {
+      "aweme_id": "7282218066916691258",
+      "desc": "收藏备用吧，大学里总要用的到！#简单电脑知识 #教程 #准大学生笔记本电脑推荐 #准大学生买什么笔记本电脑",
+      "duration": 0.0,
+      "author": "小枫学长",
+      "create_time": 1695523534,
+      "url": "https://www.douyin.com/video/7282218066916691258",
+      "collect_time": "2023-10-12 12:40:18",
+      "collect_time_us": 1697085618590543
+    }
+  ],
+  "_说明": "示例版：只保留本仓条目引用得到的那批；完整收藏总表不在公开仓里。"
+}

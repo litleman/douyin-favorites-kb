@@ -1,0 +1,628 @@
+# 画面逐帧 · 不是哥们儿，我怎么刚开机50内存没了？？？
+
+- 原链接：https://www.douyin.com/video/7699082262624636214
+- 有效画面：16 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- *纯干货分享，不存在站外引流
+- 你说的对
+
+## 00:02  `f_0002.jpg`
+
+- *纯干货分享，不存在站外引流
+- Win11Debloat Public
+- Sponsor
+- master
+- 2 Branches 39 Tags
+- Q Go to file
+- <> Code
+- Raphire fix ignore 0x80070002 uninstall erors in Windows 10(#835)√
+- a2d63c7.3 days ago556 Commits
+- .github
+- docs: add a security policy (#795)
+- last week
+- Assets
+- Move Config files to Config folder
+- 7 months ago
+- Config
+- Fix dutch translation
+- last week
+- Regfiles
+- chore: update Edge Al feature to also disable Copilot Chat bu.
+- last week
+- Schemas
+- feat: enhance hyperlink accessibility and automation properti.
+- last week
+- Scripts
+- fix:ignore 0x80070002 uninstallerrors in Windows 10 (#835)
+- 3 days ago
+- Tests
+- fix: ignore 0x80070002uninstall errors in Windows 10 (#835)
+- 3 days ago
+- gitignore
+- Refactor: Cleanup app removal,remove legacy app list gener..
+- 4 months ago
+- T9 1ICFNSF
+- com/RanhireAWin10
+- 6 vears ann
+- 组件历邮件地图
+
+## 00:04  `f_0003.jpg`
+
+- *纯干货分享，不存在站外引流
+- Win11Deb
+- 小组件、目历、邮件、地图
+- Phli
+- Sponsor
+- AN
+- 关气、纸牌、便笺、人脉
+- L5
+- ranches
+- <>Code
+- zd6sc/.3days ago
+- 556 Commits
+- 你的手机、
+- 提示和技巧、反
+- last week
+- 7 months ago
+- 馈中心、快
+- Fix dutch translation
+- last week
+- chore: update Edge Al feature to also disable Copilot Chat bu..
+- last week
+- Schemas
+- feat enhance hyperlink accessibility and automation properti.
+- last week
+- Scripts
+- fix: ignore 0x80070002 uninstall errors in Windows 10(#835)
+- 3 days ago
+- Tests
+- fix: ignore 0x80070002uninstall errors in Windows10 (#835)
+- 3 days ago
+- .gitignore
+- Refactor: Cleanup app removal, remove legacy app list gener..
+- 4months ago
+- 9 1ICFNSF
+- Ranhire/Win10
+- 6 vears ann
+- 你的机提示和技巧反馈
+
+## 00:06  `f_0004.jpg`
+
+- *纯干货分享，不存在站外引流
+- Win11Deb
+- 小组件、同历、邮件、地图
+- Phl
+- Sponsor
+- AN
+- 关气、纸牌、便笺、人脉
+- anches
+- <> Code
+- Nindows10
+- 7.3days ago
+- 556 Commits
+- 你的手机
+- 提示和技巧、反
+- last week
+- 7 months ago
+- 馈中心、
+- 快速助手、Xbox
+- last week
+- chore: update Eage Al feature to also disable Copilot Chat bu..
+- last week
+- Schemas
+- feat: enhance hyperlink accessibility and automation properti..
+- last week
+- 3D查看器、
+- 混合现实门户
+- indows 10 (#835)
+- 3 days ago
+- Tests
+- fix: ignore 0x80070002 uninstallerrors in Windows 10(#835)
+- 3 days ago
+- .gitignore
+- Refactor: Cleanup app removal, remove legacy app list gener..
+- 4 months ago
+- 9 1ICFNSF
+- Iaithuhcom/Ranhire/Win10
+- 6 vears ann
+- 你根本没用过
+
+## 00:07  `f_0005.jpg`
+
+- *纯干货分享，不存在站外引流
+- 理件、貝历、邮件、地图、
+- Win11DebloatPublic
+- Sponsor
+- (> Code
+- Raphire fix:ignore 0x80070002 uninstallerrors in Windows 10(#835)
+- a2d63c7.3 days ago
+- 556 Commits
+- 的手机、提示和志巧
+- last week
+- 中心、快速助X
+- 7 months ago
+- Config
+- last week
+- Fix dutch translation
+- chore:update Edge Al feature to also disable Copilot Chat bu..
+- last week
+- Regfiles
+- 3D
+- last week
+- Schemas
+- fix:ignore 0x80070002 uninstall errors in Windows 10(#835)
+- 3 days ago
+- Scripts
+- 3 days ago
+- Tests
+- fix:ignore 0x80070002uninstall errors inWindows 10(#835)
+- 记住这个项目
+- pp removal, remove legacy app list gener..
+- 4months ago
+- □gitignore
+
+## 00:08  `f_0006.jpg`
+
+- *纯干货分享，不存在站外引流
+- Win11Debloat.ps1
+- fixc: skip features that the running Windows build does not su...
+- 3 days ago
+- READMEaContributing
+- MIT license
+- Security
+- Win11Debloat
+- LATEST RELEASE
+- V2026.08.24
+- JOIN
+- THE DISCUSSION
+- DOCUMENTATION
+- Win11Debloat is a lightweight, easy to use PowerShell script that allows you to quickly declutter and customize your
+- Windows experience, no installation required! You can use it to remove pre-installed apps, disable telemetry, remove
+- intrusive interface elements and much more. No need to painstakingly go through all the settings yourself or remove
+- apps one by one. Win11Debloat makes the process quick and easy!
+- The script also includes many features that system administrators and power users will enjoy. Such as a powerful
+- command-line interface, support for Windows Audit mode and the ability to make changes to other Windows users.
+- You can also easily export & import your preferred settings, allowing you to quickly apply the same settings on all your
+- systems. Please refer to our wikifor more details.
+- WeT 1Dea
+- System Tweaks
+- Select wtech tweaka you wart to appty to your syitem. horer over settingo for more inturmetin
+- Select Defaut Settinga
+- Select Last Used Setting
+- Clear Selecthion
+- Privacy & Suggested Content im
+- Systemm
+- Start Menu & Search o
+- Dable emety, ackinggondah
+- ed agcomthe saet mn
+- Datie t   d oe i o
+- No Cargt
+- Duable Wimdoms iocatien savices  app ocaton accea
+- Dace Fe Ay Uce loen ckig
+- Dntin Sh
+- tagratien m fne sat nan
+- 它可以把那些你翻不到
+
+## 00:10  `f_0007.jpg`
+
+- *纯干货分享，
+- 不存在站外引流
+- 3daysago
+- README
+- 83Contributing
+- MIT license
+- Security
+- Win11Debloat
+- LATEST RELEASE
+- V2026.08.24
+- JOIN
+- THE DISCUSSION
+- DOCUMENTATION
+- Win11Debloat is a lig
+- hjweight, easy to use PowerShell script that allows you to quickly declutter and customize your
+- Windows experience, no installation required!You can use it to remove pre-installed apps, disable telemetry, remove
+- intrusive interface elements and much more. No need to painstakingly go through all the settings yourself or remove
+- apps one by one. Win11Debloat makes the process quick and easy!
+- The script also includes many features that system administrators and power users will enjoy. Such as a powerful
+- command-line interface, support for Windows Audit mode and the ability to make changes to other Windows users.
+- You can also easily export & import your preferred settings, allowing you to quickly apply the same settings on all your
+- systems. Please refer to our wiki for more details.
+- Win11Detblon
+- System Tweaks
+- Select wtich tweaks you want to apply to your system, hover over seting
+- Select Default Settings
+- Select Last Used Settings
+- 的Windows开关全扒出来
+- Privacy & Suggested Content m
+- Disabole telemety.
+
+## 00:14  `f_0008.jpg`
+
+- *纯干货分享，
+- 不存在站外引流
+- Win11Debloat
+- System Tweaks
+- Select which tweaks you want to apply to your system, hover over settings for more information
+- Select Default Settings
+- Select Last Used Settings
+- Clear Selection
+- Q Search setting
+- Privacy & Suggested Content m
+- System (m
+- Start Menu & Search (m
+- Disable telemetry, tracking & targeted ads
+- Disable Drag Thay for sharing & moving files
+- Ramove pinned apps from the start menu
+- Disable tips, tricks & suggested content throughout Windows
+- Use classic Windoms 10 content menu style
+- No Change
+- Disable Windons location services & app location access
+- Disable Enhance Pointer Precision (mouse acceleration)
+- Hide recommendied section in the start meno
+- Disable Find My Device location tracking
+- Disable Sticky Kmys keyboard shortcut (Sa shif0
+- Disable Phone Link integration in the start menu
+- Disable tips & trickes on the lock screen
+- Disable Storage Sense automatic disk cleanup
+- Disable Bing web search da Coplet integrotion in search
+- Disable Windons Spotlight for desktop
+- Disable fast start-up
+- Disable Microsont Store app suggestions in search
+- Disable ads,suggestions and nersfeed in Edge
+- Disable BitLocker autommatic device encryption
+- Disable Search Highights in the tasktar search box
+- Hide Microsoft 365 Copilot ads in Settings Home
+- Disable local Windows Search history
+- 8A1 n
+- Prevent getting upeiates as soon as theyre avalable
+- Taskbar (m
+- Disable Microsoft Copilot
+- Prevent automatic restarts after updates while signed in
+- Left taskbor alignment
+- Disable Windons Recall
+- Disable sharing downloaded updates with other PCs
+- Taskbar search style
+- Disable Chick To Do, Al teot &e image analysis
+- No Change
+- Prevent Al service from starting automatically
+- File Explorer (m
+- Disable Al features in Microsort Edge
+- Hide Task view/ button on the taskbar
+- Open Fie Explorer ta
+- Dicable Al features in Paint
+- Disable widgets on the taskbar & lock screen
+- No Change
+- Show End Task option in taskbar conteet menu
+- Disable Al features in Notepad
+- Show fle extensions for known fle types
+- Enable"Last Active Chick behavior for taskbar apps
+- Show hidden fles, folders and drives
+- Show taskbar apps on
+- Appearance ()
+- HideHome' from navigation pane
+- No Change
+- Enable dark theme for system and apps
+- Hide Calmn/ finm naicatinn man
+- Disable transparency effects
+- 删什么留什么
+- Combine taskbar buttons on the main displany
+- Hid
+- D i
+- No Chang
+- Back
+- Net
+
+## 00:16  `f_0009.jpg`
+
+- *纯干货分享，
+- 不存在站外引流
+- System Tweaks
+- Select which tweaks you want to apply to your system, hover over settings for more information
+- Select Default Settings
+- Select Last Used Settings
+- Clear Selection
+- Q. Search setting
+- Privacy & Suggested Content m
+- System (m)
+- Start Menu & Search (m
+- Disable telemetry, tracking & targeted ads
+- DisableDrag Tray for sharing &i moving fles
+- Remove pinned apps from the start menu
+- Disable tips, tricks & suggested content throughout Windows
+- Use classic Windows 10 context menu style
+- No Change
+- Disable Windows location services & app location access
+- Disable Enhance Pointer Precision (mouse acceleration)
+- Hide recommended section in the start menu
+- Disable Find My Device location tracking
+- Disable Stickey Keys keyboard shortcut (Sa shift)
+- Dicable Phone Link integration in the start menu
+- Disable tips & tricks on the lock screen
+- Disable Storage Sense automatic disk cleanup
+- Disable Bing web search & Copilot integration in search
+- Disable Windows Spotight for desktop
+- Disable fast start-up
+- Dicable Microsoft Store app suggestions in seanch
+- Disable ads, suggestions and newsfeed in Edge
+- Disable BitLocker automatic device encryption
+- Disable Search Highights in the taskbar search box
+- Hide Microsoft 365 Copilot ads in Settings Home
+- Disable local Windoms Search history
+- Windows Update (0
+- 多A1m
+- Prevent geting updates as soon as theyre availnble
+- Taskbar (m
+- Disable Microsoft Copilot
+- Prevent automatic restarts after updates while signed in
+- ef tasibar alignment
+- Disable Windows Recall
+- Disable sharing downlonded updates with other PCs
+- Taskbar cearch style
+- Disable Click ToDo.Al text&Limage analysis
+- No Change
+- Prevent Al service from starting mutomatically
+- File Explorer (m
+- Disable Al features in Microsoft Edge
+- Hide Task view button on the taskbar
+- Open Fle Explorer to
+- DisableA featurs inPaint
+- Dicable wdoets on the tatkbar  lock screen
+- No Change
+- Disable Al features in Notepad
+- ShowEnd Taskoption in taskbar contest menu
+- Show fle extensions for known file types
+- Enable Last Active Chick behavior for taskbar apps
+- Show hidden fies, folders and drives
+- Show taskbar opps on
+- Appearance (
+- Hide Home from nainatinn mane
+- No Change
+- Enable dork theme forsystem and apps
+- Hiede Gallery
+- 后台上报
+- Disable transparency effects
+- Combine taskbar buttons on the main displey
+- Hide cuplicat
+- No Change
+
+## 00:18  `f_0010.jpg`
+
+- *纯干货分享，
+- 不存在站外引流
+- Select which tweaks you want to apply to your system, hover over settings for more information
+- Select Default Settings
+- Select Last Used Settings
+- Clear Selection
+- QSearcth setting
+- System()
+- Start Menu& Search (
+- Disable telemetry, tracking & targeted ads
+- Disable"Drag Tray' for sharing & moving files
+- Remove pinned apps from the start menu
+- Disable tips, tricks & suggested content throughout Windows
+- Use classic Windows 10 context menu styde
+- No Change
+- Disable Windows location services & app location access
+- Disable Enhance Pointer Precision (mouse acceleration)
+- Hide recommended section in the start menu
+- Disable Find My Device location tracking
+- Disabie Sticky Keys keyboard shortcut (Sa shifto)
+- Disable Phone Link integration in the start menu
+- Disable tips & tricks on the lock screen
+- Disable Storage Sense automatic disk cleanup
+- Disable Bing web search &Copilet imtegration in search
+- Disable Windows Spotlight for desktop
+- Disable fast start-up
+- Disable Microsot Store app suggestions in search
+- Disable ads, suggestions and newsfeed in Edge
+- Disable BitLocker automatic device encryption
+- Disable Search Highights in the taskber senrch box
+- Hide Microsoft 365 Copilot ads in Settings Home
+- Disable local Windows Search history
+- Windows Update ()
+- A1(n
+- Prevent getting updotes as soon as theyre available
+- Taskbar
+- Disabie Microsoft Copilot
+- Prevent automatic restarts after updates while signed in
+- Left tasibaralignment
+- Disoble Windows Recall
+- Disable sharing downloaded updates with other PCs
+- Tackbar search style
+- Disable Click To Do. Al text & image analysis
+- No Change
+- Prevent Al service from starting automatically
+- File Explorer ()
+- HideTasik viewbutton onthe taskbar
+- Disable Al featunes in Microsoft Edge
+- Open Fle Explorer to
+- Dicable wdgets on the taskbar &e lock screen
+- Disable Al features in Paint
+- No Change
+- Shoe'End Taskoption in taskbar context menu
+- Disable Al festures in Notepad
+- Show file extensions for known file types
+- Enable "Last Active Clhick behavior for taskbar apps
+- Show hidden files, folders and drives
+- Show taskbar apps on
+- Appearance (7
+- 用不上的预装软件
+- No Change
+- Enable dark theme for system and apps
+- Dicahle transnarency effects
+- Combine tasktsat buttons on the main displey
+
+## 00:22  `f_0011.jpg`
+
+- *纯干货分享，
+- 不存在站外引流
+- README
+- Aa Contributing
+- MIT license
+- Security
+- Daale n biks t suggested content trughot Windo
+- Nio Crangt
+- Disable Windoms iocatian ervices  apo location access
+- Disable Erhance Pointar Pecsion (movse acoelerator)
+- Disabie Find My Devicr locaton trecking
+- Hese ecommended necton in me sat mena
+- Dssbir Sticiy Keyn kryboand shortout (Se shr)
+- Deatie Phane Linitegeton in the staet m
+- Disabie rgs  trics on the loc screen
+- Disabie Storage Seree automas dink cieanup
+- Diaaoie Windes Sponigha far destop
+- Daabie ias start-ep
+- Dinatie ing mrt search a Copiet intrgaton n seech
+- Duae Mc Sto a ugtion in ec
+- Disaie od uggetion and nemfeed in g
+- Dinabie Birtiockmr matomatc device encrypton
+- Hde Mcroaaht 3e Copiot os in Settinge Hor
+- Disatie Search Hehights in the tasktar search bor
+- Disatcie locaf Windows Search hitory
+- CWindows Update 0
+- A1m
+- Pvevent gmng updatrs  soon as theye wiatie
+- Taskbar (
+- Disabie Microsot Copiet
+- Prevent automasc restat aer ugdates wnie signed in
+- Lot taber aigomot
+- Diubie Windoes Rncal
+- Dsntir sherng tomnkoaded updates wrth ethe PCa
+- Ta c
+- Diabie Chck To Do. A tet  imagr antysir
+- Tio Chang
+- Prmrent Ai serice fon arting mtamaticaty
+- Flle Explorer ()
+- Disablin Al teatunts in Mieroser idge
+- Open Fi Erpiorr t
+- Diatie dl ferturet in Paint
+- Na Owng
+- Diuatie mdget on b tahha  och sceen
+- DabieA enturs m Nonepd
+- ShoEnd anopton in taribar cprtet henu
+- Show fhe enengions for kngan tle tpes
+- Erae Lat s C b or aber p
+- & Appearance (
+- Shan hidden Hes feiders and drives
+- Show tasktar ogps on
+- Inaie dak them for yoem and app
+- Wide Home trorn nnrigaton gane
+- Hide Caleny hom navigatian pane
+- Disable tanspuruncy effects
+- Conbine aa Duin on h mn ii
+- Hide duglieate renoatie drie enmies
+- 4Back
+- Net+
+- Did this script help you? Please consider buying me a cup of coffee to support my work
+- Support me on Ko-fi
+- Usage
+- Warning
+- Groat caro ant intn mabinn ciira th
+- ns finrtinnalin, h.t uce at voir
+- 最近还在更新
+
+## 00:24  `f_0012.jpg`
+
+- *纯干货分掌，不存在站外引流
+- Erable Last Actihe Click betavior for tasktar apps
+- Show taskbar apps on
+- DiableA feturs inPaint
+- Show fle ertensions for kinowm fle types
+- No Change
+- Disebie A/ features in Notepad
+- Show hidden fles foldees and drives
+- Hide Home' trom navigation pane
+- Combine tasikbsar buttons on the mmin display
+- Appearance (
+- HicdeGalley/ from nevigation pane
+- No Change
+- Next→
+- Enable dark theme for sytemand apps
+- Hide ouplicate removable drive entries
+- Disable transparency effect
+- ←-Back
+- Did this script help you? Please consider buying me a cup of coffee to support my work
+- Support me on Ko-fi
+- Usage
+- △ Warning
+- Great care went into making sure this script does not unintentionally break any Os functionality, but use at your
+- own risk! If you run into any issues, please report themhere.
+- Quick method
+- 改过的每项都能键还原
+
+## 00:25  `f_0013.jpg`
+
+- *纯干货分掌，不存在站外引流
+- te removable dinive entries
+- ← Back
+- Did this script help you? Please consider buying me a cup of coffee to support my work
+- Support me on Ko-fi
+- Usage
+- Warning
+- Great care went into making sure this script does not unintentionally break any Os functionality, but use at your
+- own risk! If you run into any issues, please report them here.
+- Quick method
+- Download & run the script automatically via PowerShell.
+- 1. Open PowerShell or Terminal.
+- 2.Copy and paste the command below.
+- nt-D~uarcholl.
+- 改过的每项都能键还原
+
+## 00:26  `f_0014.jpg`
+
+- *纯干货分享，”不存在站外引流
+- Usage
+- △ Warning
+- Great care went into making sure this script does not unintentionally break any Os functionality, but use at your
+- own risk! If you run into any issues, please report them here.
+- Quick method
+- Download & run the script automatically via PowerShell.
+- 1. Open PowerShell or Terminal.
+- 2.Copy and paste the command below into PowerShell:
+- &([scriptblock]::Create((irm "https://debloat.raphi.re/")))
+- 3. Wait for the script to automatically download and launch Win11Debloat.
+- 4.Carefully read through and follow the on-screen instructions.
+- This method supports command-line parameters to customize the behaviour of the script. Please click here for more
+- information.
+- 卸载的软件也能装回来
+
+## 00:28  `f_0015.jpg`
+
+- *纯干货分享，不存在站外引流
+- 3. Wait for the script to automatically download and launch Win11Debloat.
+- 4. Carefully read through and follow the on-screen instructions.
+- This method supports command-line parameters to customize the behaviour of the script. Please click here for more
+- information.
+- Traditional method
+- Manually download & run the script.
+- Advanced method
+- Manually download the script & run the script via PowerShell. Recommended for advanced users.
+- Features
+- Below is an overview of the key features and functionality offered by Win11Debloat.You can visit the the wiki for more
+- details.
+- ？Tip
+- 整个过程不到10分钟
+- All of the changes made by Win11Debloat c.
+- f the apps can be reinstalled
+
+## 00:30  `f_0016.jpg`
+
+- *纯干货分享”不荐在站外引流
+- Manua
+- Features
+- Below is an overview of the key features and functionality offered by Win11Debloat. You can visit the the wiki for more
+- details.
+- ？Tip
+- All of the changes made by Win11Debloat can easily be reverted and almost all of the apps can be reinstalled
+- through the Microsoft Store. You can visit the wiki for more information on reverting changes.
+- App Removal
+- • Remove a wide variety of preinstalled apps. Click here for more info.
+- Privacy & Suggested Content
+- • Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
+- • Disable tips, tricks, suggestions & ads across Windows, the lock screen and Microsoft Edge.
+- • Disable Windows location services, app location access and Find My Device location tracking.
+- •Hide Microsoft 365 ads on the Settinas'Home'paae, or hide the'Home'paqe entirely.
+- 去和10%的内存占用说去吧
+- Al Features

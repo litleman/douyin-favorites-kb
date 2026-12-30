@@ -1,0 +1,501 @@
+# 画面逐帧 · 【103期】跟AI聊半天，它却理解错？这个Skill有点东西 明明想让 AI 做的是一回事，结果它理解成了另一回事？反复
+
+- 原链接：https://www.douyin.com/video/7699884563274730778
+- 有效画面：13 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- 痛点描述
+- 项介绍
+- Skill演示
+- 获取方式
+- 豆包
+- 新工作任务
+- 新对话
+- 定时任务
+- 8插件·技能·伙伴
+- 云盘
+- 有什么我能帮你的吗？
+- 手机运控电脑
+- API服务
+- 对话
+- 工作
+- 88更多
+- 十创建新项目
+- 最近
+- 早穗社区面包店Logo设计流程
+- 安装logo-design技能
+- 部器CleanYourTV（小来MiTV4
+- 部器CleanYourTV(小来MiTV4
+- 硕土论文选题评估
+- 帮我从GitHub官方项目nidhinjs/prompt-master安装PromptMasterSkil到技
+- 获取Supervisor-Skils科研技能及
+- 能中
+- nuoli)
+- 对话）
+- 图像生成帮我写作音乐生成88更多
+- 快速）
+- 体宝要客
+
+## 00:04  `f_0002.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 5PROMPT/LAB
+- 你要达的vsAI理解的
+- 02/理解偏差
+- 同一句话，完全不同的理解
+- 你真正想要的是
+- 自然一点
+- 像朋友聊天
+- 轻松·真诚·不生硬
+- PROMPTMASTER/规绩开新材·活情示
+- 它理解的却是另一回事
+
+## 00:06  `f_0003.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 5PROMPT/LAB
+- *AI对活效果示意
+- 03/个例子
+- 想改得自然，结果越改越正式
+- AI对话·效果示意
+- PROMPTMASTER/视开场策材·西为情境示想
+- 想让它把句话改的然点
+
+## 00:14  `f_0004.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- nidhins/prompt-master-
+- Q. Type to search
+- <>code Issues 16
+- Pul requests 12AgentsActions Projects Security and quality Insights
+- prompt-master Put
+- ☆Star 14.9k
+- Star History
+- Pmain*
+- P1Branch
+- 12x
+- idhinjo/prompt-master
+- I that writes the accurate
+- niahinjs chore merge PR
+- ny Al tool.Zero tokens
+- 10k
+- sted. Full context and
+- rederences
+- ntion
+- UCENSE
+- 8k
+- daude-skils
+- README.md
+- sering
+- SILL.md
+- 6k
+- README
+- MIT license
+- 4k
+- 2x
+- 1g
+- 3Ty
+- April
+- rlay
+- June
+- July
+- August
+- 5eptember
+- October
+- Date
+- 10
+- Git Hub上这个上万star的Prompt
+- Master就是
+
+## 00:16  `f_0005.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- nidhins/ prompt-master
+- Q. Type  to search
+- ①n日
+- > Code Issues 16I Pull requests 12 AgentsActions Projects  Security and qualityl Insights
+- prompt-master
+- Public
+- Watch 188
+- Y Fok 1e
+- ☆ Star 14.9k
+- Pmain
+- P1Branch0Tags
+- Q. Go to file
+- <> Code
+- About
+- A Claude skillthat writes the accurate
+- nidhinjs chore: merge PR with GPT-6 routing and TemplateNaddions
+- 4963a72 yesterday66 Commits
+- prompts for any Al tool. Zero tokens
+- or credfits wasted. Full context and
+- rederences
+- docs: remove redundant Template N sources
+- 2 days ago
+- memory retention
+- UCENSE
+- Initial commit
+- 7months ago
+- caude-ai
+- daude-skis
+- README.md
+- docs(openai: add GPT-6 model guidance alongside GPT-
+- 2duys ago
+- prompt-engineering
+- Readme
+- SXuL.md
+- docs: condense OpenAl model routing guidance
+- 2 days ago
+- MIT license
+- Activity
+- README
+- MIT license
+- ☆14.9k stars
+- 188 watching
+- ?1.7k forks
+- Report repository
+- Contributors 10
+- 专门帮你优化提示词的开源skill
+
+## 00:18  `f_0006.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 豆包
+- 新工作任务
+- 新对话
+- 定时任务
+- 8插件·技能·伙伴
+- 云盘
+- 今天有什么工作要处理？
+- 手机遥控电脑
+- API服务
+- 对话
+- 工作
+- 88更多
+- 项目
+- 十创建新项目
+- 最近
+- 电影感海边黄婚人像生成
+- 复刻氛围图片
+- 安装Prompt Master Skill
+- 早穗社区面包店Logo设计流程
+- 安装logo-design技能
+- 部图CleanYourTV（小来MiTV4
+- PromptMaster我想复刻这个图片的氛国感
+- CloanVorTV(hMiTVΔ
+- □本地电脑）
+- 项目
+- 按需确认
+- 8技能）
+- 动高）
+- nuoli)
+- 你只需要说出大概想法
+
+## 00:20  `f_0007.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 豆包
+- ①e
+- 复刻图片氛围膝）
+- A生或可期有误请实
+- 新工作任务
+- 已处理21秒
+- 新对话
+- 定时任务
+- 确认生图工具及复刻要求
+- 8插件·技能·伙伴
+- 我先确认两个关键点，好把提示词写到对应工具的格式里。
+- 云盘
+- ①正在询问用户
+- 手机遥控电脑
+- API服务
+- 88更多
+- 你打算把这条提示词用在哪个生图工具里?（不同工具的语法和参数格式不
+- <1/2>×
+- 项目
+- 豆包/即梦Seedream
+- 十创建新项目
+- 中文业然酒售面达，可直液所市张参专图做原国刻
+- 最近
+- Midjoumey
+- 复刻图片氨围账
+- 特认
+- 退号分关词+artyleraw等数
+- 电影感海边黄昏人像生成
+- StableDiffusion/ComfyUI
+- 权重结号道法+按立类向挥示同
+- 复刻氛围图片
+- 安装Prompt MasterSkill
+- 其他工具
+- 如DALLE3，Flux可里Runway，我按通用取文述来可
+- 早社区面包店Logo设计流程
+- 安装logo-design技能
+- 自定义描述..
+- CloanVorTV(h*MiT△
+- nuoli)
+- 它就会帮你梳理具体需求限制条件
+
+## 00:22  `f_0008.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 豆包
+- ①C
+- 复刻图片氛围睡）
+- A生或可期列误请实
+- 新工作任务
+- 新对话
+- 定时任务
+- 8插件·技能·伙伴
+- 云盘
+- 手机遥控电脑
+- API服务
+- Prompt Master我想复刻这个图片的氛围感
+- 88更多
+- 项目
+- 已处理30秒
+- 十创建新项目
+- 最近
+- ①确认生图工具及复刻要求
+- 复刻图片氨围感
+- 我先确认两个关键点，好把提示词写到对应工具的格式里。
+- 电影感海边黄昏人像生成
+- 复刻氛围图片
+- 安装Prompt MasterSkill
+- 早穆社区面包店Logo设计流程
+- 安装logo-design技能
+- 发满息或创建任务../使用技能添加资料
+- CloanVorTV(hMiTVA
+- nuoli)
+- □本地电脑）
+- 项目）
+- 按需确认
+- 8技能
+- 自动高）
+- 必要时还会反问你个问题
+
+## 00:28  `f_0009.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 豆包
+- ①C
+- 复刻图片氛围膝）
+- AI生或可有误请状实
+- 新工作任务
+- 提示词里的方括号占位符替换成你想要的人物即可。
+- 新对话
+- 定时任务
+- plaintext
+- 8插件·技能·伙伴
+- 电影感黄昏毒边人像摄影，警考上传图片的光影飘国与量银色调
+- 云盘
+- 【场景】日落时分的空旷海，夕阳低硬在右侧海平面上，每面泛着细碎波浪，星润的沙道倒映出一
+- 手机遥控电脑
+- 【人物】[人物外院与穿摇，例如：年轻女性，米色然松针织衫，长发]，【烫态，例加：侧身站立，
+- API服务
+- 【光线】夕阳从人物制后方打未，在发丝边、耳转和线勾出一圈清的全色轮光：人彻正面费
+- 88更多
+- 【色调】蓝橙对比的电影感调色，天空由上方深蓝新变到地平线植全色，低治和，赔部沉稳，高光通
+- 项目
+- 【构图】丰身适景，人物位于画面右例三分线，50m大光圈人像镜头，背景海面与天空浅景深虚化
+- 十创建新项目
+- 最近
+- 【情绪】安静、福独、温柔、昭带忧郁，氯国壳制不浓烈。不要出现文字、水印、1ogo，不要卡通或
+- 复刻图片氛围
+- 电影感海边黄昏人像生成
+- @Tarqet：豆包/即梦Seedream1
+- 把原图的[侧后金色轮廓光+冷蓝环境补光+
+- 蓝橙渐变天空+湿沙反光」四个氛围核心单独拆出锁定，人物部分留占位符，换主体时氛
+- 复刻氛围图片
+- 围不会路偏。
+- 安装PromptMasterSkill
+- 微调建议：想要更冷更忧郁就把[暖金]换
+- 早穆社区面包店Logo设计流程
+- [淡金、夕阳微弱]；想要更浓烈就加强
+- 安装logo-design技能
+- 发满息或创建任务../使用技能添加资料
+- CloanVorTV(hMiTVA
+- nuoli)
+- □本地电脑）
+- 项目）
+- 按需确认
+- 8技能
+- 自动高）
+- 体验名
+- 还是使用其他AI工具
+
+## 00:30  `f_0010.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 豆包
+- 新工作任务
+- 新对话
+- 定时任务
+- 8插件·技能·伙伴
+- 云盘
+- 有什么我能帮你的吗？
+- 手机遥控电脑
+- API服务
+- 对话
+- 工作
+- 88更多
+- 项目
+- 十创建新项目
+- 据近
+- 对话
+- 早穗社区面包店Logo设计流程
+- 日工作·本地电脑
+- 安装logo-design技
+- 工作任务·LAPTOP-UKRJ9VDF
+- 部器CleanYourTV（小米MiTV4
+- 部署CleanYourTV（小米MiTV 4
+- 工作任务NUOU
+- 硕士论文选题评估
+- 工作任务·NUOU
+- 帮我从
+- t-master安装PromptMasterSkill到技
+- 获取Supervisor-Skils科研技能及
+- 能中
+- 工作任务·云电脑
+- nuoli)
+- 对话)
+- 图像生成帮我写作音乐生成88更多
+- 快速）
+- 体验表名
+- 把我准备好的这段
+
+## 00:32  `f_0011.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 帮我从GitHub方项目nidhinjs/prompt-master安装PromptMasterSkill到技
+- 能及
+- 能中
+- □本地电脑）
+- 项目）
+- 按需确认）
+- 8技能
+- 自动高）
+- 让它帮你从GitHub导入这套skill
+
+## 00:36  `f_0012.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 豆包
+- ①C
+- 安装Prompt Master Skill)
+- A生或可能有误请实
+- 新工作任务
+- Code/Midjourney等工具写/改/优化提示词时，它会自动按目标工具输出可直接粘贴
+- 新对话
+- 的精炼提示词。
+- 定时任务
+- 今天22:19
+- 8插件·技能·伙伴
+- 云盘
+- 手机遥控电脑
+- API服务
+- 71
+- 88更多
+- 项目
+- 十创建新项目
+- 最近
+- PromptMaster我要复刻这张照片
+- 安装Prompt Master Skill
+- 早穗社区面包店logo设计流程
+- 安装logo-design技能
+- 部器CleanYourTV（小米MiTV4）
+- 部CleanYourTV（小米MiTV4
+- 硕士论文选题评估
+- 发满息或创建任务/使用技能@添加资料
+- Snarvicor.SVille利研结
+- nuoli)
+- □本地电脑）
+- 项目
+- 按需确认）
+- 8技能
+- 自动高）
+- 体验表客
+- 以后有什么想法
+
+## 00:37  `f_0013.jpg`
+
+- 痛点描述
+- 项目介绍
+- Skill演示
+- 获取方式
+- 豆包
+- ①C
+- 安装PromptMasterSkill）
+- A生成可有误谢实
+- 新工作任务
+- 已处理1分59秒
+- 新对话
+- 定时任务
+- 我先读取SKILL.md和这张照片，理解内容后再帮你写复刻提示词。
+- 8插件·技能·伙伴
+- 确定适配图片比例
+- 云盘
+- 已确认目标工具为豆包生图（Seedream），按技能要求，我先读取对应的模板文件，再
+- 手机遥控电脑
+- 输出复刻提示词。
+- API服务
+- ①已读取 promptmaster 技能中的<用户目录路径，已脱敏> Data\Defa..
+- 88更多
+- 模板已确认。这张图是[中式石塔+撕纸做旧边框+园林氛围]的竖版海报，按
+- 项目
+- Seedream的路线（艺术风格前置+氛围描述+负面提示词）输出复刻提示词如下。
+- 十创建新项目
+- 复刻提示词(豆包生图/Seedream)
+- 量近
+- 安装Prompt Master Skill
+- plaintext
+- 早穗社区面包店Logo设计流程
+- 贯古做旧的中式园林海报风格，画面外框为不规则的著纸边综艺术效果，纸张带有复古做旧纹理和岁
+- 安装logo-design技能
+- 部器CleanYourTV（小米MiTV4)
+- 负面提示调：模期、低质量、水印、签名、文字、变形、多余结构、现代建筑、人物、电线杆
+- 部器CleanYourTV（小米MiTV4
+- Taraet：百包牛图（Seedreamì.笛略：把叁考图拆成[斷纸础H边框→万塔主
+- 硕士论文选题评估
+- 发满息或创建任务./使用技能@添加资料
+- nuoli)
+- □本地电脑）
+- 项目）
+- 按需确认
+- 8技能）
+- 自动高）
+- 体验要名
+- 直接告诉它

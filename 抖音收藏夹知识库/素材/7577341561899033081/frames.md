@@ -1,0 +1,429 @@
+# 画面逐帧 · 让你快速找到顶级项目，玩转GitHub
+
+- 原链接：https://www.douyin.com/video/7577341561899033081
+- 有效画面：13 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- 418kUpdated 4days
+- github.cor
+- sindresort
+- View topic
+- awesomeWM/awe
+- 教你
+- ☆star
+- awesome window manag
+- oingG|GiHuo-Chinese-Top-Charts
+- 118.4k
+- ☆Star 104%
+- Ra
+- xofg
+- 6.7k
+- Updat
+- Lua
+- 寻觅
+- 软件
+- Sponsorope
+- depend on
+- nuxt/awesome
+- Sponsor
+- Contributors ar
+- Acurated list of awesom
+- open source be
+- Paeknges
+- and recognition
+- tutorial
+- 顶级项目
+- Explore sponso
+- 5.4k.
+- Updatedan9月1
+- 当1
+- PraTip!
+- Press
+- again and adjust y
+- vinta/awesome-p
+- Sponsor
+- An opinionated list ofaw
+
+## 00:02  `f_0002.jpg`
+
+- 你直接给我打开GitHub
+
+## 00:04  `f_0003.jpg`
+
+- Solutions  Resources  Open Source  Enterprise  Pricing
+- Search or jump to...
+- Sign in
+- Sign up
+- 22
+- BCOPILOT:CHAT
+- game.ts×
+- #characters.module.cssX
+- bonus-level.tsX
+- else if (downKey.isDown){
+- 16
+- // Player 1 contro1s
+- player.setvelocityy(2e0);
+- 77
+- if(this.cursors.left.isDown){
+- else {
+- 78
+- this.player1.setVelocityx(-2ea);
+- player.setvelocityY(e);
+- 79
+- }else if (this.cursors.right.isDown){
+- 80
+- this.player1.setvelocityx(2oe);
+- 81
+- }else{
+- 82
+- this.player1.setvelocityx(e);
+- Update method refactored to use the reusable function
+- 83
+- ate(){
+- 84
+- / Player 1 controls
+- 85
+- if (this.cursors.up.isDown){
+- pdatePlayerVelocity(this.player1,this.cursors.left,t
+- 86
+- this.player1.setvelocityY(-200);
+- 87
+- }else if (this.cursors.down.isDown) {
+- Player 2 controls
+- 88
+- this.player1.setVelocityY(200);
+- pdatePlayerVelocity(this.player2,this.aKey,this.dkey
+- 89
+- }else{
+- 90
+- this.playerl.setvelocityY(e);
+- 91
+- 92
+- nation
+- 93
+- // Player 2 controls
+- 94
+- if (this.akey.isDown){
+- usable Function: updatePlayerVelocity handles the logic
+- 95
+- this.player2.setVelocityx(-200);
+- setting the velocity based on key presses.
+- 96
+- }else if (this.dKey.isDown){
+- rameters: The function takes the player object and the
+- 97
+- 点击输入框
+- (200);
+- responding control keys as parameters.
+- 98
+- 99
+- factored update Method:The update method now calls
+- datePlayerVelocity for both playerl and player2
+- 100
+- 103
+- ssing the appropriate keys.
+- 102
+- if (this.wKey.isDown){
+- 103
+- this.player2.setVelocityY(-200);
+
+## 00:06  `f_0004.jpg`
+
+- Open
+- Sou
+- Solutions
+- Resources
+- Platform
+- 30results (209ms)
+- Filter by
+- GrowingGit/Gitl
+- Code
+- GitHub中文排行榜，
+- 30
+- 高效学习。
+- 各取所需，
+- Repositories
+- 104k
+- Up
+- 422
+- Java
+- Issues
+- 然后点击这个并进入
+- Pull requi
+- 52
+- ChHsiching/GitH
+- Discussions
+
+## 00:07  `f_0005.jpg`
+
+- riauiuiill
+- riiuIiy
+- GrowingGit|GitHub-Chinese-Top-Charts
+- Public
+- <>Code
+- Issues
+- 179
+- 8Pullrequests
+- Actions
+- 田Projects
+- Security
+- 匹Insights
+- master
+- F1Branch  0Tags
+- Go to file
+- GrowingGit data update
+- 0403f53·last year
+- content
+- data update
+- .gitignore
+- add.gitignore
+- LICENSE.md
+- 这是一个中文项目排行榜
+- README.md
+- data update
+
+## 00:10  `f_0006.jpg`
+
+- ↓--进阶之路--↓
+- 中项目已通关？通往更阔世界的路：
+- GitHub英文
+- ↓--内容目录--↓
+- 中文总榜
+- 仲文增速榜
+- 软件类
+- 资料类
+- 软件类
+- 资料类
+- lLanguage
+- All Language
+- avaScript
+- JavaScript
+- 包含怠榜，
+- 增速榜
+- 新秀榜
+- Java
+
+## 00:12  `f_0007.jpg`
+
+- ↓-内容目录--↓
+- 中文总榜
+- 中文增速榜
+- 软件类
+- 资料类
+- 中文新秀榜
+- 软件类
+- 资料类
+- All Language
+- 软件类
+- 资料类
+- All Language
+- JavaScript
+- Java
+- Python
+- Go
+- TypeScript
+- Vue
+- PHP
+- HTML
+- PHP
+- HTML
+- PHP
+- HTML
+- 而且涵盖7所有语言
+- Swift
+- HTM
+- HTML
+- Kotlin
+- Swift
+- Kotlin
+- Swift
+- Kotlin
+
+## 00:15  `f_0008.jpg`
+
+- GrowingGit data update
+- Raw
+- Code Blame
+- 216 lines(211 loc)·47.4 KB
+- Preview
+- 返回目录·问题反馈
+- 中文总榜>软件类>Java
+- 数据更新：2024-10-12/温馨提示：中文项目泛指「文档母语为中文」OR「含有中翻译」的项目，通常在项目的「readme/wiki/官网」可以找到
+- Repository
+- Description
+- mal项目是一套电商系统，包括前台商城系统及后台管理系统，基于
+- SpringBoot+MyBatis实现，采用Docker容器化部署。前台商城系统
+- 包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流
+- macrozheng/mall
+- 程、会员中心、客户服务、帮助中心等模块。后台管理系统包含商
+- 品管理、订单管理、会员管理，保销管理、运营管理、内容管理、统
+- 就拿java项自榜举例
+- 置等模块。
+- Ctirlina.TaoleICtirlina DDE
+- #1 Locally hosted web application that all
+
+## 00:18  `f_0009.jpg`
+
+- BRVAH:Powerful and flexible RecyclerAdapter
+- 24
+- CymChad/BaseRecyclerViewAdapterHelper
+- APM, Application Performance Monitoring System
+- 25
+- apache/skywalking
+- A powerful flow control component enabling reliability, resilience
+- andmonitoring formicroservices.(面向云原生微服务的高可用流控
+- 26
+- alibaba/Sentinel
+- 防护组件）
+- eladmin jpa版本：项目基于Spring Boot 2.6.4、Jpa、Spring
+- Security、Redis、Vue的前后端分离的后台管理系统，项目采用分模
+- elunez/eladmin
+- 块开发方式，权限控制采用RBAC，支持数据字典与数据权限管
+- 理，支持一键生成前后端代码，支持动态路由
+- 视频播放器（IJKplayer、ExoPlayer、MediaPlayer），HTTPS，16k
+- page size，支持弹幕，外挂字幕，支持滤镜、水印、gif截图，片头
+- 28
+- CarGuo/GSYVideoPlayer
+- 广告、中间广告，多个同时播放，支持基本的拖动，声音、亮度调
+- 大家所熟知的电商项自Mall
+- on的旋转(90,270之
+- 冷的同步支持，支持列表播放，列表全屏动
+- 画，视频加载速度，列表小窗口支持拖动，动
+
+## 00:20  `f_0010.jpg`
+
+- 41
+- questdb/guestdb
+- Picture Selector Library forAndroid or图片选择器
+- 42
+- LuckSiege/PictureSelector
+- 27天成为Java大神
+- 43
+- QuGuQiuBailJava
+- Apache Doris is an easy-to-use, high performance and unified
+- 44
+- apache/doris
+- analytics database.
+- Admin UI for administration of spring boot applications
+- 45
+- codecentric/spring-boot-admin
+- 46
+- pagehelper/Mybatis-PageHelper
+- Mybatis通用分页插件
+- 47
+- aiibaba/COLA
+- COLA: Clean Object-oriented & Layered Architecture
+- mall-swarm是一套微服务商城系统，采用了Spring Cloud
+- 阿萨斯ornEasyExecl等等、Elasticsearch
+- Dubbo,
+- 48
+- macrozheng/mall
+- Ucker、KLbernetes等核心技术，同时提供了基于Vue的管理后台
+
+## 00:22  `f_0011.jpg`
+
+- 返回目录·问题反馈
+- 中文总榜>资料类>All Language
+- 数据更新：2024-10-12/温馨提示：中项目泛指「文档母语为中」OR「含有中翻译」的项目，通常在项目的「readme/wiki/官网」可以找到
+- e.md
+- 描述
+- 存储库
+- EbookFoundation/免费编程书籍
+- 免费获取的编程书籍
+- jwasham/编程面试-大学
+- 成为软件工程师的完整计算机科学学习计划。
+- DonneMartin/系统设计入门
+- 学习如何设计大规模系统。准备系统设计面试。包含Anki抽认卡。
+- 996重症监护室/996.ICU
+- 用于计数星星和贡献的仓库。按F键向辉煌的开发者致敬。
+- Trekhleb/JavaScript算法
+- 资料榜里面面试题
+- 附有解释和延伸阅读链接
+
+## 00:24  `f_0012.jpg`
+
+- GitHub-中文排行榜|内容|图表/整体|知识/All-Language.md
+- 返回页首
+- 文件
+- 预览
+- 法典
+- 216行（211字）·42.8KB
+- 主人
+- 25
+- 点价，5u示5思维导图，文持C++，Java，Pytnon，Go，Javascript寺多
+- 前往归档
+- (leetcode-master)
+- 法学习不再迷茫！
+- 来看看，你会发现相见恨晚！
+- 内容
+- timgreen/github-cheat sheet-
+- 26
+- sheet
+- Git和GitHub的一些酷炫功能列表。
+- 图表
+- 成长
+- 27
+- Ruanyf/周刊
+- 科技爱好者周刊，每周五发布
+- new_repo
+- 整体
+- 28
+- Typescript-cheatsheets/react
+- 知识
+- 为刚开始使用TypeScript的有经验React开发者准备的速查表
+- Al-Language.md
+- 29
+- Astaxie/build-web-application-
+- Assembly.md
+- with-golang
+- 一本Golang电子书介绍：如何用Golang构建网络
+- □C.md
+- 30
+- 类型挑战/类型挑战
+- □ CPP.md
+- 与在线评委合作的TypeScript类型挑战合集
+- CSHARPmd
+- 31
+- Asabeneh/30天蟒蛇
+- css.md
+- 《30天Python编程挑战》是一份逐步指南，教你在30天内学习Python编程语
+- Dart.md
+- 需要超过100天，请按照自己的节奏来。这些视频可能..
+- 32
+- k88hudson/git-flight-rules
+- Go.md
+- (k88hudson/git-flight-rules)
+- git的飞行规则
+- Groovy.md
+- 33
+- 阳顺/前端面试手册
+- HTML.md
+- 为繁忙工程师准备的前端面试材料
+- Javamd
+- 34
+- JavaScript.md
+- 亚历克期
+- 学习指南啥都有
+- Jupyter-Notebook.md
+- 35
+- 光城心
+- 问题："当你在浏览器输入google.com并按下回车
+- C++那些事
+
+## 00:26  `f_0013.jpg`
+
+- RCS
+- UIISE
+- 1GrowingGit/GitHub-Chinese-Top-Charts
+- Public
+- Code
+- Issues
+- 179
+- 8 Pull requests
+- Actions
+- 田 Projects
+- 恭喜你已经成长为编程大师7
+- master
+- 1Branch
+- 0Tags

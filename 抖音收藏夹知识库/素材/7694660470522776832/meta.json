@@ -1,0 +1,10 @@
+{
+  "aweme_id": "7694660470522776832",
+  "folder": "科技",
+  "title": "全球装得最多的10个 AI Skils。全球装得最多的 10 个 AI Skills，第一名 380 万次\n不看 Star，看安装量：全世界装得最多的 10 个 AI Skills\n这次不看 Star，看大家实际都在装什么。 \n我扒了 skills.sh 的累计安装量榜，Top 10 长这样： \n【先找得到，再把需求问清楚】\n1. find-skills｜3.8M — 你要什么能力，它去生态里找出来并装上\n2. grill-me｜1.3M — 动手前先被它追着问一遍，把方案漏洞问出来\n3. grill-with-docs｜1.1M — 先读代码库和术语表，再按领域模型追问设计\n4. improve-codebase-architecture｜1.1M — 扫出浅模块和紧耦合，给\"深模块\"重构方案 \n【让 Agent 自己动手跑】\n5. agent-browser｜1.1M — 让 Agent 操作真实浏览器，跨命令保持会话不掉线\n6. tdd｜1.0M — 红-绿循环：先测行为再写实现，重构了测试也不用改\n7. setup-matt-pocock-skills｜969.7K — 给仓库配好 issue、标签和文档位置 \n【做完能交接，问题能分类】\n8. frontend-design｜966.8K — 逼 Agent 先定美学方向再写前端，拒绝 AI 味\n9. handoff｜949.1K — 把当前对话压成交接文档，换个 Agent 接着干\n10. triage｜913.5K — issue 按状态机分诊，还能生成 Agent 任务简报 \n第一名 380 万次，比第二名高出一大截。 \n但有几句话得说在前面：\n这是 All-Time 累计榜，新出的好 Skill 天然吃亏；\n前十里 6 个来自同一个作者 mattpocock，生态其实挺集中；\n安装量高，不等于适合你——先装一两个试，比全下回来强。 \n先收藏，需要哪个再装哪个。 \n#AI工具  #AISkills  #Agent  #AI编程  #GitHub",
+  "url": "https://www.douyin.com/video/7694660470522776832",
+  "duration": 0.0,
+  "kind": "images",
+  "frames": 5,
+  "empty": 0
+}

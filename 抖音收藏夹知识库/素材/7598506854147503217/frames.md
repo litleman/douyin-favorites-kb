@@ -1,0 +1,3001 @@
+# 画面逐帧 · 今天来一期调系统视频，欢迎兄弟们一起再评论区补充！耐心看到最后，对你肯定有帮助！
+
+- 原链接：https://www.douyin.com/video/7598506854147503217
+- 有效画面：78 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- DNBICANI
+- WIDESCAEEN
+- 小满
+- 你这是啥cpu？我是1231v3加750ti爆破200左
+- 右，稳定不了230，多化混乱的时候才60帧
+- 2天前·东回复
+- 弟i歪
+- 作者
+- 样的，你是不是没调系统，
+- FI@
+- Caaslaox
+- si
+
+## 00:02  `f_0002.jpg`
+
+- BIGIEAN
+- WIDESCAEEN
+- 小满
+- 你这是啥cpu？我是1231v3加750ti爆破200左
+- 右，稳定不了230，多化混乱的时候才60帧
+- 2天前·东 回复
+- 弟i歪
+- 作者
+- 样的，你是不是没调系统，
+- 说咱们这个CPU和显卡
+
+## 00:04  `f_0003.jpg`
+
+- DIOICAM
+- 小满
+- 你这是啥cpu？我是1231v3加750ti爆破200左
+- 右，稳定不了230，多化混乱的时候才60帧
+- 2天前·东回复
+- 弟i歪
+- 作者
+- 样的，你是不是没调系统，
+- 为什么我的就这么流畅
+
+## 00:06  `f_0004.jpg`
+
+- OIOICAM
+- FO
+- 他的就特别卡顿
+- Shof
+
+## 00:08  `f_0005.jpg`
+
+- DrOICA
+- 然后今天我就出一期视频啊
+
+## 00:10  `f_0006.jpg`
+
+- DVGICAU
+- IDESCREEN
+- 教大家如何去优化系统设置
+
+## 00:12  `f_0007.jpg`
+
+- DIOICAM
+- wint
+- 和显卡设置
+
+## 00:14  `f_0008.jpg`
+
+- 咱们就先打开控制面板
+
+## 00:16  `f_0009.jpg`
+
+- 查看方式：大图标
+- 类别(C)
+- 大图标(L)
+- 小标(S)
+- net选项
+- NVIDIA控制面板
+- dows Defender防火
+- Windows To Go
+- 和还原(Windows7)
+- 程序和功能
+- 工作文件夹
+- 选项
+- 凭据管理器
+- 程序
+- 日期和时间
+- 各栏和导航
+- 鼠标
+- Hm
+- 文件资源管理器选项
+- 客和共享中心
+- 英特尔®核芯显卡
+- 准解答
+- 10:53
+- 2026/1/21
+- 然后查看方式改成大图标啊
+- Del
+- Numlk
+- PriSc
+- lns
+- Sarlk
+- F12
+- SysRa
+- Break
+- EII
+- FIO
+- BadkSpace
+
+## 00:18  `f_0010.jpg`
+
+- AWIOICAN
+- 直看方式大
+- 类别(C)
+- Flash Player (32位)
+- 大图标(L）
+- Internet选项
+- NVIDIA控制面板
+- 小图标(S)
+- RemoteApp和卓面连接
+- Windows Defender防火
+- Windows To Go
+- 安全和维护
+- 备份和还原(Windows7)
+- 程序和功能
+- 电话和调制解调器
+- 电源选项
+- 工作文件夹
+- 默认程序
+- 凭据管理器
+- 区域
+- 任务栏和导航
+- 日期和时间
+- 备和印机
+- 声音
+- 鼠标
+- 同步中心
+- 网络和共享中心
+- 文件资源管理器选项
+- 色管理
+- 疑难解答
+- 英特尔核芯显卡
+- 在大图标下面
+
+## 00:20  `f_0011.jpg`
+
+- ONGICAN
+- 选或自定义电调计测
+- 电源计地果于管医计第机如间
+- 美不定、睡联手，吉有关电
+- 定发计
+- C高生卖
+- 更量
+- 点击电源选项
+
+## 00:22  `f_0012.jpg`
+
+- DIGICAM
+- 源选项
+- >控制面板>所有控制面板项电源选项
+- 制面板主页
+- 选择或自定义电源计划
+- 圣电源按钮的功能
+- 电源计划是用于管理计算机如何使用电源的一套硬件和系统设置(如显示器亮度、睡眠等）
+- 泽关闭笔记本计算机盖的功
+- 划的详细信息
+- 电池指示器上显示的计划
+- 电源计划
+- 关闭显示器的时间
+- ●平衡 (推荐)
+- 利用可用的硬件自动平衡功耗与性能。
+- 计算机睡眠时间
+- 我的自定义计划1
+- 隐藏附加计划
+- WS移动中心
+- 藏了一个高性能啊
+
+## 00:24  `f_0013.jpg`
+
+- 控饭所有控制面板项电源选项
+- 选择或自定义电源计划
+- 电源计划是用于管理计算机好何使用电源的一套硬件机系家会置（显示器亮度、样眠等）、告源
+- 本计食机盖的功
+- 9洋团信息
+- 电鸿指示器上量示多计划
+- 平衡(推荐)
+- 居的5时寸间
+- 利用可用的硬件自动平衡功耗与性。
+- 时间
+- 更改
+- 我的自定义计划1
+- 电改
+- 隐对加计划
+- ●高性能
+- 把这个点开
+
+## 00:26  `f_0014.jpg`
+
+- 控制面板所有控制面板项电源选项
+- 选择或自定义电源计划
+- 日的功能
+- 电源计划是用于管理计算机如何使用电源的一套硬件和系统设置(如显示器亮度、睡眠等)。告诉
+- 已本计算机盖的功
+- 划的详细信息
+- 电池指示器上显示的计划
+- 平衡 (推荐)
+- 示器的时间
+- 利用可用的硬件自动平衡功耗与性能。
+- 垂眠时间
+- 我的自定义计划1
+- 更改
+- 隐藏附加计划
+- ●高性能
+- 更改
+- 动中心
+- 让能让你的CPU直接跑满啊
+
+## 00:28  `f_0015.jpg`
+
+- WIDESCREEN
+- 打开(O)
+- 固定到快速访问
+- 管理(G)
+- 固定到开始"屏募（P)
+- 映射网络驱动器(N).
+- 断开网络驱动器的连接(()..
+- 创建快捷方式(S)
+- 除(D)
+- 重命名(M)
+- 届性(R)
+- 充带连接
+- 医地具拍
+- 曾关师
+- 维修伴侣
+- 电源选项
+- 右键此电脑
+- esc
+- F2
+- F3
+- F4
+- FO
+- Fa
+- tab
+
+## 00:30  `f_0016.jpg`
+
+- WIDESCREEN
+- 此电脑
+- wibio激活
+- 回收站
+- 系统
+- 控制面板所有控制面板项>系统
+- 控制面板
+- 酷狗音乐
+- 控制面板主页
+- 查看有关计算机的基本信息
+- 设备管理器
+- 远程设置
+- Windows版本
+- 系统保护
+- Windows 10专业版
+- 充市连楼
+- 高级系统设置
+- 2019 MicrosoftCorporation.保留所
+- 系统
+- 处理器：
+- Genuine Intel
+- 已安装的内存(RAM)：
+- 8.00GB
+- 系统类型：
+- 64位操作系统。
+- 笔和触控：
+- 没有可用于此显
+- 计算机名、域和工作组设置
+- 畅讯QQ
+- 计算机名：
+- Mico-2021FKQK
+- 计算机全名：
+- Mico-2021FKQK
+- 计算机描述：
+- 工作组：
+- WorkGroup
+- Windows激活
+- 另请养间
+- Windows已激活阅读Microsoft软件许可条
+- 安全和维护
+- 产品1D:00331-10000-00001-AA896
+- 维修伴侣
+- 然后选高级系统设置
+- esc
+- F1
+- F3
+- FA
+- F5
+- F6
+- F8
+- kob
+
+## 00:32  `f_0017.jpg`
+
+- WIDESCREEN
+- 此电脑
+- wih10激活
+- 系统星性
+- 计算机名硬件
+- 高级
+- 系统保护远程
+- 回收站
+- 要进行大多数更改，你必须作为管理员登录。
+- 性能
+- 视觉效果，处理器计划，内存使用，以及虚拟内存
+- 控制面板
+- 设置(S)...
+- 的基本信息
+- 用户配置文件
+- 与登录账户相关的桌面设置
+- 业版
+- 克带连接
+- ftCorporation。保留所有权利。
+- 设置(E)..
+- 启动和故障恢复
+- Genuine Intel(R)CPU 0000
+- 鲁头师
+- 系统启动、系统故障和调试信息
+- 8.00GB
+- 64位操作系统，基于x64的
+- 设置(①)..
+- 没有可用于此显示器的笔或触
+- 组设置
+- 环境变量(N)..
+- Mico-2021FKQKVI
+- Mico-2021FKQKV1
+- 确定
+- 取消
+- 应用(A)
+- WorkGroup
+- 微信
+- Windows已激活 阅读Microsoft软件许可条款
+- 另请参阅
+- 安全和维护
+- 产品ID:00331-10000-00001-AA896
+- 维修伴侣
+- 电源选项
+- 系统
+- 系统届性
+- 05
+- F3
+- F4
+- F6
+- FB
+- lab
+
+## 00:34  `f_0018.jpg`
+
+- WIOESCREEM
+- 系统保护远程
+- 大多要双，你必须作力管理员登录
+- 受是，她乘计动，内存使用，以及虚拟内存
+- 的基本信息
+- 译置(S)...
+- 业版
+- pft Corporation,
+- 设置()...
+- Genuine
+- 8.00GB
+- 64应操作
+- ⑤置(T)..
+- 股有可用
+- 环境是(N).
+- Miea-202
+- Mico-2021
+- Wearkaron
+- Window 活
+- 在这个高级中有个性能
+- 10000-00001 AABDG
+
+## 00:36  `f_0019.jpg`
+
+- WIDESCREEN
+- 此电脑
+- win1o激活
+- 系统属性
+- 计算机名硬件
+- 高级
+- 系统保护远程
+- 回收站
+- 性能选项
+- 视觉效果
+- 高级
+- 数据执行保护
+- 选择你想在此计算机上使用的Windows外观和性能设置。
+- 控制面板
+- 让Windows选择计算机的最佳设置(L)
+- 调整为最佳外观(B)
+- 调整为最佳性(P)
+- 宽带连接
+- 业版
+- 自定义(C)：
+- bft Cc
+- 保存任务栏缩略图预览
+- 窗口内的动画控件和元素
+- 淡入淡出或滑动莱单到视图
+- 鲁大师
+- 滑动打开组合框
+- 平滑滚动列表框
+- 平滑屏幕字体边缘
+- 启用速览
+- 任务栏中的动画
+- 拖动时显示窗口内容
+- 腾讯QQ
+- 显示缩略图，而不是显示图标
+- 组设置
+- 显示亚透明的选择长方形
+- 在窗口下显示阴影
+- 在单击后淡出菜单
+- 在视图中淡入淡出或滑动工具提示
+- 在鼠标指针下显示阴影
+- 微信
+- 在桌面上为图标标签使用阴影
+- 在最大化和最小化时显示窗口动画
+- 激活阅读Mic
+- 31-10000-0000
+- 维修伴侣
+- 点设置调整为最佳性能啊
+- 取消
+- 应用(A）
+- 电源选顶
+- 系统
+- 系统属性
+
+## 00:40  `f_0020.jpg`
+
+- 网络异常，请检查后重试
+- 重话
+- 查看(M)
+- 排序方式(O)
+- 刷新(曰)
+- 粘贴(P)
+- 粘贴快捷方式(S)
+- 图形属性..
+- 图形选项
+- NVIDIA控制面板
+- 新建(W)
+- 显示设置(D)
+- 个性化(R)
+- 这里边我用n卡
+
+## 00:42  `f_0021.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 给大家举个例子啊
+
+## 00:44  `f_0022.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 3D设置（3）帮助（H)
+- 设置PhysX配置
+- NVIDIA@PhysX@是一款功能强大的物理引擎，可以利用GPU加速来提供无与伦比的实时物理
+- 恢复默认设置
+- 选择PhysX 处理器：
+- 自动选择（推荐）
+- PhysX
+- 便携式计
+- 算机的显
+- 宗屏
+- GeForceGTX760M
+- Intel(R) HD Graphics 4600
+- 先右键桌面
+- NVIDIA控制面板
+
+## 00:45  `f_0023.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- NVIDIA控制面板
+- 文件(F） 编辑(E）桌面(K) 3D设置(3) 帮助(H)
+- 后退
+- 选择一项任务.
+- 设置PhysX配置
+- SD设置
+- 通过预览调整图像设置
+- 管理3D设置
+- 设置PhysX配置
+- NVIDIA@PhysX是一款功能强大的物理引擎，可D利用GPU加速来提
+- 选择 Physx 处理器：
+- 自动选择（推荐）
+- 系统信息
+- 打开英伟达控制面板啊
+- DIA控制面板
+
+## 00:48  `f_0024.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- NVIDIA控制面板
+- 文件(F) 编辑(E) 桌面(K) 3D设置(3) 帮助(H)
+- 后退
+- 选择一项任务..
+- 日3D设置
+- 设置PhysX配置
+- 通过预览调整图像设置
+- 管理3D设置
+- 设置Physx 配置
+- NVIDIA©PhysX是一款功能强大的物理引擎，可以利用GPU加速来
+- 选择 PhysX 处理器：
+- 自动选择（推荐）
+- PhysX
+- 宗屏
+- GeForce GTX760M
+- Intel(R) HD Graphics 4600
+- 系统信息
+- 到这个phyx设置啊
+- IDIA控制面板
+
+## 00:49  `f_0025.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 3D设置(3) 帮助(H)
+- 设置PhysX配置
+- NVIDIA©PhysX是一款功能强大的物理引擎，可以利用GPU加速来提供无与伦比的实时物理
+- 恢复默认设置
+- 选择 PhysX 处理器：
+- 自动选择（推荐)
+- 自动选择（推荐）
+- GeForce GTX 76OM
+- CPU
+- PhysX
+- 便携式计
+- 算机的显
+- 系屏
+- GeForce GTX76UM
+- Intel(R)HD Graphics 4Euu
+- 到这个phyx设置啊
+
+## 00:52  `f_0026.jpg`
+
+- 网络异常，请检查后重试
+- 设置PhysX配置
+- 送Phya：
+- Ce780
+- 你像我这个是760
+
+## 00:54  `f_0027.jpg`
+
+- 网络异
+- NVIDIA控制面板
+- 文件（F）
+- 编辑(E）桌面(K）
+- 3D设置（3）
+- 帮助（H）
+- 后退
+- 选择一项任务.
+- 日-3D设置
+- 通过预览调整图像设置
+- 全局设置程序设置
+- 管理3D设置
+- 设置 Physx 配置
+- 首选图形处理器（P）：
+- 自动选择
+- 设置（S）：
+- 功能
+- CUDA-GPUs
+- 三重缓中
+- 各向异性过滤
+- 垂直同步
+- 我就选择GTX760好
+- 冠示器/温合GPUD
+- 滑处理-FXAA
+- 平滑处理-模式
+- 平骨处理一明成
+- 最大预宣染顺数
+- 环域光吸收
+- 电源管理模式
+
+## 00:56  `f_0028.jpg`
+
+- NVIDIA控制面板
+- 文件（F）
+- 编辑(E）桌面(K)3D设置(3)
+- 帮助（H）
+- 后退
+- 选择一项任务.
+- 3D设置
+- 通过预览调整图像设置
+- 全局设置科
+- 程序
+- 管理 3D设置
+- Jhm
+- 设置Physx 配置
+- 首选图形处理器
+- 自动选择
+- 设置（S）：
+- 功能
+- CUDA-GPUs
+- 重缓中
+- 各向异性过滤
+- 设置啊在这里头啊
+- 垂直同步
+- 多显示器/混合GR
+- 平滑处理-FXAA
+- 平滑处理-模式
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 环境光吸收
+- 电源管理模式
+
+## 00:58  `f_0029.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 面(K） 3D设置(3)
+- 帮助(H)
+- 像设置
+- 全局设置
+- 程序设置
+- 首选图形处理器(P):
+- 自动选择
+- 设置(S)：
+- 功能
+- 设置
+- CUDA - GPUs
+- 全部
+- 三重缓中
+- 关关
+- 各向异性过滤
+- 垂直同步
+- 多显示器/混合GPU加速
+- 单一显示器性能模式
+- 平滑
+- 首选图形处理器
+- 关关
+- 平滑
+- 平滑处理-受置
+- 平滑处理
+- 明厦
+- 最大预渲染帧数
+- 使用3D应用程序设置
+- 环境光吸收
+- 电源管理模式
+- 最高性能优去
+
+## 01:00  `f_0030.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 桌面(K） 3D设置(3)
+- 帮助(H)
+- 图像设置
+- 全局设置
+- 程序设置
+- 首选图形级处理器(P)：
+- 高性能NVIDIA处理器
+- 设置(S):
+- 功能
+- 设置
+- CUDA - GPUs
+- 全部
+- 三重缓中
+- 各向异性过滤
+- 关关
+- 垂直同步
+- 多显示器/混合GPU加速
+- 选择高性能英伟达处理器
+- 示器性能模式
+- 子骨处理经置
+- 平骨处理
+- 明度
+- 最大预渲染帧数
+- 便用3D应用程序设量
+- 环境光吸收
+- 电源管理模式
+- 最高性能优先
+- 应用（A）
+
+## 01:02  `f_0031.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 空制面板
+- (E）桌面(K）3D设置(3)
+- 帮助(H）
+- 监调整图像设置
+- 全局设置
+- 程序设置
+- 设置
+- ysX 配置
+- 首选图形处理器(P):
+- 高性能NVIDIA处理器
+- 设置(S）:
+- 功能
+- CUDA-GPUs
+- 三重缓中
+- 各向异性过滤
+- 垂直同步
+- 多显示器/混合GPU加速
+- 平滑处理-FXAA
+- 关关
+- 平滑处理-模式
+- 平滑处理-设置
+- 平滑外理-透明度
+- 最大预渲染帧数
+- 环境光吸收
+- 使用3
+- 电源管理模式
+- 最高性
+
+## 01:04  `f_0032.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 您可以更改全局3D设置，并建立特定程序的置换值。每次这些特定程序启动时，都会自动使
+- 供发款认议且
+- 希望使用以下3D设置：
+- 全局设置
+- 程序设置
+- 首选图形处理器(P）：
+- 自动选择
+- 设置(S):
+- 功能
+- 设置
+- CUDA-GPUs
+- 全部
+- 三重缓中
+- 各向异性过滤
+- 垂直同步
+- 多显示器/混合GPU加速
+- 多显示器性
+- 平滑处理-FXAA
+- 平滑处理-模式
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 使用3D应月
+- 个性意向过滤
+- 66℃
+- CPU温度
+
+## 01:06  `f_0033.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 幼(H)
+- 您可以更改全局3D设置，并建立特定程序的置换值。每次这些特定程序启动时，都会自动使
+- 我希望使用以下3D设置：
+- 全局设置
+- 程序设置
+- 首选图形处理器（P）：
+- 自动选择
+- 设置(S):
+- 功能
+- 设置
+- CUDA-GPUs
+- 全部
+- 三重缓中
+- 各向异性过滤
+- 垂直同步
+- 多显示器/混合GPU加速
+- 多显示器性能模式
+- 平滑处理-FXAA
+- 平滑处理-模式
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 使用3D应用程序设置
+- 垂直同步
+- 66℃
+- CPU温度
+
+## 01:08  `f_0034.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 您可以更改全局3D设置，并建立特定程序的置换值。每次这些特定程序启动时，都会自动使
+- 希望使用以下3D设置：
+- 全局设置
+- 程序设置
+- 首选图形处理器(P):
+- 自动选择
+- 设置(S)：
+- 功能
+- 设置
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 使用3D应用程序设置
+- 环境光吸收
+- 电源管理模式
+- 最佳功率
+- 着色缓存器
+- 纹理过滤-三线性优化
+- 纹理过滤-各向异性采样优化
+- 纹理过滤-负LOD偏移
+- 允许
+- 纹理过滤-质量
+- 质量
+- 下面有一个电源管理模式
+
+## 01:10  `f_0035.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 3D设置(3）
+- 帮助(H)
+- 您可以更改全局3D设置，并建立特定程序的置换值。每次这些特定程序启动时，都会自动使
+- 我希望使用以下3D设置：
+- 全局设置程序设置
+- 首选图形处理器（P）：
+- 自动选择
+- 设置(S)：
+- 功能
+- 设置
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 使用3D应用程序设置
+- 环境光吸收
+- 电源管理模式
+- 最佳功率
+- 着色缓存器
+- 纹理过滤-三线性优化
+- 纹理过滤-各向异性采样优化
+- 纹理过滤-负LOD偏移
+- 允许
+- 纹理过滤-质量
+- 质量
+- 看这啊电源管理模式
+- 65℃
+- CPU温度
+
+## 01:13  `f_0036.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 置(3) 帮助(H)
+- 您可以更改全局3D设置，并建立特定程序的置换值。每次这些特定程序启动时，都会自动使
+- 以发款以汉宜
+- 我希望使用以下3D设置：
+- 全局设置
+- 程序设置
+- 首选图形处理器（P）：
+- 自动选择
+- 设置(S):
+- 功能
+- 设置
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 使用3D应用程序设置
+- 环境光吸收
+- 电源管理模式
+- 最高性能优先
+- 着色缓存器
+- 纹理过滤-三线性优化
+- 纹理讨滤-各向导件平柱优化
+- 应用（A）
+- 取消
+- 干到最高性能
+- 66℃
+- CPU温度
+
+## 01:16  `f_0037.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- (3) 帮助(H)
+- 设置(S):
+- 功能
+- 设置
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 使用3D应用程序设置
+- 环境光吸收
+- 电源管理模式
+- 最高性能优先
+- 着色缓存器
+- 纹理过滤-三线性优化
+- 双理过滤-各问异性采样优化
+- 纹理过滤-负LOD偏移
+- 元许
+- 纹理过滤-质量
+- 质量
+- 线程优化
+- 自动
+- 虚拟现实预渲染帧数
+- 应用（A）
+- 取消
+- 62℃
+- CPU温度
+
+## 01:20  `f_0038.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 帮助(H)
+- 三重缓中
+- 关关
+- 各向异性过滤
+- 垂直同步
+- 多显示器/混合GPU加速
+- 多显示器性能模式
+- 平滑处理-FXAA
+- 平滑处理-模式
+- 平滑处理-设置
+- 平滑处理-透明度
+- 最大预渲染帧数
+- 使用3D应用程序设置
+- 环境光吸收
+- 电源管理模式
+- 最高性能优先
+- A5
+- 应用（A）
+- 取消
+- 选一下选上高性能
+- 62℃
+- CPU温度
+
+## 01:24  `f_0039.jpg`
+
+- 网络骨常，请检直盾量
+
+## 01:26  `f_0040.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重
+- NVIDIA控制面板
+- 文件(F)
+- 编辑(E) 桌面(K)3D设置(3)帮助(H)
+- 后退
+- 选择一项任务..
+- 通过预览调整图
+- 日-3D设置
+- 通过预览调整图像设置
+- 管理3D设置
+- 设置Physx 配置
+- 本页面可使你预览你对图像和渲染设量
+- 3D应用程序的默认设置。
+- 性能：
+- 预览：
+- 质量：
+- 点这个通过预览调整图像
+- 由SD
+- 出现锯齿现象。
+- 使用高
+- 使用我
+- 向“质量”一端移动将
+- 改进所豆示的曲线的平
+- 滑度。
+- 系统信息
+
+## 01:28  `f_0041.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 面(K）3D设置(3）帮助(H)
+- 本页面可使你预览你对图像和渲染设置所作的变化。这些将成为使用Direct3D或OpenGL、并
+- 像设置
+- 3D应用程序的默认设置。
+- 性能：
+- 预览：
+- 质量：
+- 我需要的是什么？
+- 暂停
+- 向“性能”一端移动将
+- 由3D应用程序决定（L）
+- 增加帧速率，但曲线会
+- 出现锯齿现象。
+- 使用高级3D图像”设置（U）
+- 请告诉我在哪里
+- 使用我的优先选择，侧重于（M）：
+- 性能
+- 向“质量”一端移动将
+- 改进所豆示的曲线的平
+- 性能
+- 质量
+- 滑度。
+- 应用（A）
+- 取消
+- 改成使用我的优先选择啊
+
+## 01:30  `f_0042.jpg`
+
+- DIGIGAM
+- 网络异常，请检查后重试
+- 重试
+- 设置(3）帮助(H)
+- 本页面可使你预览你对图像和渲染设置所作的变化。这些将成为使用Direct3D或OpenGL、并
+- 3D应用程序的默认设置。
+- 性能：
+- 预览：
+- 质量：
+- 我需要的是什么？
+- 暂停
+- 向“性能”一端移动将
+- 由3D应用程序决定（L）
+- 增加帧速率，但曲线会
+- 出现锯齿现象。
+- 使用”高级3D图像设置(U)
+- 请告诉我在哪里
+- 使用我的优先选择，侧重于（m）：
+- 性能
+- 向“质量”一端移动将
+- 改进所显示的曲线的平
+- 性能
+- 质量
+- 滑度。
+- 应用（A）
+- 取消
+- 侧重於点性能
+- 54
+- CPU
+
+## 01:32  `f_0043.jpg`
+
+- 本页面可使你预览你对图像和渲染设置所作的变化。这些将成为使用Direct3D或OpenGL、并
+- 3D应用程序的默认设置。
+- 性能：
+- 预览：
+- 质量：
+- 我需要的是什么？
+- 暂停
+- 向“性能”一端移动将
+- 由3D应用程序决定（L）
+- 增加帧速率，但曲线会
+- 请告诉我在哪里
+- 使用高级3D图像设置（U）
+- 出现锯齿现象。
+- 性能
+- 使用我的优先选择，侧重于（M）：
+- 向“质量”一端移动将
+- 质量
+- 改进所示的曲线的平
+- 性能
+- 滑度。
+- 应用（A）
+- 眼消
+- 55℃
+- 侧重于点性能
+- CPU温度
+
+## 01:36  `f_0044.jpg`
+
+- OIOICAM
+- 网络异常，请检查后重试
+- 惠试
+- NVDIA控湘际
+- 件F（(E）桌面(K30设置3帮助（日）
+- 随河预览调监国银设员
+- 本页面可使际预览保对图信和宣染设盟所作的变化：这些将成为使用Cec30或OpnGL
+- 30应用程序的认置
+- 信店
+- 性能：
+- 消过：
+- 质量
+- 我需要的是什么？
+- 回“性能”一端动哲
+- 加幅速平，但曲结言
+- 由3D应用程序决定（L）
+- 暂薄：
+- 使用高级3图修设置（0）
+- 通告近扶在理里
+- 同“质”一修动
+- 他用我的优先选择，倒重于（M）：
+- 改进所豆示的曲线的王
+- 性能
+- 质量
+- 系统信题
+- 应用(A
+- 取消
+- ATA控制面板
+- 57℃
+- CPU温座
+- 显卡和系统
+- £12
+
+## 01:37  `f_0045.jpg`
+
+- WIDESCREEN
+- 此电
+- 网络臭
+- 回收站
+- 盛狗音乐
+- 充市接
+- QQ
+- QQ号码/手机V邮箱
+- 自动品
+- 记住系码
+- 主册账号
+- 登录
+- 维修伴侣
+- NVIDIA控制面板
+- F3
+- F4
+- 这边就调完了
+- tab
+- Caps lock
+- Shif
+
+## 01:39  `f_0046.jpg`
+
+- WIDESCREEN
+- 此电航
+- 回收站
+- 合淑极速岗
+- 控油面板
+- 路狗音乐
+- 充带车楼
+- QQ
+- 鲁大师
+- QQ号码/手机/邮箱
+- 密码
+- 记住码
+- 注册帐号
+- 登录
+- 维修伴信
+- NVIDIA控制面板
+- F3
+- 基操现在咱们讲的这个
+- Caps lock
+- ShiH
+
+## 01:41  `f_0047.jpg`
+
+- 比电脑
+- winlo激活
+- 回站占
+- 谷歌极速浏览
+- 控制面板
+- 酷狗音乐
+- 宽带连接
+- 图照配具箱
+- QQ
+- 鲁大师
+- QQ号码/手机/
+- 注册账号
+- 维修伴侣
+- NVIDIA控
+- 才是真正的重点中的重点啊
+- F6
+- F8
+- lab
+- Caaslodk
+
+## 01:44  `f_0048.jpg`
+
+- 此电脑
+- win1c激活
+- 回站
+- 谷影极速浏览
+- 控制面板
+- 酷狗音乐
+- 宽带连接
+- 图吧工具箱
+- QQ
+- 鲁大师
+- QQ号码/手机
+- 密码
+- 自动登录
+- 修伴信
+- 我这个电脑上没有游戏
+
+## 01:46  `f_0049.jpg`
+
+- win10激活
+- 拿QQ举个例子
+- 谷歌极速浏览
+- 实际中可以替换
+- 酷狗音乐
+- 成各种游戏
+- 图吧工具箱
+- QQ
+- QQ号码/手机/邮箱
+- 密码
+- 自动登录
+- 记住密码
+- 找回密码
+- 登录
+- 咱们就拿QQ举例子
+- NVIDIA控制面板
+
+## 01:48  `f_0050.jpg`
+
+- 电脑
+- win10激活
+- 谷歌极速浏览
+- 口板
+- 酷狗音乐
+- 图吧工具箱
+- QQ
+- QQ号码/手机/邮箱
+- 密码
+- 自动登录
+- 记住密码
+- 找回密码
+- 生用账号
+- 登录
+- 现在游戏打开了
+- NVIDIA控制面板
+
+## 01:50  `f_0051.jpg`
+
+- 网络异常，请检查
+- 工具栏(①
+- 搜索(H)
+- 显示Cortana按钮(O)
+- 显示“任务视图“按钮（V
+- 在任务栏上显示人脉（P）
+- 号码/手机/邮箱
+- 显示”WindowsInk工作区“按钮（W)
+- 显示触摸键盘按钮(V
+- 食录
+- 层叠窗口（D)
+- 记任密码
+- 找回密码
+- 堆叠显示窗口（日)
+- 登录
+- 并排显示窗口(1)
+- 显示桌面(S）
+- 任务管理器(K)
+- 然后咱们返回到桌面上
+- 面板
+
+## 01:52  `f_0052.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F）选项(O)查看(V)
+- 进程
+- 性能
+- 应用历史记录启动用户详细信息服务
+- 名称
+- 状态
+- 腾讯QQ(32位)
+- 程序(32位)
+- WebLoad Application (32位)
+- 文件索引服务(32位)
+- 加速球(32位)
+- Runtime Broker
+- Microsoft Windows Search...
+- 公告模块(32位)
+- WMI Provider Host
+- Microsoft IME
+- 几/邮箱
+- 记住密码
+- 找回密码
+- 简略信息（D)
+- 登录
+- 点任务管理器
+- 任务管理器
+
+## 01:54  `f_0053.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F）选项(O)查看()
+- 进程
+- 性能应用历史记录启动用户详细信息服务
+- 名称
+- 状态
+- NVIDIA Control Panel Applic.
+- 桌面窗口管理器
+- 腾讯QQ(32位)(2)
+- 腾讯QQ(32位)
+- 硬件防护中心(32位)
+- Windows资源管理器
+- 程序(32位)
+- 任务管理器
+- WebLoad Application (32位)
+- 机/邮箱
+- 开始
+- 文件索引1服务（32位）
+- 记任密码
+- 找回密码
+- 简略信息(D)
+- 登录
+- 找着你的游戏
+- 任务管理器
+
+## 01:56  `f_0054.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F)选项(O)查看(V)
+- 进程
+- 性能
+- 应用历史记录启动用户详细信息服务
+- 名称
+- 状态
+- NVIDIA Control Panel Applic..
+- CPU
+- 桌面窗口管理器
+- 0.6%
+- 腾讯QQ(32位)(2)
+- 腾讯QQ(32位)
+- 硬件防护中心(32位)
+- 0.2%
+- Windows资源管理器
+- 0.3%
+- 程序(32位)
+- 0.1%
+- 任务管理器
+- 0.8%
+- WebLoad Application (32位)
+- 0.2%
+- WebLoad Application (32位)
+- 0.2%
+- WebLoad Application (32位)
+- 开始
+- 文件索引服务(32位）
+- 找回密码
+- 简略信息(D)
+- 假如说这是撸啊撸啊
+- 理器
+
+## 02:00  `f_0055.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F)选项(O)查看(V)
+- 进程性能应用历史记录启动用户
+- 详细信息服务
+- 名称
+- PID
+- dllhost.exe
+- 状态
+- 1072
+- 正在运行
+- 用户名
+- dwm.exe
+- 1076
+- 正在运行
+- Adminis
+- explorer.exe
+- 4496
+- 正在运行
+- DWM-1
+- fontdrvhost.exe
+- 888
+- 正在运行
+- Administ
+- guardhp.exe
+- 1496
+- UMFD-0
+- igfxCUIService.exe
+- 正在运行
+- 2156
+- Administ
+- igfxEM.exe
+- 正在运行
+- 5148
+- SYSTEM
+- 正在运行
+- igfxHK.exe
+- Administ
+- 5160
+- 正在运行
+- igfxTray.exe
+- 5184
+- Administr
+- 正在运行
+- index_service.exe
+- Administr
+- 4588
+- 正在运行
+- intercept_bs_ui.exe
+- Administr
+- 7812
+- 正在运行
+- Isass.exe
+- Administr
+- 正在运行
+- eMicrosoftEdge.exe
+- SYSTEM
+- 8076
+- 已挂起
+- ②MicrosoftEdgeCP.
+- Administr.
+- 5060
+- 已挂起
+- MicrosoftEdgeSH.
+- Administr.
+- 8072
+- 已挂起
+- MicrosoftEdgeUpd...
+- Administr.
+- 4600
+- 正在运行
+- nvcplui.exe
+- SYSTEM
+- 2884
+- 正在运行
+- NVDisplay.Contain..
+- Administr..
+- 3380
+- 正在运行
+- nvtray.exe
+- SYSTEM
+- 7136
+- 正在运行
+- Administr..
+- nvxdsync.exe
+- 4200
+- 正在运行
+- SYSTEM
+- PresentationFontC.
+- 4516
+- 正在运行
+- LOCAL SE..
+- QQ.exe
+- 7004
+- 正在运行
+- Administr..
+- 找回密码
+- Anneve
+- 1644
+- 正在运行
+- Administr
+- 简略信息(D)
+- 点转到详细信息
+- 务管理器
+
+## 02:02  `f_0056.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件（F）
+- 选项(O)查看(V)
+- 进程性能应用历史记录启动用户
+- 详细信息
+- 服务
+- 名称
+- PID
+- dllhost.exe
+- 状态
+- 1072
+- 用户名
+- dwm.exe
+- 正在运行
+- 1076
+- Administr..
+- 正在运行
+- explorer.exe
+- 4496
+- DWM-1
+- 正在运行
+- fontdrvhost.exe
+- 888
+- Administr...
+- 正在运行
+- guardhp.exe
+- 1496
+- UMFD-0
+- 正在运行
+- igfxCUIService.exe
+- Administr..
+- 2156
+- 正在运行
+- igfxEM.exe
+- SYSTEM
+- 5148
+- 正在运行
+- igfxHK.exe
+- Administr...
+- 5160
+- 正在运行
+- igfxTray.exe
+- Administ...
+- 5184
+- 正在运行
+- index_service.exe
+- Administ...
+- 4588
+- 正在运行
+- intercept_bs_ui.exe
+- Administr...
+- 7812
+- 正在运行
+- Isass.exe
+- Administr.
+- 720
+- 正在运行
+- eMicrosoftEdge.exe
+- SYSTEM
+- 8076
+- 已挂起
+- eMicrosoftEdgeCP.
+- Administr...
+- 5060
+- 已挂起
+- MicrosoftEdgeSH...
+- Administr...
+- 8072
+- 已挂起
+- MicrosoftEdgeUpd.
+- Administr...
+- 4600
+- 正在运行
+- SYSTEM
+- nvcplui.exe
+- 2884
+- 正在运行
+- Administr..
+- NVDisplay.Contain.
+- 3380
+- 正在运行
+- SYSTEM
+- nvtray.exe
+- 7136
+- 正在运行
+- Administr....
+- nvxdsync.exe
+- 4200
+- 正在运行
+- SYSTEM
+- PresentationFontC.
+- 4516
+- 正在运行
+- LOCALSE.
+- QQ.exe
+- 7004
+- 正在运行
+- Administr..
+- 找回密码
+- Aooeve
+- 1644
+- 正在运行
+- Administr
+- 简略信息(D)
+- 然后在详细信息里边
+- 毫理器
+
+## 02:04  `f_0057.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F)选项(O)查看(V)
+- 进程性能
+- 应用历史记录启动用户
+- 详细信息服务
+- 名称
+- PID
+- dllhost.exe
+- 状态
+- 1072
+- 用户名
+- dwm.exe
+- 正在运行
+- 1076
+- 正在运行
+- Administr..
+- nexplorer.exe
+- 4496
+- DWM-1
+- fontdrvhost.exe
+- 正在运行
+- 888
+- Administr.
+- 正在运行
+- guardhp.exe
+- 1496
+- UMFD-0
+- igfxCUIService.exe
+- 正在运行
+- Administr...
+- 2156
+- 正在运行
+- igfxEM.exe
+- SYSTEM
+- 5148
+- 正在运行
+- igfxHK.exe
+- Administr.
+- 5160
+- 正在运行
+- igfxTray.exe
+- Administr...
+- index_servic
+- 结束任务（E）
+- Administr...
+- intercept_bs
+- 提供反馈(B)
+- Administr...
+- Isass.exe
+- 结束进程树（T)
+- Administr....
+- ②MicrosoftEd:
+- 设置优先级(P)
+- SYSTEM
+- MicrosoftEd
+- 设置相关性（F）
+- Administr.
+- MicrosoftEd
+- Administr..
+- 分析等待链(A)
+- MicrosoftEd
+- Administr....
+- UAd虚拟化(V)
+- SYSTEM
+- nvcplui.exe
+- 创建转储文件（）
+- Administr...
+- NVDisplay.C
+- 打开文件所在的位置(O)
+- SYSTEM
+- nvtray.exe
+- 在线搜索(N)
+- Administr....
+- nvxdsync.exc
+- 属性(R)
+- SYSTEM
+- Presentation
+- 转到服务(S）
+- LOCAL SE..
+- QQ.exe
+- 10U4
+- Administr..
+- 找回密码
+- Aooeve
+- 1644
+- 正在运行
+- Δdministr
+- 简略信息(D)
+- 右键QQ把它这个设置优先级
+- 管理器
+
+## 02:06  `f_0058.jpg`
+
+- 网络异常，请检壹后重试
+- 重试
+- 科(F）选质(O）查看()
+- 进程 性应用历中记录后动用户详细信息服
+- 名称
+- PID
+- dllhost.exe
+- 状态
+- 1072
+- 用户名
+- dwm.exe
+- 正在运行
+- 1076
+- Administr.
+- nexplorer.exe
+- 正在运行
+- 4496
+- 正在运行
+- DWM1
+- fontdrvhost.exe
+- 888
+- Administr.
+- 正在运行
+- guardhp.exe
+- 1496
+- UMFD-0
+- 正在运行
+- igfxCUIservice.exe
+- 2156
+- Administ..
+- 正在运行
+- igfxEM.exe
+- 5148
+- SYSTEMI
+- 正有运行
+- igfxHK.exe
+- 5160
+- Administr.
+- 正在运行
+- igfxTray.exe
+- Administr..
+- index servic
+- 清康任务（E）
+- Administr.
+- intercept_bs
+- 提（供反馈（B）
+- Administr.
+- Isass.exe
+- 结束进程树(①)
+- Administr.
+- eMicrosoftEd:
+- 设置优级(P)
+- SYSTEM
+- 实时(R)
+- eMicrosoftEd
+- 设置相关性（F）
+- 高(H)
+- MicrosoftEd
+- 分析学待链(A）
+- 高于正常（A）
+- MicrosoftEd
+- 00
+- UAC虚拟化V
+- 正常（N)
+- nveplui.exe
+- 00
+- 创建转储文件（C）
+- 低于正常(B)
+- NVDisplay.C
+- 00
+- 打开文件所在的位置（Q）
+- 00
+- nvtray.exe
+- 在漫露（N）
+- Administr...
+- 00
+- nvxdsync.exe
+- 属性(R)
+- SYSTEM
+- 00
+- Presentation
+- 转到服务(S)
+- LOCAL SE.
+- 00
+- QQ.exe
+- Administr..
+- 00
+- 找码
+- 1644
+- 正在运行
+- dministe
+- 00
+- 简略信息(D)
+- 右键QQ把它这个设置优先级
+
+## 02:10  `f_0059.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F）
+- 选项(O)
+- 查看V
+- 进程性能
+- 应用历史记录启动用户
+- 详细信息
+- 服务
+- 名称
+- dllhost.exe
+- PID
+- 状态
+- dwm.exe
+- 1072
+- 正在运行
+- 用户名
+- CPU
+- explorer.exe
+- 1076
+- 正在运行
+- Administr...
+- 00
+- fontdrvhost.exe
+- 4496
+- 正在运行
+- DWM-1
+- 00
+- 888
+- 正在运行
+- Administr...
+- guardhp.exe
+- 00
+- 1496
+- 正在运行
+- UMFD-0
+- igfxCUIService.exe
+- 00
+- 2156
+- Administr...
+- igfxEM.exe
+- 正在运行
+- 00
+- 5148
+- SYSTEM
+- igfxHK.exe
+- 正在运行
+- 00
+- 5160
+- Administr...
+- igfxTray.exe
+- 正在运行
+- 00
+- Administr.
+- index_servic
+- 结束任务(E）
+- 00
+- Administr..
+- 提供反馈(B)
+- 00
+- intercept_bs
+- Administr..
+- 结束进程树(T)
+- 00
+- Isass.exe
+- Administr...
+- 00
+- eMicrosoftEd
+- 设置优先级(P)
+- SVSTEM
+- 实时(R)
+- 00
+- MicrosoftEd
+- 设置相关性（F）
+- 00
+- 高(H)
+- MicrosoftEd
+- 分析等待链(A)
+- 00
+- 高于正常（A）
+- MicrosoftEd
+- UAC虚拟化（V)
+- 00
+- 正常(N）
+- nvcplui.exe
+- 00
+- 创建转储文件(C)
+- 低于正常(B)
+- NVDisplay.C
+- 00
+- 打开文件所在的位置(O)
+- 低(L)
+- nvtray.exe
+- 00
+- 在线搜索(N)
+- Administe.
+- nvxdsync.ext
+- 00
+- 属性(R)
+- SYSTEM
+- Presentation
+- 00
+- 转到服务(S)
+- LOCAL SE..
+- QQ.exe
+- 00
+- 1004
+- Administr..
+- Ano eve
+- 00
+- 1644
+- 正在运行
+- Administr
+- an
+- 简略信息（D）
+- 你给它调到高
+
+## 02:14  `f_0060.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(f)
+- 选项(O)查看(V)
+- 进程
+- 性能
+- 应用历史记录启动用户
+- 详细信息
+- 服务
+- 名称
+- dllhost.exe
+- PID
+- 状态
+- 1072
+- 正在运行
+- 用户名
+- dwm.exe
+- explorer.exe
+- 1076
+- 正在运行
+- Administr...
+- 4496
+- 正在运行
+- DWM-1
+- fontdrvhost.exe
+- 888
+- 正在运行
+- Administr...
+- guardhp.exe
+- 1496
+- 正在运行
+- UMFD-0
+- igfxCUIservice.exe
+- 2156
+- Administr..
+- igfxEM.exe
+- 正在运行
+- 5148
+- 正在运行
+- SYSTEM
+- igfxHK.exe
+- 5160
+- Administr...
+- 正在运行
+- igfxTray.exe
+- 5184
+- Administr...
+- 正在运行
+- index service.exe
+- Administr...
+- 4588
+- 正在运行
+- intercept_bs_ui.exe
+- Administr..
+- 7812
+- 正在运行
+- Isass.exe
+- Administr..
+- eMicrosoftEdge.exe
+- 720
+- 正在运行
+- SYSTEM
+- 8076
+- EMicrosoftEdgeCP.
+- 已挂起
+- Administr...
+- 5060
+- 已挂起
+- MicrosoftEdgeSH.
+- Administr...
+- 8072
+- 已挂起
+- MicrosoftEdgeUpd..
+- Administ..
+- 4600
+- 正在运行
+- nvcplui.exe
+- SYSTEM
+- 2884
+- 00
+- 正在运行
+- NVDisplay.Contain..
+- Administr...
+- 3380
+- 00
+- 正在运行
+- SYSTEM
+- nvtray.exe
+- 00
+- 7136
+- 正在运行
+- Administ...
+- nvxdsync.exe
+- 00
+- 4200
+- 正在运行
+- SYSTEM
+- PresentationFontC.
+- 00
+- 4516
+- 正在运行
+- LOCAL SE..
+- QQ.exe
+- 00
+- 7004
+- 正在运行
+- Administ..
+- Aooeve
+- 00
+- 找回密码
+- 1644
+- 正在运行
+- Administr
+- 00
+- 简略信息(D)
+- 好调完高之后
+
+## 02:20  `f_0061.jpg`
+
+- 网络异常，请检查后重试
+- 任务管理器
+- 文件F）选项（O）
+- 查看V
+- 处理器相关性
+- 允许哪些处理器运行QQ.exe？
+- <所有处理器>
+- ministr
+- CPU.0
+- 7M-1
+- ministr.
+- FD-0
+- ministr..
+- STEM
+- ministr.
+- ministr..
+- ministr
+- STEN
+- NVDisplay
+- nvuay.exe
+- mocdsyne
+- 看好了啊
+- Presental
+- QQ.exe
+- anneve
+- 简略量口
+
+## 02:22  `f_0062.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F)选项(O)
+- 查看(V)
+- 处理器相关性
+- 允许哪些处理器运行”QQ.exe"?
+- minist
+- <所有处理器>
+- YM-1
+- CPU 0
+- CPU1
+- minist
+- 1FD-0
+- CPU 2
+- ministu
+- CPU 3
+- TEM
+- CPU 4
+- ministr
+- CPU 5
+- ministu
+- CPU6
+- ministi
+- CPU7
+- ministr
+- ministr.
+- STEM
+- ministr.
+- ministr..
+- 确定
+- 取消
+- STEM
+- ministr..
+- NVDisplay.Contain...
+- 3380
+- 正在运行
+- SYSTEM
+- nvtray.exe
+- 7136
+- 正在运行
+- Administr..
+- nvxdsync.exe
+- 4200
+- 把这个CPUO取消掉
+- SYSTEM
+- LOCAL SE..
+- Administr..
+- Anoeve
+- 1644
+- 正在运行
+- ∆dministr
+- 简略信息（D)
+
+## 02:25  `f_0063.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件（）
+- 选项（O）
+- 查看V
+- 处理器相关性
+- 允许哪些处理器运行”QQ.exe？
+- minist
+- <所有处理器>
+- M-1
+- CPU0
+- minist
+- CPU 1
+- IFD-0
+- CPU2
+- minist
+- CPU3
+- STEM
+- CPU4
+- minsu
+- CPU5
+- munstr
+- CPU
+- mnstz
+- CPU7
+- ministr
+- mnistr.
+- STENI
+- minstr.
+- manestr
+- NVDisplay.Contain.
+- 3380
+- 正花
+- nvtray exe
+- 7136
+- 正在
+- 为什么要取消CPU0啊
+- 7004
+- 正在运行
+- 1641
+- 正车
+- 简略信息(D）
+
+## 02:28  `f_0064.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F)选项(O)
+- 查看(V)
+- 处理器相关性
+- 允许哪些处理器运行"QQ.exe"?
+- <所有处理器>
+- CPUO
+- CPU 1
+- CPU 2
+- CPU 3
+- CPU4
+- CPU5
+- CPU6
+- CPU7
+- 破定
+- 取消
+- NVDisplay.Contain...
+- 3380
+- 正在运行
+- SYST
+- nvtray.exe
+- 7136
+- 正在运行
+- Admi
+- nvxdsync.exe
+- 4200
+- 正在运行
+- SYST
+- PresentationFontC...
+- 4516
+- 正在运行
+- LOCA
+- 咱们电脑所有的默认程序
+- Admil
+- Δdmi
+- 简略信息（D)
+
+## 02:30  `f_0065.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F)选项（O)
+- 查看(M)
+- 处理器相关性
+- 允许哪些处理器运行”QQ.exe"?
+- <所有处理器>
+- □CPU 0
+- mi
+- CPU1
+- IFD
+- CPU 2
+- mir
+- CPU 3
+- TE
+- CPU 4
+- CPU5
+- CPU6
+- CPU7
+- 碱定
+- 眼消
+- NVDisplay.Contain..
+- 3380
+- 正在运行
+- nvtray.exe
+- 7136
+- 正在运行
+- nvxdsync.exe
+- 4200
+- 正在运行
+- PresentationFontC..
+- 4516
+- 正在运行
+- 全是在CPU0上运行的
+- 简略信息（D)
+
+## 02:32  `f_0066.jpg`
+
+- OidICAN
+- 网络异常，请检查后重试
+- 重试
+- 文体
+- 处理
+- 所有处理
+- CPUO
+- CPUI
+- CPU2
+- CPU3
+- CPU4
+- CPU5
+- CPU6
+- CPU7
+- NVDaspl
+- 咱们这个时候把CPUO取消掉
+
+## 02:34  `f_0067.jpg`
+
+- 假如说像撸啊撸CF
+
+## 02:35  `f_0068.jpg`
+
+- 假如说像撸啊擼CF
+
+## 02:36  `f_0069.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件（F）
+- 选项（O）查看(V)
+- 处理器相关性
+- 允许哪些处理器运行”QQ.exe"?
+- <所有处理器>
+- CPU0
+- NVDis
+- nvtray
+- nvxds
+- 它就不会在CPUO里面运行
+- AOOeye
+- 简略信
+
+## 02:38  `f_0070.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 文件（F）
+- 处理器相关性
+- 允许哪些处理器运行QQx
+- <所有处理器>
+- CPU0
+- CPU1
+- ☑CPU 2
+- CPU 3
+- CPU 4
+- CPU5
+- CPU 6
+- CPU7
+- NVDisplay.Contain..
+- 3380
+- nvtray.exe
+- 7130
+- nvxdsync.exe
+- 4200
+- 不会去跟其他的程序去抢CPU
+- oeye
+- 1644
+- 正在运行
+- 简略信息（D)
+
+## 02:40  `f_0071.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 任务管理器
+- 文件(F)
+- 选项(O)
+- 查看V
+- 处理器相关性
+- 允许哪些处理器运行”QQ.exe"?
+- <所有处理器>
+- CPU0
+- CPU 1
+- CPU 2
+- CPU 3
+- CPU 4
+- CPU 5
+- CPU6
+- CPU7
+- 破定
+- NVDisplay.Contain.
+- 3380
+- 正在运行
+- nvtray.exe
+- 7136
+- 正在运行
+- nvxdsync.exe
+- 4200
+- 正在运行
+- PresentationFontC...
+- 4516
+- 正在运行
+- 去抢占资源
+- 正在运行
+- 正在远行
+- 简略信息（D)
+
+## 02:42  `f_0072.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 任务管理器
+- 文件（F）
+- 选项(O)查看(V)
+- 处理器相关性
+- 允许哪些处理器运行”QQ.exe"？
+- <所有处理器>
+- CPU0
+- CPU 1
+- CPU 2
+- CPU 3
+- CPU4
+- CPU5
+- CPU6
+- CPU7
+- 碱定
+- 取消
+- NVDisplay.Contain..
+- 3380
+- 正在运行
+- nvtray.exe
+- 7136
+- 正在运行
+- nvxdsync.exe
+- 4200
+- 正在运行
+- PresentationFont
+- 4516
+- 这个时候就可以达到一种
+- 正在运行
+- 简略信息（D)
+
+## 02:44  `f_0073.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 任务管理器
+- 文件(F）选项(O）查看(V)
+- 进程性能应用历史记录启动用户
+- 详细信息
+- 服务
+- 名称
+- PID
+- 状态
+- dllhost.exe
+- 1072
+- 正在运行
+- dwm.exe
+- 1076
+- 正在运行
+- explorer.exe
+- 4496
+- 正在运行
+- fontdrvhost.exe
+- 888
+- 正在运行
+- guardhp.exe
+- 1496
+- 正在运行
+- igfxCUIService.exe
+- 2156
+- 正在运行
+- igfxEM.exe
+- 5148
+- 正在运行
+- igfxHK.exe
+- 5160
+- 在运行
+- 王运行
+- 运行
+- 起起
+- 运行
+- 国行
+- 运行
+- nvtray.exe
+- 7136
+- 正在运行
+- nvxdsync.exe
+- 4200
+- 正在运行
+- PresentationFontC..
+- 4516
+- 正在运行
+- QQ.exe
+- 004
+- 正在运行
+- 提升游戏性能啊
+- 正在运行
+
+## 02:46  `f_0074.jpg`
+
+- DIGIGAN
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件向
+- 选项（O）查看V）
+- 进程性能应用历史记录启动用户
+- 详细信息服务
+- 名称
+- PID
+- 状态
+- 用户名
+- CPU
+- 内存
+- dllhost.exe
+- 1072
+- 正在运行
+- Administr..
+- 00
+- dwm.exe
+- 1076
+- 正在运行
+- DWM-1
+- 00
+- 59
+- nexplorer.exe
+- 4496
+- 正在运行
+- Administr...
+- 00
+- 42
+- fontdrvhost.exe
+- 888
+- 正在运行
+- UMFD-0
+- 00
+- guardhp.exe
+- 1496
+- 正在运行
+- Administr...
+- 00
+- igfxCUIService.exe
+- 2156
+- 正在运行
+- SYSTEM
+- 00
+- igfxEM.exe
+- 5148
+- 正在运行
+- Administr...
+- 00
+- igfxHK.exe
+- 5160
+- 正在运行
+- Administr..
+- 00
+- igfxTray.exe
+- 5184
+- 正在运行
+- Administr..
+- 00
+- index_service.exe
+- 4588
+- 正在运行
+- Administr..
+- 00
+- 18
+- intercept_bs_ui.exe
+- 7812
+- 正在运行
+- Administr..
+- 00
+- llsass.exe
+- 720
+- 正在运行
+- SYSTEM
+- 00
+- 3.6
+- MicrosoftEdge.exe
+- 8076
+- 已挂起
+- Administr....
+- 00
+- MicrosoftEdgeCP.
+- 5060
+- 已挂起
+- Administr..
+- 00
+- MicrosoftEdgeSH.
+- 8072
+- 已挂起
+- Administr...
+- 00
+- MicrosoftEdgeUpd...
+- 4600
+- 正在运行
+- SYSTEM
+- 00
+- nvcplui.exe
+- 2884
+- 正在运行
+- Administr..
+- 00
+- 79.8
+- NVDisplay.Contain.
+- 3380
+- 正在运行
+- SYSTEM
+- 00
+- 1.6
+- nvtray.exe
+- 7136
+- 正在运行
+- Administr..
+- 00
+- 2.3
+- nvxdsync,exe
+- 4200
+- 正在运行
+- SYSTEM
+- 00
+- 5.6
+- PresentationFontC..
+- 4516
+- 正在运行
+- 8QQ.exe
+- LOCAL SE...
+- 00
+- 3.3
+- 7004
+- 正在运行
+- Administr.
+- 00
+- 34.3
+- 1644
+- 正在运行
+- Administr
+- 00
+- 162
+- 简略信息（D)
+
+## 02:48  `f_0075.jpg`
+
+- DIGICAM
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件（F）选项（O）查看（V）
+- 进程 性能 应用历史记录 启动用户详细信息服务
+- 名称
+- PID
+- 状态
+- 用户名
+- CPL
+- dllhost.exe
+- 1072
+- 正在运行
+- Administr...
+- 00
+- dwm.exe
+- 1076
+- 正在运行
+- DWM-1
+- 00
+- explorer.exe
+- 4496
+- 正在运行
+- Administr..
+- 00
+- fontdrvhost.exe
+- 888
+- 正在运行
+- UMFD-0
+- 00
+- guardhp.exe
+- 1496
+- 正在运行
+- Administr...
+- 00
+- igfxCUIservice.exe
+- 2156
+- 正在运行
+- SYSTEM
+- 00
+- igfxEM.exe
+- 5148
+- 正在运行
+- Administr..
+- 00
+- igfxHK.exe
+- 5160
+- 正在运行
+- Administr..
+- 00
+- igfxTray.exe
+- 5184
+- Administr.
+- 00
+- index service.exe
+- Administr...
+- 00
+- intercept_bs_ui.
+- Administr..
+- 00
+- Isass.exe
+- SYSTEM
+- Micn
+- 00
+- Administr..
+- 00
+- 已挂起
+- Administr...
+- 00
+- 已挂起
+- Administr....
+- 00
+- 4600
+- 正在运行
+- SYSTEM
+- 00
+- 2884
+- 正在运行
+- Administr..
+- 00
+- 3380
+- 正在运行
+- SYSTEMI
+- 00
+- 36
+- 正在运行
+- Administr...
+- 00
+- 正在运行
+- SYSTEM
+- 00
+- 正在运行
+- LOCALSE.
+- 00
+- E在运行
+- Administr..
+- 00
+- 年运行
+- Adminictr
+- 00
+- 设置一下你们开局游戏
+
+## 02:50  `f_0076.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F）选项(O)查看（V)
+- 进程性能应用历史记录启动用户
+- 详细信息服务
+- 名称
+- PID
+- 状态
+- 用户名
+- dllhost.exe
+- CPI
+- 1072
+- 正在运行
+- Administr..
+- dwm.exe
+- 00
+- 1076
+- 正在运行
+- DWM-1
+- explorer.exe
+- 00
+- 4496
+- 正在运行
+- fontdrvhost.exe
+- Administr.
+- 00
+- 888
+- 正在运行
+- guardhp.exe
+- UMFD-O
+- 1496
+- 00
+- 正在运行
+- igfxCuIservice.exe
+- Administr..
+- 2156
+- 00
+- 正在运行
+- igfxEM.exe
+- SYSTEM
+- 5148
+- 00
+- 正在运行
+- igfxHK.exe
+- Administr..
+- 5160
+- 正在运行
+- 00
+- igfxTray.exe
+- Administr...
+- 5184
+- 正在运行
+- 00
+- index_service.exe
+- Administr...
+- 4588
+- 00
+- 正在运行
+- intercept bs_ui.exe
+- Administr.
+- 7812
+- 00
+- 正在运行
+- lsass.exe
+- Administr.
+- 720
+- 正在运行
+- 00
+- MicrosoftEdge.exe
+- SYSTEM
+- 8076
+- 已挂起
+- 00
+- MicrosoftEdgeCP.
+- Administr..
+- 5060
+- 已挂起
+- 00
+- MicrosoftEdgeSH..
+- Administr..
+- 8072
+- 已挂起
+- 00
+- MicrosoftEdgeUpd.
+- Administr..
+- 4600
+- 00
+- nvcplui.exe
+- SYSTEM
+- 00
+- NVDisplay
+- Administr.
+- 00
+- nvtra
+- SYSTEM
+- 00
+- Administ.
+- 00
+- SYSTEM
+- 正在运行
+- 00
+- LOCAL SE
+- 正在运厅
+- 00
+- Administr.
+- 00
+- dcheninisre
+- 看看是不是这样的
+
+## 02:52  `f_0077.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 任务管理器
+- 文件(F）选项（O）查看(V)
+- 进程性能应用历史记录启动用户
+- 详细信息
+- 服务
+- 名称
+- PID
+- 状态
+- 用户名
+- dllhost.exe
+- CPU
+- 1072
+- 正在运行
+- Administr...
+- dwm.exe
+- 00
+- 1076
+- 正在运行
+- DWM-1
+- explorer.exe
+- 00
+- 4496
+- 正在运行
+- Administr..
+- fontdrvhost.exe
+- 00
+- 888
+- 正在运行
+- UMFD-0
+- guardhp.exe
+- 00
+- 1496
+- 正在运行
+- Administr.
+- igfxCUIservice.exe
+- 00
+- 2156
+- 正在运行
+- igfxEM.exe
+- SYSTEM
+- 00
+- 5148
+- 正在运行
+- igfxHK.exe
+- Administr...
+- 00
+- 5160
+- 正在运行
+- igfxTray.exe
+- Administr...
+- 00
+- 5184
+- 正在运行
+- index_service.exe
+- Administr...
+- 4588
+- 00
+- 正在运行
+- intercept bs ui.exe
+- Administr...
+- 7812
+- 00
+- 正在运行
+- lsass,exe
+- Administr...
+- 00
+- 720
+- 正在运行
+- MicrosoftEdge.exe
+- SYSTEM
+- 00
+- 8076
+- 已挂起
+- MicrosoftEdgeCP...
+- Administr..
+- 5060
+- 00
+- 已挂起
+- Micros
+- SH....
+- Administr..
+- 8072
+- 已挂起
+- 00
+- Micy
+- Administr...
+- pd...
+- 4600
+- 正在运行
+- 00
+- SYSTEM
+- nv
+- 2884
+- 正在运行
+- 00
+- Administr...
+- ain...
+- 3380
+- 正在运行
+- 00
+- 79
+- SYSTEM
+- 7136
+- 00
+- nFontC..
+- 00
+- 34.
+- 00.
+- B(D)
+- 16.3
+- 最少最少啊
+
+## 02:54  `f_0078.jpg`
+
+- 网络异常，请检查后重试
+- 重试
+- 任务管理
+- 文件(）选项(O)查看(
+- 进程性应用历史记录
+- 启动用户
+- 详细信息服务
+- 名称
+- PID
+- 状态
+- dilhostexe
+- 用户名
+- CP
+- 1072
+- 正在运行
+- dwmexe
+- Administr.
+- 1076
+- 00
+- 正在运行
+- Hevplorer.exe
+- DWM1
+- 4496
+- 正在运行
+- 00
+- fontdrvhostexe
+- Administr.
+- 888
+- 正在运行
+- 00
+- quardhp.exe
+- UMFD-0
+- 1496
+- 正在运行
+- 00
+- igfxCusevice exe
+- Administr.
+- 2156
+- 正在运行
+- 00
+- igfxEM.exe
+- SYSTEM
+- 5148
+- 正在运行
+- 00
+- igtyHKexe
+- Administr..
+- 5160
+- 正在运行
+- 00
+- ighTray.exe
+- Administr
+- 5184
+- 正在运行
+- 00
+- index senviceexe
+- Administy.
+- 4588
+- 正在运行
+- 00
+- intercept bs ui exe
+- Administr.
+- 7812
+- 正在运行
+- 00
+- lsass eve
+- Administr.
+- 720
+- 正在运行
+- 00
+- Microsoftdgeexe
+- SYSTEM
+- 8076
+- 已挂起
+- 00
+- MicrosofEdgeCP
+- Administr.
+- 5060
+- 已挂起
+- 00
+- MicrovonEdgeSH
+- Administr..
+- 8072
+- 已挂
+- 00
+- MicrosohEdgeUpd
+- 4600
+- Administr
+- 在品行
+- rwplu.ece
+- SYSTEM
+- 2884
+- 00
+- NDsplay Contan
+- Administr
+- 1380
+- 正在行
+- 00
+- SYSTEM
+- 7116
+- 正在行
+- 00
+- AOO
+- Adrmunistr
+- 00
+- SYSNM
+- Aggra
+- 7004
+- LOCALSE
+- 00
+- 都要涨60帧

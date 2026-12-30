@@ -1,0 +1,8377 @@
+# 画面逐帧 · 经验分享（5）：Zotero安装以及实用插件安装 利用插件打造一个高效、完美的文献管理神器，助力高效科研
+
+- 原链接：https://www.douyin.com/video/7564933522671078675
+- 有效画面：134 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- 高效文献管理
+- --zotero以及插件
+
+## 00:04  `f_0002.jpg`
+
+- 今天来给家分享个献管理神器@68018354226
+
+## 00:06  `f_0003.jpg`
+
+- 今日分享
+- 小涛@68018354226
+- Zotero这是今天分享的所有内容
+
+## 00:08  `f_0004.jpg`
+
+- 今日分享
+- Zotero安装
+- 如何添加文献
+- 显示文献影响因子
+- 、分区等
+- 边读边翻译
+- 边读边记笔记
+- 阅读状态
+- 统计阅读时涛@68018354226
+- 接入AI边读边问
+- Zotero这是今天分享的所有内容
+
+## 00:16  `f_0005.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- 3D GNLM:Efficient 3D×
+- Q所有字段和标签
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- 评级
+- 阅读时间
+- 期刊标签
+- Read Status
+- 分类1
+- >3DGNLM: Efficient 3Dnon-local means kereLi等
+- 1.8
+- 11m
+- IF1.8SC1Q2中科院工程技术4区
+- 正在读
+- 分类2
+- ><>阅读历史记录
+- static
+- 分类3
+- ><>阅读历史记录
+- static
+- 我的出版物
+- A case-based interpretable deep learning moc Barnett等
+- 23.9
+- IF23.9 SCIQ1中科院工程技术1区
+- 重复条目
+- >A new class of carbonate-oxychloride solid ele Wang等
+- 3m
+- IF30.8SCIQ1中科院工程技术1区
+- ■不读
+- 未分类条目
+- <>Addon Item
+- 回收站
+- >Ancient european loanwords
+- Beekes
+- 50s
+- >Atac an Defene:Enaioes0068018354226
+- 3m
+- IF1.8 SC1Q2中科院工程技术4区
+- ■准备读
+- >BigLittleMCA: A spatially-optimal tiled hardwa
+- 6m
+- 正在读
+- >Engineering the interfacial water hydrogen-bcWang等
+- 9.7
+- IF9.7 SC1Q1 中科院化学1区
+- ■不读
+- >Evaluation of groundwater bacterial communiChik等
+- 8.0
+- IF8.0 SCIQ1中科院环境科学与生
+- >Eyeriss v2:AFlexibleAccelerator for EmergingChen等
+- 3.8
+- 1m
+- IF3.8SCIQ2中科院工程技术3区
+- >gECC: A GPU-based high-throughput framewc
+- 2m
+- ■不读
+- j.scitotenv.2020.140472
+- >The effectof KCl on the simultaneous removalHu等
+- 9.7
+- IF9.7SC1Q1中科院化学1区
+- 已读完
+- >Trienzyme-like activities nanoreactor boosts tuDu等
+- 9.7
+- IF9.7 SC1Q1 中科院化学1区
+- 全新未读
+- Welcome to Better Notes
+- 这就是安装插件后的样子
+- 筛选嵌套标签
+- Q搜索
+- 18:06
+- 2025/10/24
+
+## 00:21  `f_0006.jpg`
+
+- 小涛@68018354226
+- Zotero 安装
+
+## 00:23  `f_0007.jpg`
+
+- Zotero-搜索
+- Zotero | Your personal research aX
+- https://www.zotero.org
+- 登录
+- 小涛
+- 0Φ8354226
+- Groups
+- Documentation
+- Forums
+- Get Involved
+- Log In
+- Upgrade Storage
+- Your personal
+- research assistant
+- Zotero is a free, easy-to-use tool to help you
+- collect, organize, annotate, cite, and share research.
+- Download
+- Available for Mac, Windows, Linux, iOS, and Android
+- Just need to create a quick bibliography?Try ZoteroBib.
+- $16.1$
+- My Library
+- Dante's Dogs - Man
+- QAll Fields & Tags
+- The making of a (dog) movie star: The
+- offoetafthonaeteaunlafdaaein
+- 13℃
+- Q搜索
+- 中女口
+- 10:24
+- 晴朗
+- 2025/10/23
+
+## 00:24  `f_0008.jpg`
+
+- Zotero-搜索
+- Zotero | Your personal research aX
+- https://ww.zotero.org/download/
+- 登录
+- 下載
+- zotero
+- Groups
+- Documentation
+- Forums
+- Get Involve
+- 小涛@68018354226
+- Zotero-7.0.27_x64_setup.exe
+- 00
+- 4.2MB/s-58.4MB/85.5MB，剩余6秒
+- https:l/www.zotero.org/download/
+- Zotero-7.0.27_x64_setup.exe
+- Zotero7 for Windows
+- Zotero Connector
+- Your personal research assistant
+- Save from your browser with a single click
+- Download(64-bit)
+- Install Edge Connector
+- Also available: Windows ARM
+- Installation Help
+- Other versions
+- Zotero Connectors for other browsers
+- 进入Zotero的站
+- 13°℃
+- Q搜索
+- 10:25
+- 晴朗
+- 2025/10/23
+
+## 00:26  `f_0009.jpg`
+
+- Zotero-搜索
+- Zotero | Your personal research x
+- https://www.zotero.org/download/
+- 登录
+- zotero
+- Groups
+- Documentation
+- Forums
+- Get Involved
+- Log In
+- Upgrade Storage
+- 小涛 @68018bttps:i/www.zotero.org/download/
+- Setup Type
+- Choose setup options
+- Choose the type of setup you prefer, then diok Next.
+- Ostandard
+- Zotero wil be instaled with the most common options.
+- Zotero 7 for W
+- Custom
+- Connector
+- You may choose iytvidual options to be installed. Recommended for experienced users.
+- Your personal research
+- browser with a single click
+- Download(64
+- dge Connector
+- Also available: Window
+- <Badk
+- Next>
+- Cancel
+- Installation Help
+- Other versions
+- Zotero Connectors for other browsers
+- 点击下载并安装
+- $13°℃
+- Q搜索
+- 10:26
+- 晴朗
+- 2025/10/23
+
+## 00:31  `f_0010.jpg`
+
+- Zotero-搜索
+- Zotero | Your personal research ×
+- https://www.zotero.org/download/
+- 登录
+- zotero
+- Groups
+- Documentation
+- Forums
+- Get Involved
+- LogIn
+- Upgrade Storage
+- 浏览文件夹
+- Zotero
+- Select the folder to install Zotero in:
+- Choose
+- Data (D:)
+- Setup wi
+- 小涛@680
+- ecta
+- 18354226
+- 360
+- Zotero7 for W
+- clash_verge
+- FlashCenter
+- onnector
+- Destn
+- JianyingPro
+- C:P
+- JianyingPro Drafts
+- Your personal research
+- kinsttgmpp
+- ser with a single click
+- obs-studio
+- Space re
+- QLDo创建日期：2023/5/18B:00
+- Download(64
+- Space a
+- QMDownload
+- Connector
+- QQ
+- QQBrowser
+- Also available: Window
+- QQLive
+- QQPCMgr
+- Installation Help
+- 新建文件夹(M)
+- 确定
+- 取浦
+- Other versions
+- ers
+- 然后选择我们自己想要的路径
+- 13°℃
+- Q搜索
+- 中女
+- 10:26
+- 晴朗
+- 2025/10/23
+
+## 00:36  `f_0011.jpg`
+
+- 菜单栏
+- 文-Zotero
+- 文件(编(查君具①帮的()
+- 文献
+- 温康对体表贴液组物及贴
+- 快捷功能键
+- 所有字股和标签
+- 我的文库
+- 标题
+- 标签
+- 创建者
+- 期刊
+- 添加日期
+- 修改日期
+- 笔记标签关联文献
+- 文献
+- 16
+- 温展对不表站液细品及站液免疫因子的啊
+- 施松和题金限
+- 水产科字
+- 2023/5/11上午11:41.
+- 2023/5/15下午3:40:30
+- 1级
+- 鱼类体表贴液姻胞分海大量贴液，构成机体..
+- 2023/5/15下午3：40：58
+- 2023/5/15下午3：50..
+- 条目类型期刊文章
+- 2级
+- FullTextPDF
+- 2023/5/11上午11:41.
+- 2023/5/11上午11:41
+- 标题温度对体表黏液细胞及黏液免疫因子的影
+- MyNotes
+- An efficient CO2 adsorptive storage using …
+- Qasem等
+- 2018
+- Applied Energy
+- 2023/5/11上午11:43：.
+- 2023/5/15下午3:42.
+- 我的出版物
+- MOF-on-MOF hybrids: Synthesis and appl..
+- Liu等
+- 2021
+- Coordination ChemistryR
+- 2023/5/11上午11:42:
+- 2023/5/11上午11：42
+- 作者施够松
+- 未分类条目
+- MOF-on-MOF hybrids: Synthesis and appl.
+- 2023/5/11上午11:43：
+- 2023/5/11上午11：43…
+- 作者赵金良
+- Thermo-photo catalysis:a whole greater t..
+- 题录列表栏
+- 2023/5/11上午11:47：.
+- 2023/5/11上午11:47.
+- 摘要鱼类体表黏液分泌大量黏液，构成机体
+- 回收站
+- Ground water and climate change
+- 2023/5/11上午11:42：
+- 2023/5/11上午11:42..
+- 防御的第一道防线，为查明不同温度条件
+- Polyoxometalate-Based Compounds for P.
+- 2023/5/11上午11:48
+- 2023/5/11上午11:48.
+- （10.20、30℃）对体表黏液姻胞类型和
+- MOF-on-MOF Architectures:Applications
+- 2023/5/11上午11:43：.
+- 2023/5/11上午11：43.
+- 黏液免烧因子的影明，以体质量
+- Comparison of MOF-5-and Cr-MOF-deriv...
+- Segakweng等
+- 2016
+- Research on Chemical Inter.
+- 2023/5/11上午11:43
+- 2023/5/11上午11:43..
+- （19.0±3.2）g，体长（11.0±1.5）cm的
+- Tang等
+- Materials Today Chemistry
+- 为研究对象，利用阿座营一过神融置夫染色法
+- Gel-to-crystal route towards MOF-mixed
+- 2022
+- 2023/5/11上午年11:43：
+- 2023/5/11上午11：43.
+- 文献库
+- 观察试验开始72h时3种温度对体表贴液胞
+- Research on technology of image processi..
+- Huang 和 Lan
+- 2019
+- 2019 International Confere.
+- 2023/5/11上午10：53:
+- 2023/5411上年10：53
+- 分布与类型变化的影明，结果显示：级体表
+- Rational Design and Growth of MOF-on
+- Chai等
+- 2023/5/年11:43.
+- 黏液终含有4个类型，头部单位面积皮肤所
+- AS-SchemeMOF-on-MOF Heterostructure
+- Yuan等
+- 8028511:43.
+- 含有的黏液细胞数量最多，躯干部黏液细胞
+- 组织树
+- Global importance of large-diameter trees
+- Lutz等
+- 2018
+- Global Ecology and Biogeog
+- 2023/5/11上午11:42：.
+- 2023/5/11上午11：42.
+- 数量次之，尾部数量量少：相较于10℃
+- YFCC100M: The New Data in Multimedia..
+- Thomee等
+- 2016
+- Communications of the Acm
+- 2023/5/11上午11:47：
+- 2023/5/11上午11:47..
+- 组，20℃组和30℃组体表Ⅱ型贴液组胞
+- 幅最大，TV次之，I型呈略减势，型变
+- 形目录
+- NewNote2023/5/12上午9:53:25
+- 2023/5/12上午9:53:262023/5/12上午10:52.
+- 化无规律，于试验开始后简0h、36h、72h
+- 采集皮肤组织和体表黏液，分别通过qPCR和
+- 双抗体夹心确联免疫法检测质肤免疫因子
+- IgM.IL-1β、Hepcidin基因表达量变化和体
+- 表黏液中酸性磷酸酶、溶菌隔、超氧化物歧
+- 化酶活性变化，结果显示：IgM，Hepcidin
+- C组，20℃组儿-1β基园表达量显著上调，而
+- 基因表达量均随温度升高而上调，相较于10
+- 标签
+- 题录详细信息列表
+- 30℃组表达量下调：30℃中，酸性确酸
+- 酶、溶菌酶和超加化物歧化酶活性显著高于
+- 10℃组和20℃组。以上结果表明，环境温
+- 度显著影响级质肤黏液细胞类型，数量及免
+- 疫相关因子的表达和活性。
+- 期刊水产科学
+- 参考文献
+- 卷次
+- 期号
+- 页码1-13
+- 日期
+
+## 00:39  `f_0012.jpg`
+
+- Zotero Connector
+- 小涛@68018354226
+
+## 00:41  `f_0013.jpg`
+
+- a Zotero-搜索
+- 【一篇超级详细的Zote×
+- 一文搞定zotero插件安x
+- 12个插件打造完美zotex
+- Zotero Scholaread插件×
+- Zotero文献管理软件位x
+- ZZotero | Your personal×
+- https://www.zotero.org/download/
+- 登录
+- zotero
+- Groups
+- Documentation
+- Forums
+- Get Involved
+- Log In
+- Upgrade Storage
+- Zotero7 for Windows
+- Zotero Connector
+- Your personal research assistant
+- Save from your browser with a single click
+- Download(64-bit)
+- Install Edge Connector
+- Also available: Windows ARM
+- Installation Help
+- 小涛@68018354226
+- Other versions
+- Zotero Connectors for other browsers
+- 接下来我们安装个Zoteroconnector插件
+- $13℃$
+- Q搜索
+- 10:33
+- 2025/10/23
+
+## 00:42  `f_0014.jpg`
+
+- a Zotero-搜索
+- 【一篇超级详细的zotex
+- 一文搞定Zotero插件安x知12个插件打造完美zotex
+- Zotero Scholaread插件x
+- Zotero文献管理软件便×
+- :Microsoft Edge 加载项×
+- https://microsoftedge.microsoft.com/addons/detail/zotero-connector/nmhdhpibnnopknkmonacoephklinfpho
+- 登录
+- 我们便用可选的Cookie，通过社交媒体连接等方式改善你在我们网站上的体验，并且根据你的在线活动投放个性化的广告。如果你
+- 拒绝可选Cookie，则我们将仅使用为你提供服务所必须的Cookie。你可以单击页面底部的“管理Cookie更改你的选择，隐私声明
+- 接受
+- 拒绝
+- 管理Cookie
+- 第三方Cookie
+- Microsoft| Edge扩展
+- 发现扩展主题
+- Q搜索扩展、主题等
+- Zotero Connector
+- 特别推荐
+- 获取
+- 扩展|Zotero
+- 与你的测克兼容
+- ★食食食（391）4,200.000+个用户高效工作
+- 版本5.0.186
+- 已更新2025年10月22日
+- 1语言可用
+- 条款
+- 隐私策略
+- 开发人员
+- Zotero中的其他加加载项
+- 报告滥用行为
+- 小涛@68018354226
+- 接下来我们安装一个zoteroconnector插件
+- 描述
+- 742
+- 13°℃
+- Q搜索
+- 10:33
+- 睛朗
+- 2025/10/23
+
+## 00:43  `f_0015.jpg`
+
+- Zotero-搜索
+- 【一篇超级详细的zotx
+- 文搞定zotero插件安x
+- 12个插件打造完美20tX
+- Zotero Scholareadx
+- Zotero交承管理软件
+- Zotero Connector-MX
+- https://microsoftedge.microsoft.com/addons/detail/zotero-connector/nmhdhpibnnopknkmonacoephklnflpho
+- 登录
+- 我们便用可选的Cookie，通过社交媒体连接等方式改善你在我们网站上的体验，井且根据你的在线活动投放个性化的广告。如果你
+- 拒绝可选Cookie，则我们将仅使用为你提供服务所必须的Cookie。你可以单击页面底部的”管理Cookie”更改你的选择，私声明
+- 接受
+- 拒绝
+- 管理Cookie
+- 第一方Cookie
+- MicrosoftEdge扩展
+- 发现扩展主题
+- Zotero Connector
+- 特别推荐
+- 扩展|Zotero
+- 食食食☆（391)4,200.000+个用户商效工作
+- 版本5.0.186
+- MTAAAS
+- 已更新2025年10月22日
+- science
+- 1语言可用
+- Castets
+- Caeeets-
+- SHIARE
+- Scence
+- 条款
+- Multiplex Genome Engineering Using CRISPR/Cas
+- Systems
+- 隐私第略
+- 开发人员
+- Zotero中的其他加载项(①)
+- Figeas A Data
+- Mte & Matrie
+- aLamturs
+- Abstract
+- 报告滥用行为
+- 小涛@68018354226
+- 这里我们需要使用微软的edge浏览器
+- 448
+- 43.8
+- 13°℃
+- Q搜索
+- 10:33
+- 睛朗
+- 2025/10/23
+
+## 00:46  `f_0016.jpg`
+
+- QZotero-搜索
+- 【一篇超级详细的Zotex
+- 一文搞定zotero插件安x
+- 12个插件打造完美zotcx
+- Zotero Scholaread插件x
+- Zotero文献管理软件征x
+- ZoteroConnector-Mi Xx+
+- edge://extensions/configureCommands
+- 登录
+- Micosoft Edge
+- Zotero Connector现已安装。
+- 管进快搜方式
+- 这我们需要使微软的edge浏览器\涛@680183542
+- 13°℃
+- Q搜索
+- 中女
+- 10:33
+- 晴朗
+- 2025/10/23
+
+## 00:47  `f_0017.jpg`
+
+- 利用
+- Zotero Connector
+- 导入文献
+- 涛@6801835422
+- 安装插件
+
+## 00:50  `f_0018.jpg`
+
+- Q Zotero-搜索×
+- 【一篇超级详×
+- 一文搞定Zoter×
+- 知12个插件打造xZotero ScholaixZotero文献管×
+- Zotero Connec×扩展
+- gECC:AGPU-b×
+- https://dl.acm.org/doi/10.1145/3736176
+- ao A^☆
+- 登录
+- 扩展
+- ACMDIGRARY
+- 国Zotero Connector
+- gh-throughput fram.
+- Journals Magazines
+- Proceedings Books SIGs Conferences
+- People
+- 管理扩展
+- Aavanced Search
+- 获取Mi
+- Journal Home Just Accepted Latest Issue Archive Authors v Editors v Reviewers v About v Open Access v Contact Us
+- ypusupy
+- Authors:Qian XiongWeiiang Ma.Xuanhua ShiYongluan ZhouHai jin.Kaiyi Huang.
+- Haozhou Wang.Zhengru Wang
+- Authors Info & Claims
+- ACM Transactions on Architecture and Code Optimization, Volume 22. Issue 3· Article No.: 84, Pages 1-27
+- https://doi.org/10.1145/3736176
+- Published: 17 September 2025 Publication History
+- Check for updates
+- 991~529
+- PDF
+- eReader
+- Abstract
+- Elliptic Curve Cryptography (EcC) is an encryption method that provides security
+- comparable to traditional techniques like Rivest-Shamir-Adleman (RSA) but with lower
+- 小涛@68018354226
+- computational complexity and smaller key sizes, making it a competitive option for
+- applications such as blockchain, secure multi-party computation, and database security.
+- 26
+- 0.0
+- overhead associated with elliptic curve (EC) operations, which can affect their efficiency
+- in real-wnrld srenarins This article nresents oFcc a versatile framewnrk for Fcc
+- 13°℃
+- Q搜索
+- 中小女日
+- 10:35
+- 晴朗
+- 2025/10/23
+
+## 00:53  `f_0019.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- 通过Zotero备份你的文库。设置同步了解更多
+- 不要再提问稍后提醒我
+- Q所有字段和标签
+- gECC: A GPU-based high-throughput
+- framework for Elliptic Curve Cryptography I
+- 我的文库
+- 标题
+- 创建者
+- ACM Transactions on Architecture and Code
+- 我的出版物
+- Optimization
+- gEcC: A GPU-based high-throughput framework for Eliptic Curve Cryptography |ACM Transactions o..
+- 重复条目
+- 信息
+- 未分类条目
+- 条目类型网页
+- 回收站
+- 标题gECC:A GPU-based high-
+- throughput framework for
+- Elliptic Curve Cryptography|
+- ACM Transactions on
+- Architecture and Code
+- 8etimizgtion
+- 作者
+- 网站标题
+- 网站类型
+- 日期
+- 短标题
+- 网址
+- https://dl.acm.org/doi/10.1145
+- /3736176
+- 访问时间
+- 2025/10/2310:35:21
+- 语言
+- 版权
+- 小涛@68018354226
+- 修改日期2025/10/2310:35:21
+- 摘要
+- 无标签可显示
+- 添加摘要..
+- 将献导Zotero了
+- 02
+- 0个附件
+- 19
+- 0个笔记
+- 筛选标签
+- 13℃
+- Q搜索
+- 英司女归
+- 10:35
+- 睛朗
+- 2025/10/23
+
+## 00:56  `f_0020.jpg`
+
+- a Zote x
+- [20×
+- 【-×—文×12个×Zote×Zote×Zote×扩展×
+- ::3D（×
+- a Sci-}× Seil ×|Git ×| zote× Zote×+
+- https://dl.acm.org/doi/10.1145/3744909
+- 登录
+- ACM
+- LIGRAY
+- Browse
+- Sign in
+- Register
+- Search ACM Digital
+- ary
+- Advanced Search
+- Journal Home
+- Just Accepted
+- Latest Issue
+- Archive Authors v Editors v Reviewers v About v Open Access v Contact Us
+- Home >ACM Journals >ACM Transactions on Architecture and Code Optimization >Vol.22, No. 3 >3D GNLM:
+- Efficient 3D Non-Local Means Kemel with Nested Reuse Strategies for Embedded GPUs
+- RESEARCH-ARTICLE I OPEN ACCESS
+- Xinf
+- 3D GNLM: Efficient 3D Non-Local Means Kernel with Nested Reuse
+- Strategies for Embedded GPUs
+- Authors。
+- Xiang LiQiong ChangYun Lilun Miyazaki
+- Authors Info & Claims
+- ACM Transactions on Architecture and Code Optimization, Volume 22.Issue 3. Article No: 90, Pages 1-22
+- https://doi.org/10.1145/3744909
+- Published: 19 September 2025 Publication Histary
+- Check for updates
+- 小涛@68018354226
+- 0~311
+- PDF
+- eReader
+- Abstract
+- The 3D Non-Locl ean NLM algoitm has 也可以在文献的PDF页面
+- 0.8
+- 43
+- for 3D image datasets due to its effectiveness in denoising while preserving fine details.
+- 正在等待d.acm.org 的响应.
+- 13°℃
+- a搜索
+- 英女口
+- 10:50
+- 睛朗
+- 2025/10/23
+
+## 00:57  `f_0021.jpg`
+
+- QZote×【20×【-×—文×12个×Zote×Zote×Zote×扩展×
+- dlac x
+- a Sci-}× SciH × GitH xa zote×
+- Zote×+
+- ←Chttps:/l.acm.org/do/pdf/10.1145/3744909
+- 小涛@68018354226
+- 同样的操作导入到zotero
+- 13°℃
+- Q搜索
+- 英女
+- 10:50
+- 晴朗
+- 2025/10/23
+
+## 00:58  `f_0022.jpg`
+
+- a Zote x
+- 【20×【-x—文×12个×Zote×CZote×
+- Zote×扩展×
+- 3D(×
+- a Sci- × SciH × GitH xa zotex
+- Zote×+
+- https://dl.acm.org/doi/pdf/10.1145/3744909
+- 绘制
+- ①A^ a$
+- /22
+- 扩展
+- Zotero Connectar
+- 3管理扩展
+- 90:2
+- X. Li et al.
+- 获取Microsoft Edge扩展
+- CCSConcepts:·Computer systems organizationParallel architectures; Real-time system archi-
+- tecture;Embedded systems;·TheoryofcomputationDesign and analysisofalgorithms;
+- Additional KeyWords and Phrases:3Dnon-localmeans, image denoising.GPUkernelembedded GPU
+- ACMReferenceFormat:
+- XiangLi.QiongChang.YunLi,andJunMiyazaki.2025.3DGNLM:Eficient3DNon-LocalMeans Kernelwith
+- Nested ReuseStrategiesforEmbedded GPUs.ACMTrans.Arch.CodeOptim.22,3,Article90(September2025),
+- 22 pages. https://doi.org/10.1145/3744909
+- 1 Introduction
+- TheNon-LocalMeans(NLM)algorithm, proposed byAntoni Buadesetal.in2005 [4].is an
+- effective image denoising technique that reduces noise by exploiting pixel similarity, while pre-
+- serving important texturedetails.Ithasbeen provento exhibitexcellent performance invarious
+- image processing tasks,suchasfeatureextraction[11,12,36],imageclassification[28,37],and
+- objectdetection [39,42].Furthermore,theNLMalgorithmhasshownremarkable applicability in
+- industrialfields,includingmedicalimaging,autonomousdriving.embedded imaging devices in
+- laboratories, and security monitoring systems. Compared to traditional fltering methods, such as
+- mean and Gaussian flters, NLM outperformsin preserving fine texture details.In addition,un-
+- likeneuralnetwork-basedapproaches[20,36].themathematicalinterpretabilityofNLMandits
+- minimal reliance on labeled data make it a competitive choice in a wide range of applications [17]
+- 小涛@68018354226
+- In recent years,the proliferation of high-resolution 3Dimage datasets hasintroduced greater
+- computationalchallengesforimagedenoising techniques.The3DextensionofNLM hasbeen
+- proven to outperform traditional2Dslice-by-slice filtering methods [32].By leveragingnon-local
+- similarities across the entire 3Dneighborhood, 3DNLM captures spatial correlations inall dimen-
+- sions,resulting in superiordenoising performance compared to2Dmethods.Consequently,the3D
+- NLM algorithm is highly suitable for applications in critical industrial fields such as medical imag-
+- ing and remote sensing. Inmedical imaging.3DNLM denoising improves the reliability of lesion
+- detection and assessment in modalities such as magnetie resonance imaging (MRl) [7, 18,35].
+- computedtomography(CT)[16,40,41],andpositronemissiontomography(PET)[1,2,23].
+- Similarly. inremote sensing applications, including SyntheticAperture Radar (SAR)[3.19,33]
+- andmultispectral imagery [34, 38], NLM facilitates terrain mapping and environmental monitor-
+- ing.These applications notonly demand high-quality denoising results,but also require compu-
+- tatio
+- 同样的操作导入到zotero
+- strial applications with
+- fast
+- 0.0
+- nature of itsoperationsacross spatialdimensions (columns,rows,and channels).Specifically,the
+- algorithm involves calculating the similarity between each target voxel and other voxels within a
+- 3D cearch window nf cire (7m+ 1 (Fiomre 1a) The similaritv ofeach vnvel ie caleulated mcino
+- 13℃
+- Q搜索
+- 10:50
+- 晴朗
+- 2025/10/23
+
+## 01:00  `f_0023.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Attackand Defense: EnI ×3DGNLM: Efficient 3D×
+- 通过Zotero备份你的文库。设置同步了解更多
+- 不要再提问稍后提醒我×
+- Q所有字段和标签
+- 3D GNLM: Efficient 3D Non-Local Means
+- Kernel with Nested Reuse Strateqies for
+- 我的文库
+- 标题
+- 创建者
+- 下载
+- 我的出版物
+- 3D GNLM: Efficient 3D Non-Local Means Kernel with Nested Reuse Strategies for Embedded GPUs
+- Li等
+- 重复条目
+- 的基地>
+- Full Text PDF
+- 未分类条目
+- Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- Li等
+- 新建
+- 回收站
+- Full Text PDF
+- 文档
+- 名称
+- BigLittleMCA:ASpatially-Optimal Tiled HardwareAcceleratorforMCMC Image Processing |ACM Tra..
+- √今天
+- 图片
+- BigLittleMCA:ASpatially-Optimal Tiled Hardware Accelerator for MCMC Image Processing |ACM T.
+- 3736172
+- gECC:A GPU-based high-throughput framework for Elliptic Curve Cryptography |ACM Transactions o.
+- 音乐
+- Zotero-7.0.27_x64_setup
+- 视频
+- taco-2024-13-f08
+- 论文合集
+- taco-2024-134-f03(1)
+- 毕业论文1234
+- taco-2024-134-f03
+- 6801835422
+- 数秘理
+- 3730585
+- 本周早些时候
+- Jianying_16871147162117_installer(
+- ■此电脑
+- Windows (C:)
+- jianying_16871147162117_installer
+- OBS-Studio-32.0.1-Windows-x64-Ins
+- Data (D:)
+- 未确认292545.crdownload
+- 网络
+- 无标签可显示
+- 今年的早些时候
+- 我们本地的文献
+- 25个项目选中1个项目3.28MB
+- 0.0
+- 短标题 3DGNLM
+- 0.4
+- 网址https://dl.acm.org/doi/10.1145
+- 筛选标签
+- /3744909
+- 13^℃
+- a搜索
+- 10:51
+- 睛朗
+- 2025/10/23
+
+## 01:04  `f_0024.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Attack and Defense: EnI x
+- 3DGNLM:Efficient 3D×
+- 通过Zotero备份你的文库。设置同步了解更多
+- 不要再提问稍后提醒我×
+- Q所有字段和标签
+- 3736172
+- 我的文库
+- 标题
+- 创建者
+- 附件信息
+- 我的出版物
+- 3D GNLM: Eficient 3DNon-Local Means Kernel with Nested Reuse Strategies forEmbedded GPUs
+- Li等
+- 重复条目
+- Full Text PDF
+- Antack and Defense: Enhancing Robustness of Hinary
+- Hyper-Dimensional Computing
+- 未分类条目
+- Attack and Defense: Eraancing Robustness of Binary Hyper-Dimensional Computing
+- ui等
+- 回收站
+- Full Text PDF
+- Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- Li等
+- 3736172
+- BigLittleMCA:A Spatially-Optimal Tiled Hardware Accelerator for MCMC Image Processing |ACM Tra.
+- BigLitleMCA:ASpatially-Optimal Tiled Hardware Accelerator forMCMC Image Processing |ACMT..
+- gECC:AGPU-based high-throughput framework forElliptic CurveCryptography|ACMTransactions O.
+- 小涛@68018354226
+- 标题3736172
+- 文件名3736172.pdf
+- 无标签可显示
+- 页数25
+- 修改日期2025/10/2310:48:11
+- 00
+- 可以直接从件夹中拖入到zotero中
+- 已索引是
+- 0.0
+- 0个标签
+- 筛选标签
+- 0个相
+- 13°℃
+- Q搜索
+- 英女凸
+- 10:51
+- 睛朗
+- 2025/10/23
+
+## 01:06  `f_0025.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类2
+- Q所有字段和标签
+- 唱作者关系图
+- 三历史甘特图
+- 885
+- 我的文库
+- 16
+- 标题
+- 创建者
+- 评级
+- 影响因子
+- 期刊标签
+- Read Status
+- 分类1
+- 拉营面根以呈示进头
+- 1排序
+- 分类2
+- 自我的出版物
+- □重复条目
+- 21:27
+- 2120=
+- 未分类条目
+- 12
+- 回收站
+- 21:27:32
+- 21:27:40
+- 21:27:50
+- 21:28:00
+- 小涛
+- @6801835422
+- 0.0
+- 筛选嵌套标签
+- 此视图中有4个条目
+- $12°℃
+- Q搜索
+- 8:49
+- 睛朗
+- 2025/10/24
+
+## 01:08  `f_0026.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Q回
+- Q所有字段和标签
+- 作者关系图
+- 三历史甘特图
+- 88
+- 我的文库
+- 16
+- 标题
+- 创建者
+- 评级
+- 影响因子
+- 期刊标签
+- Read Status
+- 拉電面板以显示要头
+- 1排序
+- 分类1
+- >3D GNLM: Efficient 3D non-local means kernel Li等
+- 1.8
+- IF1.8SCIQ2中科院工程正在读
+- 分类2
+- 过站
+- ><>阅读历史记录
+- static
+- 我的出版物
+- Acase-based interpretable deep learning mod Barnett$
+- 23.9
+- IF23.9SC1Q1中科院工
+- □重复条目
+- >Anew class ofcarbonate-oxychloride solid ele Wang等
+- IF30.8 SCIQ1中科院工不读
+- 21:09
+- 00:00
+- 06:00
+- 未分类条目
+- 12
+- ><>Addon Item
+- 回收站
+- >Ancient european loanwords
+- Beekes
+- >Attack and Defense: Enhancing Robustness of
+- li等
+- IF1.8SCIQ2中科院工程
+- ■准备读
+- 1.8
+- 新建分类
+- 68018354226
+- >BigLittleMCA:A spatially-optimal tiled hardwai
+- >Engineering the interfacial water hydrogen-bo
+- Wang
+- 名称
+- SCIQ1 中科院化学
+- 不读
+- 未命名
+- >Evaluation of groundwater bacterial communit Chik
+- SCIQ1 中科院环境
+- >Eyeriss v2:AFlexible Accelerator for Emerging
+- Chen
+- 创建到：
+- SC1Q2 中科院工程
+- >gECC:AGPU-based high-throughput framewc
+- 我的文库
+- ■不读
+- jscitotenv.2020.140472
+- >The effect of KCl on the simultaneous removalHu等
+- 创建分类
+- Cancel
+- SCIQ1中科院化学已读完
+- >Trienzyme-like activities nanoreactor boosts tuDu
+- 2.1
+- SCIQ1中科院化学全新未读
+- Welcome to Better Notes
+- 1=t8
+- 我们可以创建个分类
+- 0.0
+- 筛选嵌套标签
+- 此视图中有16个条目
+- 12°℃
+- Q搜索
+- 8:49
+- 腾朗
+- 2025/10/24
+
+## 01:12  `f_0027.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 帮助
+- 分类1
+- Q所有字段和标签
+- Eyeriss v2: A Flexible Accelerator for
+- Emerging Deep Neural Networks on Mobile
+- 我的文库
+- 16
+- 标题
+- 创建者
+- 评级
+- 影响因子
+- 期刊标签
+- Read Status
+- Devices
+- 分类1
+- A case-based interpretable deep learning mod Barnett等
+- 23.9
+- IF23.9 SC1Q1中科院工
+- 信息
+- 分类2
+- >Eyeriss 2: A Flexible Accelerator for Emering
+- Chen等
+- 3.8
+- IF3.8SC1Q2
+- 中科院工程
+- 标题翻译
+- 分类3
+- >The effect of KCl on the simultaneous removal
+- Hu等
+- 9.7
+- IF9.7SCIQ1中科院化学已读完
+- 评级
+- 自我的出版物
+- >Trienzyme-like activities nanoreactor boosts tu Du等
+- 简记
+- 9.7
+- IF9.7SCIQ1 中科院化学全新未读
+- 重复条目
+- 条目类型期刊文章
+- 小涛@68018354226
+- 未分类条目
+- 12
+- 回收站
+- For Emerging Deep Nedral
+- Networks on Mobile Devices
+- 作者Chen,Yu-Hsin
+- 仪录
+- 作者
+- Yang,Tien-Ju
+- 作者
+- Emer, Joel
+- 作者Sze,Vivienne
+- 刊名
+- IEEE Journal on Emerging and
+- Selected Topics in Circuits and
+- Systems
+- IF3.8 SCIQ2 中科院工程技术3区
+- 卷次9
+- 期号2
+- 页码292-308
+- 日期2019-06
+- 系列
+- 系列标题
+- 系列描述
+- 刊名简称
+- 然后我们可以把献
+- 0.6
+- 语言
+- 6.3
+- dol
+- 10.1109/JETCAS.2019.2910232
+- 筛选嵌套标签
+- ISSN 2156-3365
+- 坛贴 Fveriscv2
+- 12^℃
+- Q搜索
+- 8:49
+- 睛朗
+- 2025/10/24
+
+## 01:16  `f_0028.jpg`
+
+- 接下来的所有插件
+- 均可以在网上下载
+- 8018354226
+- 或者主页加入我粉丝群，
+- 群里我已经打包了插件合集
+- 接下来的所有插件均可以下载
+
+## 01:26  `f_0029.jpg`
+
+- 小涛@68018354226
+- 插件安装
+- scipdf
+- 用来获取文献的pdf文件
+- 如果我们Zoteroconnector导入的献
+
+## 01:30  `f_0030.jpg`
+
+- 小涛@68018354226
+- 插件安装
+- scipdf
+- 用来获取文献的pdf文件
+- 没有PDF文件
+
+## 01:34  `f_0031.jpg`
+
+- 文件
+- 编辑
+- 查看
+- T具
+- 帮助
+- 我的文库
+- Defense:Enl x
+- 3DGNLM:Efficient3D×
+- 安装汉
+- 器扩展..
+- Q所有字段和标签
+- Attack and Defense: Enhancing Robustness
+- of Binary Hyper-Dimensional Computing
+- 我的文库
+- 插件
+- 创建者
+- 开发者
+- 信息
+- 分类1
+- Li等
+- :Efficient3DNon-Local MeansKernel withNested Reuse StrateqiesforEmbedded GPUs
+- 我的出版物
+- 条目类型期刊文章
+- 管理
+- d Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- ui等
+- 标题Attackand Defense:Enhancing
+- 重复条目
+- Full Text PDF
+- 小涛6801835422son f iny p
+- Robustnessof Binary Hyper-
+- 未分类条目
+- Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- 回收站
+- PDF
+- 作者Li,Haomin
+- 作者Liu,Fangxin
+- BigLittleMCA:A Spatially-Optimal Tiled Hardware Accelerator for MCMC Image Processing |ACM Tra..
+- 作者Wang，Zongwu
+- BigLittleMCA:ASpatially-Optimal Tiled Hardware AcceleratorforMCMC Image Processing |ACM
+- 作者Yang. Ning
+- gECC:AGPU-based high-throughput framework for EllipticCurveCryptography |ACM Transactions
+- 作者Huang, Shiyuan
+- 还有3个..
+- 刊名
+- ACM Transactions on
+- Architecture and Code
+- Optimization
+- 卷次22
+- 期号3
+- 页码1-25
+- 日期2025-09-30
+- 系列
+- 系列标题
+- 系列描述
+- 刊名简称ACMTrans.Archit.CodeOptim.
+- 语言en
+- DOI
+- 10.1145/3736172
+- 无标签可显示
+- ISSN
+- 1544-3566, 1544-3973
+- 点击上方工具
+- 短标题
+- Attack and Defense
+- https://dl.acm.org/doi/10.1145
+- 0.0
+- 网址
+- /3736172
+- 筛选标签
+- 访问时间2025/10/2310:51:34
+- 即将开始的比赛
+- Q搜索
+- 英收
+- 16:59
+- 财报
+- 2025/10/23
+
+## 01:36  `f_0032.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- Atta Plugins Manager
+- 文件()
+- 编辑(E)
+- Defense: Enhancing Robustness
+- yper-Dimensional Computing
+- 我的文库
+- 标是
+- 分类1
+- Manage Your Plugins
+- >3D
+- 我的出版物
+- 刊文章
+- 自Att
+- Plugins
+- 从Zotero plugins directory下载插件。
+- ttack and Defense: Enhancing
+- 重复条目
+- obustness of Binary Hyper-
+- 未分类条目
+- imensional Computing
+- VEAt
+- 小涛@68018354226
+- 回收站
+- , Haomin
+- iu, Fangxin
+- Big
+- lang, Zongwu
+- ang. Ning
+- gE
+- uang, Shiyuan
+- 有3个.
+- CM Transactions on
+- rchitecture and Code
+- ptimization
+- -25
+- 025-09-30
+- CM Trans. Archit.Code Optim.
+- 0.1145/3736172
+- 无标签可显示
+- 544-3566, 1544-3973
+- 点击齿轮
+- ttack and Defense
+- ttps://dl.acm.org/doi/10.1145
+- 0.0
+- 13736172
+- 筛选标签
+- 访问时间2025/10/2310:51:34
+- 即将开始的比赛
+- Q搜索
+- 英女
+- 16:59
+- 财报
+- 2025/10/23
+
+## 01:40  `f_0033.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- Atta Plugins Manager
+- 文件(F)编辑(E)
+- Defense: Enhancing Robustness
+- yper-Dimensional Computing
+- 我的文库
+- 标是
+- 分类1
+- Manage Your Plugins
+- >3D
+- 刊文章
+- 自我的出版物
+- 自Att
+- Plugins
+- ttack and Defense: Enhancing
+- 重复条目
+- 从Zotero plugins directory下载插件。
+- obustness of Binary Hyper-
+- 未分类条目
+- Att
+- imensional Computing
+- 回收站
+- , Haomin
+- iu, Fangxin
+- =Big
+- 小涛@68018354226
+- lang, Zongwu
+- ang, Ning
+- =gE
+- uang, Shiyuan
+- 有3个.
+- CM Transactions on
+- rchitecture and Code
+- ptimization
+- -25
+- 025-09-30
+- CM Trans.Archit.Code Optim.
+- 0.1145/3736172
+- 无标签可显示
+- 544-3566, 1544-3973
+- 然后找到SCIPDF这个插件安装
+- ttack and Defense
+- 02
+- ttps://dl.acm.org/doi/10.1145
+- 0.1
+- 13736172
+- 筛选标签
+- 访问时间2025/10/2310:51:34
+- 即将开始的比赛
+- Q搜索
+- 16:59
+- 财报
+- 2025/10/23
+
+## 01:44  `f_0034.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- Attackand Defense: Enl×
+- 3DGNLM:Efficient 3D×
+- Q所有字段和标签
+- BigLittleMCA: A Spatially-Optimal Tiled
+- Hardware Accelerator for McMC Image
+- 我的文库
+- 标题
+- 创建者
+- Processing | ACM Transactions on
+- 分类1
+- Architecture and Code Optimization
+- 3DGNLM:Eficient 3DNon-Local MeansKernel withNested Reuse Strategies forEmbedded GPUs
+- Li等
+- 我的出版物
+- 信息
+- Full Text PDF
+- 重复条目
+- 条目类型网页
+- Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- Li等
+- 未分类条目
+- 标题
+- BigLittleMCA:ASpatially-
+- Full TextPDF
+- Optimal Tiled Hardware
+- 回收站
+- Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- ui等
+- Accelerator for MCMC Image
+- Processing |ACM Transactions
+- PDF
+- on Architecture and Code
+- BigLittleMg
+- Optimization
+- 打开快照到新标签页
+- are Accelerator for MCMC Image Processing | ACM Tra..
+- 作者 (姓),(名)
+- BigLittle
+- Iware Acceleratorfor McMCImage-Processipg
+- 打开快照到新窗口
+- k for ipt 18354226
+- 网站标题
+- gECC:AGF
+- 在线查看
+- 网站类型
+- 日期
+- 打开文件目录
+- 短标题
+- 添加笔记
+- 网址
+- https://dl.acm.org/doi/10.1145
+- /3736171
+- 添加附件
+- 访问时间2025/10/2310:38:13
+- 查找全文
+- 语言
+- 版权
+- 添加到分类
+- 其他
+- 创建条目副本
+- 添加日期2025/10/2310:38:13
+- 除条目.
+- 修改日期2025/10/2310:38:13
+- 导出条目.
+- 摘要
+- 无标签可显示
+- 添加摘要..
+- 三用所选条目创建参考文献表..
+- 安装后鼠标右键没有PDF的献
+- 1个附件
+- 0.0
+- 生成条目报告.
+- 0.0
+- 筛选标签
+- 即将开始的比套
+- Q搜索
+- 英合女
+- 17:00
+- 财报
+- 2025/10/23
+
+## 01:48  `f_0035.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- Attack and Defense: Enl×
+- 3DGNLM:Efficient3D×
+- Q所有字段和标签
+- BigLittleMCA: A Spatially-Optimal Tiled
+- Hardware Accelerator for MCMC Image
+- 我的文库
+- 标题
+- 创建者
+- Processing | ACM Transactions on
+- 分类1
+- Architecture and Code Optimization
+- 3D GNLM: Eficient 3D Non-Local Means Kernel with Nested Reuse Strategies for Embedded GPUs
+- Li等
+- 自我的出版物
+- 信息
+- Full Text PDF
+- 重复条目
+- 条目类型网页
+- Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- Li等
+- 标题
+- 未分类条目
+- BigLittleMCA:ASpatially-
+- Full Text PDF
+- Optimal Tiled Hardware
+- 回收站
+- Accelerator for MCMC Image
+- Attack and Defense: Enhancing Robustpr ntpinm nimanninnt cnmn.inn
+- 查找全文
+- 11
+- Processing |ACM Transactions
+- PDF
+- on Architecture and Code
+- BigLittleMCA: A Spatially-Optimal Tiled
+- 正在处理
+- Optimization
+- 作者 (姓),(名)
+- BigLitleMCA:A Spatially-Optimal Til
+- 取消
+- 网站标题
+- gECC:AGPU-based high-throughput fr
+- 条目
+- 全文
+- 网站类型
+- 涛68018354226
+- 日期
+- 短标题
+- 网址
+- https://dl.acm.org/doi/10.1145
+- /3736171
+- 访问时间
+- 2025/10/23 10:38:13
+- 语言
+- 版权
+- 其他
+- 添加日期2025/10/2310:38:13
+- 修改日期2025/10/2310:38:13
+- 摘要
+- 无标签可显示
+- 添加摘要.
+- 点击查找全
+- 1个附件
+- 55
+- 151
+- 筛选标签
+- 即将开始的比赛
+- Q 搜索
+- 英合女
+- 17:00
+- 财报
+- 2025/10/23
+
+## 01:50  `f_0036.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往
+- 工具
+- 帮助
+- 我的文库
+- Attack and Defense:Enl×
+- 3DGNLM:Efficient3D×
+- BigLittleMCA: A Spatill ×
+- AAT
+- 小涛@68018354226
+- 就可以获得PDF了
+- 0.0
+- 体育头条
+- Q搜索
+- 英k
+- 17:01
+- 火筋vs雷主..
+- 2025/10/23
+
+## 01:52  `f_0037.jpg`
+
+- 插件安装
+- Zoterostyle
+- 浏览文献信息
+- 这个插件可以获得献的各种信息
+
+## 01:54  `f_0038.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Plugins Manager
+- 文件(F)
+- 编辑(E)
+- the interfacial water hydrogen-
+- rk for enhanced alkaline
+- 我的文库
+- volution
+- 分类1
+- Manage Your Plugins
+- >3D
+- 自我的出版物
+- > En
+- Plugins
+- 刊文章
+- 重复条目
+- > < Ad
+- Enabled
+- ngineering the interfacial water
+- 未分类条目
+- >Big
+- ydrogen-bond network for
+- Sci-PDF
+- nhanced alkaline hydrogen
+- 回收站
+- volution
+- Download PDF from Sci-Hub automaticallyFor Zotero7
+- > =gE
+- lang, Longyu
+- hang, Yiming
+- >Att
+- 从Zotero plugins directory下载插件。
+- hang, Chengyu
+- ldayisenga, Fabrice
+- lang, Xiangyang
+- hao, Renyuan
+- u, Zhisheng
+- purnal ofColloid and Interface
+- cience
+- 小涛@68018354226
+- 04
+- 39307
+- 026-02-15
+- Alkaine hydrogen evolution …
+- Electronic modulation
+- Jurnal of Colloid and Interface
+- Interfacial hydrogen-bond n.
+- cience
+- PrNi alloy
+- 0.1016/jcis.2025.139307
+- ISSN 0021-9797
+- 筛选标签
+- 短标题
+- 11°℃
+- Q搜索
+- 18:52
+- 腾朗
+- 2025/10/23
+
+## 01:56  `f_0039.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Plugins Manager
+- 文件(F)
+- 编辑 (e)
+- the interfacial water hydrogen-
+- rk for enhanced alkaline
+- 我的文库
+- volution
+- 分类1
+- Manage Your Plugins
+- >3D
+- 自我的出版物
+- > En
+- Plugins
+- 刊文章
+- 重复条目
+- > <>Ad
+- Enabled
+- ngineering the interfacial water
+- ydrogen-bond network for
+- 未分类条目
+- >Big
+- Sci-PDF
+- hhanced alkaline hydrogen
+- 回收站
+- volution
+- Download PDF from Sci-Hub automaticallyFor Zotero7
+- > = gE
+- lang, Longyu
+- hang, Yiming
+- >Att
+- 从Zotero plugins directory下载插件。
+- hang, Chengyu
+- ldayisenga, Fabrice
+- lang,Xiangyang
+- hao, Renyuan
+- u, Zhisheng
+- purnal of Colloid and Interface
+- cience
+- 04
+- 小涛@68018354226
+- 39307
+- 026-02-15
+- Alkaline hydrogen evolution ..
+- Electronic modulation
+- purnal of Colloid and Interface
+- Interfacial hydrogen-bond n.
+- cience
+- PtNi alloy
+- 安装插件的式
+- 00
+- 0.1016/jcis.2025.139307
+- 0.0
+- ISSN 0021-9797
+- 筛选标签
+- 短标题
+- 11°℃
+- Q搜索
+- 中小女
+- 18:52
+- 腾朗
+- 2025/10/23
+
+## 01:58  `f_0040.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Plugins Manager
+- Select plugin to install
+- the interfacial water hydrogen-
+- rk for enhanced alkaline
+- 我的文库
+- 此电脑Data(D:）>Zoteroplugins
+- 在plugins 中搜索
+- volution
+- 分类1
+- >3D
+- 组织·
+- 新建文件夹
+- 自我的出版物
+- >En
+- 毕业论文1234
+- 名称
+- 修改日期
+- 类型
+- 大小
+- 刊文章
+- 重复条目
+- >< Ad
+- scite-zotero-plugin-2.0.4.xpi
+- 2025/10/2311:35
+- XPI文件
+- ngineering the interfacial water
+- 毕业论文相关
+- ydrogen-bond network for
+- 未分类条目
+- >Big
+- □translate-for-zotero.xpi
+- plugins
+- 2025/10/2311:17
+- XPI文件
+- hhanced alkaline hydrogen
+- 回收站
+- volution
+- □zotcard-3.3.0.xpi
+- 2025/10/2311:00
+- XPI文件
+- 1,2
+- > =gE
+- lang, Longyu
+- zotero7-scholaread-zh.xpi
+- 2025/10/2310:29
+- XPI文件
+- hang, Yiming
+- >Att
+- 此电脑
+- □zotero-pdf-preview.xpi
+- 2025/10/2312:28
+- XPI文件
+- hang, Chengyu
+- >Ar
+- Windows(C:)
+- zotero-reading-list.xpi
+- 2025/10/2311:07
+- XPI文件
+- Idayisenga, Fabrice
+- >Data (D:)
+- □ zotero-reference.xpi
+- 2025/10/23 11:16
+- XPI文件
+- lang, Xiangyang
+- 网络
+- zotero-style.xpi
+- hao, Renyuan
+- 2025/10/2310:57
+- XPI文件
+- 1,2
+- u, Zhisheng
+- Durnal of Colloid and Interface
+- 文件名(N)：zotero-stylexpi
+- Plugins
+- cience
+- 打开(O)
+- 取消
+- 04
+- 小涛@68018354226
+- 39307
+- 026-02-15
+- Alkaline hydrogen evolution…
+- Electronic modulation
+- purnal of Colloid and Interface
+- Interfacial hydrogen-bond n.
+- cience
+- PtNi alloy
+- 选择zoterostyle这个插件安装
+- 28
+- 0.1016/jcis.2025.139307
+- 26.
+- ISSN 0021-9797
+- 筛选标签
+- 短标题
+- 11°℃
+- Q搜索
+- 18:53
+- 腾朗
+- 2025/10/23
+
+## 02:00  `f_0041.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Q所有字段和标签
+- Engineering the interfacial water hydrogen-
+- bond network for enhanced alkaline
+- 我的文库
+- 标题
+- 创建者
+- hydrogen evolution
+- 分类1
+- >3DGNLM:
+- D Non-Local Means Kernel with Nested Reuse Strategies for Embedded GPUs
+- Li等
+- 信息
+- 自我的出版物
+- 自Engineerin
+- acial water hydrogen-bond network for enhanced alkaline hydrogen evolution
+- Wang等
+- 重复条目
+- ><>Addon Item
+- 简记
+- 未分类条目
+- >BigLittleMCA: A Spatially-Optimal Tiled Hardware Accelerator for MCMC Image Processing |ACM Trans
+- 条目类型期刊文章
+- 回收站
+- >Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- li等
+- 标题
+- Engineering the interfacial water
+- hydrogen-bond network for
+- >gECC:AGPU-based high-throughput frameworkfor EllipticCurveCryptography |ACM Transactionson
+- enhanced alkaline hydrogen
+- >Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- Li等
+- evolution
+- 作者Wang, Longyu
+- >Anew class of carbonate-oxychloride solid electrolytes for high-performance sodium-ion all-solid-statWang等
+- 作者Zhang,Yiming
+- 作者
+- Zhang, Chengyu
+- 作者
+- Ndayisenga, Fabrice
+- 作者
+- Wang, xiangyang
+- 作者
+- Zhao, Renyuan
+- 作者Yu, Zhisheng
+- 刊名
+- Journal of Colloid and Interface
+- Science
+- 卷次704
+- 涛@68018354226
+- 期号
+- 页码139307
+- 日期2026-02-15
+- Alkaline hydrogen evolution
+- 系列
+- Electronic modulation
+- Interfacial hydrogen-bond n.
+- 系列标题
+- PrNi alloy
+- 系列描述
+- 00
+- 刊名简称
+- Journal ofColloid and Interface
+- Science
+- 0.0
+- 语言
+- 筛选标签
+- DO110.1016/ijcis.2025.139307
+- 11°℃
+- Q 搜索
+- 18:53
+- 腾朗
+- 2025/10/23
+
+## 02:02  `f_0042.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Q所有字段和标签
+- Engineering the interfacial water hydrogen-
+- bond network for enhanced alkaline
+- 我的文库
+- 标题
+- √创建者
+- 创建者
+- hydrogen evolution
+- 分类1
+- >3DGNLM:
+- DN
+- Reuse Strateqies for Embedded GPUs
+- li等
+- 信息
+- 条目类型
+- 我的出版物
+- 自Engineerir
+- facl
+- 日期
+- or enhanced alkaline hydrogen evolution
+- Wang等
+- 重复条目
+- ><>Addon Item
+- 简记
+- 未分类条目
+- >BigLittleMCA:A Spatially
+- Dr for MCMC Image Processing |ACM Trans
+- 条目类型期刊文章
+- 回收站
+- 出版社
+- >食食Attackand C
+- inary Hyper-Dimensional Computing
+- li等
+- 标题
+- Engineering the interfacial water
+- 出版物
+- >gECC:A GPU-based high
+- hydrogen-bond network for
+- Curve Cryptography |ACM Transactions on
+- enhanced alkaline hydrogen
+- 添加日期
+- >Attack and Defense: Enh,
+- Dimensional Computing
+- Li等
+- evolution
+- 修改日期
+- igh-performance sodium-ion all-solid-statWang等
+- 作者Wang, Longyu
+- >A new class of carbonate
+- 其他
+- 作者Zhang,Yiming
+- 附件
+- 作者
+- Zhang, Chengyu
+- 笔记
+- 作者
+- Ndayisenga, Fabrice
+- 作者
+- Wang, Xiangyang
+- 标签
+- 作者
+- Zhao, Renyuan
+- #标签
+- 作者Yu,Zhisheng
+- 影响因子
+- 刊名
+- Journal of Colloid and Interface
+- Science
+- 状态
+- 卷次704
+- 评级
+- 期号
+- 简记
+- 小涛@68018354226
+- 页码139307
+- 日期
+- 2026-02-15
+- Alkaline hydrogen evolution ..
+- 系列
+- Electronic modulation
+- 阅读时间
+- Interfacial hydrogen-bond n..
+- 期刊标签
+- 系列标题
+- PtNi alloy
+- 系列描述
+- 更多列
+- 安装后标右键上标题
+- 0.0
+- 刊名简称
+- Journal of Colloid and Interface
+- Science
+- 0.0
+- 二次排序（阅读
+- 语言
+- 筛选标签
+- 将列移至左侧
+- DO110.1016/jjcis.2025.139307
+- 11°℃
+- 恢复列顺序
+- 18:53
+- 睛朗
+- 2025/10/23
+
+## 02:04  `f_0043.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Q所有字段和标签
+- Engineering the interfacial water hydrogen-
+- bond network for enhanced alkaline
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- hydrogen evolution
+- 分类1
+- >3D GNLM: Eficient 3DNon-Local Means Kernel with Nested Reuse Strateqies for EmbeddeLi等
+- 信息
+- 我的出版物
+- Engineering the interfacial water hydrogen-bond network for enhanced alkaline hydrogen Wang 等
+- 重复条目
+- ><>Addon Item
+- 简记
+- 未分类条目
+- >BigLittleMCA: A Spatially-Optimal Tiled Hardware Accelerator for MCMC Image Processing
+- 条目类型期刊文章
+- 回收站
+- >Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- Li等
+- 标题Engineering the interfacial water
+- hydrogen-bond network for
+- >gECC:AGPU-based high-throughput framewdak for Elliptic Curve Cryptography |ACMTra
+- enhanced alkaline hydrogen
+- >Attack and Defense: Enhancing Robustness of Binary Hyper-Dimensional Computing
+- Li等
+- evolution
+- 作者Wang, Longyu
+- >Anew class of carbonate-oxychloride solid electrolytes for high-performance sodium-ion:Wang 等
+- 作者Zhang，Yiming
+- 作者
+- Zhang, Chengyu
+- 作者Ndayisenga， Fabrice
+- 作者
+- Wang, Xiangyang
+- 作者
+- Zhao, Renyuan
+- 作者Yu, Zhisheng
+- 刊名Journal of Collidand Interface
+- Science
+- 卷次704
+- 期号
+- 页码139307
+- 日期2026-02-15
+- Alkaline hydrogen evolution .
+- 小涛@68018354226
+- 系列
+- Electronic modulation
+- Interfacial hydrogen-bond n..
+- 系列标题
+- PtNi lloy
+- 系列描述
+- 我们可以添加影响因子期刊标签评级
+- 0.0
+- 刊名简称Journal of Colloid and Interface
+- Science
+- 0.0
+- 语言
+- 筛选标签
+- DO110.1016/jjcis.2025.139307
+- 11°℃
+- Q搜索
+- 18:53
+- 晒朗
+- 2025/10/23
+
+## 02:08  `f_0044.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Q所有字段和标签
+- Engineering the interfacial water hydrogen-
+- bond network for enhanced alkaline
+- 我的文库
+- 标题
+- 创建者
+- 标签
+- 影响因子
+- 评级
+- 期刊标签
+- hydrogen evolution
+- 分类1
+- gECC:AGPU-based high-throughputframeworkforEllipticCurv
+- 信息
+- 我的出版物
+- >BigLittleMCA: A Spatially-Optimal Tiled Hardware Accelerator foi
+- 评级
+- 重复条目
+- ><>Addon Item
+- 简记
+- 未分类条目
+- >Anew class of carbonate-oxychloride solid electrolytes for high-Wang等
+- 条目类型期刊文章
+- 回收站
+- >Engineering the interfacial water hydrogen-bond network for en Wang 等
+- 标题Engineering the interfacial water
+- >3D GNLM: Efficient 3D Non-Local Means Kernel with Nested Pn.1i
+- hydrogen-bond network for
+- enhanced alkaline hydrogen
+- Rating
+- >Attack and Defense: Enhancing Robustness of Binary Hyper-[
+- evolution
+- >Attack and Defense:Enhancing Robustness of Binary Hyper-[
+- 作者Wang, Longyu
+- Selected Star
+- 作者zhang,Yiming
+- Unselected Star
+- 作者
+- Zhang, Chengyu
+- Padding
+- 作者
+- Ndayisenga, Fabrice
+- 作者
+- Wang, Xiangyang
+- Set
+- Cancel
+- 作者
+- Zhao,Renyuan
+- 作者Yu,Zhisheng
+- 刊名
+- Journal of Colloid and Interface
+- Science
+- 卷次704
+- 期号
+- 页码139307
+- 日期2026-02-15
+- Alkaline hydrogen evolution ...
+- 系列
+- Electronic modulation
+- Interfacial hydrogen-bond n...
+- 涛@680183评级以自定义一些我们喜欢的图案
+- 系列标题
+- PtNi alloy
+- 系列描述
+- 03
+- 刊名简称Journal of Colloid and Interface
+- Science
+- 语言
+- 筛选标签
+- DO110.1016/jjcis.2025.139307
+- 11°℃
+- Q搜索
+- 18:54
+- 睛朗
+- 2025/10/23
+
+## 02:12  `f_0045.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具 帮助
+- 我的文库
+- 通过zotero备份你的文库。
+- 设置同步了解更多
+- 不要再提问稍后提醒我
+- Q所有字段和标签
+- Attack and Defense: Enhancing Robustness
+- of Binary Hyper-Dimensional Computing
+- 我的文库
+- 标题
+- 创建者
+- 标签
+- 影响因子
+- 评级
+- 期刊标签
+- 信息
+- 分类1
+- >gECC:A GPU-based high-throughput framework for Ellptic Curv
+- 我的出版物
+- 评级
+- >BigLittleMCA:ASpatially-Optimal Tiled Hardware Accelerator foi
+- 食食食食
+- 简记
+- □重复条目
+- ><>Addon Item
+- 条目类型期刊文章
+- 5未分类条目
+- >Anewclassof carbonate-oxychloride solid electrolytesfor high-Wang等
+- 回收站
+- 标题
+- Attack and Defense:Enhancing
+- >Engineering the interfacial water hydrogen-bond network for en
+- Wang等
+- Robustness of Binary Hyper-
+- Dimensional Computing
+- >3DGNLM:Efficient 3DNon-Local Means Kernel withNested ReLLi等
+- 作者Li, Haomin
+- >Attack and Defense:Enhancing Robustness of Binary Hyper-Dim Li等
+- 作者Liu,Fangxin
+- Atck and Defense: Enhancing Robustness of Binary Hyper-Dim Li等
+- 作者Wang, Zongwu
+- 作者
+- Yang, Ning
+- 作者Huang, Shiyuan
+- 还有3个...
+- 刊名
+- ACM Transactions on
+- Architecture and Code
+- Optimization
+- 卷次22
+- 期号3
+- 页码1-25
+- 日期2025-09-30
+- 系列
+- Alkaline hydrogen evolution …
+- 系列标题
+- Electronic modulation
+- 系列描述
+- Interfacial hydrogen-bond n...
+- 刊名简称ACM Trans.Archit.Code Optim.
+- 00
+- PtNi alloy
+- 语言en
+- 小涛
+- 0.0
+- @68018354226
+- DOI10.1145/3736172
+- 筛选标
+- ISSN 1544-3566, 1544-3973
+- 11°℃
+- Q 搜索
+- 英女
+- 18:56
+- 睛朗
+- 2025/10/23
+
+## 02:16  `f_0046.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- 通过zotero备份你的文库。
+- 设置同步了解更多
+- 不要再提问稍后提醒我
+- Q所有字段和标签
+- 3D GNLM: Efficient 3D Non-Local Means
+- Kernel with Nested Reuse Strategies for
+- 血我的文库
+- 标题
+- 创建者
+- 标签
+- 影响因子
+- 评级
+- 阅读时间
+- 期刊标签
+- Embedded GPUs
+- 分类1
+- gECC:AGPU-based high-throughput framework forEllip
+- 50s
+- 信息
+- 我的出版物
+- >BigLittleMCA:A Spatially-Optimal Tiled Hardware Accelei
+- 评级
+- 重复条目
+- ><>Addon Item
+- 简记
+- 未分类条目
+- 条目类型期刊文章
+- >Anew class of carbonate-oxychloride solid electrolytes fcWang等
+- 1m
+- 回收站
+- >Engineering the interfacial water hydrogen-bond networ Wang等
+- 标题3DGNLM:Efficient 3DNon-
+- 自3D GNLM: Efficient 3D Non-Local Means Kernel with Nes Li等
+- Local Means Kernel with Nested
+- Reuse Strategies for Embedded
+- >Attack and Defense: Enhancing Robustness of Binary HyF Li等
+- 1m
+- GPUs
+- 作者Li, Xiang
+- >Attack and Defense: Enhancing Robustness of Binary HyFLi等
+- 50s
+- 作者 Chang，Qiong
+- 作者Li,Yun
+- 作者
+- Miyazaki, Jun
+- 刊名
+- ACM Transactions on
+- Architecture and Code
+- Optimization
+- 卷次22
+- 期号3
+- 页码1-22
+- 日期2025-09-30
+- 系列
+- 系列标题
+- Alkaline hydrogen evolution
+- Electronic modulation
+- 系列描述
+- Interfacial hydrogen-bond n..
+- 刊名简称ACMTrans.Archit.Code Optim.
+- 来显示这篇文献我们读了多久
+- 语吉en
+- 0.0
+- PtNi alloy
+- 0.0
+- 小涛@680183542光
+- dol
+- 10.1145/3744909
+- 筛选标签
+- ISSN
+- 1544-3566, 1544-3973
+- 短标题3DGNIM
+- 11°℃
+- Q 搜索
+- 英水
+- 18:56
+- 睛朗
+- 2025/10/23
+
+## 02:22  `f_0047.jpg`
+
+- 我们需要安装这个绿青蛙
+- 小涛@68018354226
+
+## 02:24  `f_0048.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLittlet
+- 出版物
+- AGPU-based hig x
+- 添加日期
+- 通过Zotero备份你的文库。
+- 设置同步了解更多
+- 不要再提问稍后提醒我
+- 修改日期
+- 其他
+- 所有字段和标签
+- Trienzyme-like activities nanoreactor boosts
+- tumor ferroptosis and mild photothermal
+- 我的文库
+- 标题
+- √附件
+- 创建者
+- therapy <i>via</i> gas/starvation synergy
+- 分类1
+- >The effect of K
+- 笔记
+- IofNO and tolueneonCeO2-TiO2ciHu等
+- 信息
+- 我的出版物
+- Trienzyme-like
+- 标签
+- imor ferroptosis and mild photother Du等
+- 重复条目
+- #标签
+- 简记
+- 未分类条目
+- 影响因子
+- 条目类型期刊文章
+- 回收站
+- 状态
+- 标题Trienzyme-like activities
+- nanoreactor boosts tumor
+- 评级
+- ferroptosis and mild
+- 简记
+- photothermal therapy
+- <i>via</i> gas/starvation
+- 标注
+- synergy
+- 同读时间
+- 作者Du,Huan
+- 作者
+- Qi,Guiqiang
+- 期肝标签
+- 作者
+- Zhao, Minghui
+- 更多列
+- 作者
+- Xie, Junyu
+- 二次排序（标题)
+- 作者
+- Dai,Shouping
+- 还有5个
+- 将列移至左侧
+- 刊名
+- Journal of Colloid and Interface
+- 恢复列顺序
+- Science
+- IF9.7 SCIQ1 中科院化学1区
+- 视图组
+- 卷次704
+- 期号
+- 视图组
+- 页码
+- 139273
+- 视图组
+- 日期
+- 2026-02-15
+- 先把刚刚添加的东西都给取消
+- 系列
+- 0.1
+- 视图组
+- 系列标题
+- 0.0
+- 小涛68018354226
+- 系列描述
+- 筛选嵌套标签
+- 刊名简称
+- Journal of Colloid and Interface
+- ccionco
+- $10^℃
+- 视图组
+- Q搜索
+- 英合女
+- 19:21
+- 睛朗
+- 2025/10/23
+
+## 02:28  `f_0049.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 分类1
+- BigLitleMCA:A Spatill ×gE plucins Manager
+- 通过Zotero备份你的文库。
+- 设置
+- Select plugin to install
+- ，此电脑，Data(D:)Zotero>plugins
+- 在plugins 中搜索
+- 我的文库
+- 组织·
+- 新建文件夹
+- 分类1
+- 毕业论文1234
+- 名称
+- 修改日期
+- 类型
+- 大小
+- 我的出版物
+- 毕业论文相关
+- better-notes-for-zotero.xpi
+- 2025/10/2311:02
+- XPI文件
+- 5,0
+- □重复条目
+- plugins
+- chartero.xpi
+- 2025/10/23 11:10
+- XPI文件
+- 未分类条目
+- green-frog.xpi
+- 回收站
+- 2025/10/2311:05
+- XPI文件
+- night.xpi
+- ■此电脑
+- 2025/10/2311:29
+- XPI文件
+- sci-pdfxpi
+- XPI文件
+- Windows (C:)
+- 2025/10/23 10:55
+- scite-zotero-plugin-2.0.4.xpi
+- 2025/10/23 11:35
+- XPI文件
+- Data (D:)
+- Sci-Hub automatically ForZotero7
+- □ translate-for-zotero.xpi
+- 2025/10/23 11:17
+- XPI文件
+- 网络
+- zotcard-3.3.0.xpi
+- 2025/10/23 11:00
+- XPI文件
+- 1.21
+- 下载插件。
+- 文件名（N)：
+- Plugins
+- 打开(0)
+- 取消
+- 1≤t8
+- 9.2
+- 小涛@68018354226
+- 0.0
+- 筛选嵌套标签
+- 刊名简称Journal of Colloid and Interface
+- Ccianco
+- $10^℃
+- Q搜索
+- 19:21
+- 睛朗
+- 2025/10/23
+
+## 02:30  `f_0050.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 分类1
+- 通过Zotero备份你的文库。设置同步了解更多
+- 文件(F) 编辑(日)
+- 血我的文库
+- 标题
+- Manage Your Plugins
+- 分类1
+- >The effect of Kcl on the simultaneous rem
+- Plugins
+- 我的出版物
+- >Trienzyme-like activities nanoreactor boos
+- Enabled
+- 重复条目
+- 未分类条目
+- Ethereal Style
+- 回收站
+- Style for Zotero
+- Green Frog
+- Zotero plugin for update journal information from easyScholar
+- Sci-PDF
+- Download PDF from Sci-Hub automatically For Zotero7
+- 从Zotero plugins directory下载插件。
+- 小涛@68018354226
+- 筛选嵌套标签
+- 刊名简称Journal of Colloid and Interface
+- Ccianco
+- $10^℃
+- Q搜索
+- 英女
+- 19:21
+- 睛朗
+- 2025/10/23
+
+## 02:32  `f_0051.jpg`
+
+- easyscholar-搜索
+- easyScholar|显示期刊等级\SCl分×十
+- https://cn.bing.com/search?pglt=43&q=easyscholar&cvid=646f5cdfof624e50953d91f8b8d2ec6f&gs_Icrp=EgRIZGdIKgYIABBFGDkyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAY.☆
+- 登录
+- 国内版
+- 国际版
+- Bing
+- easyscholar
+- 51
+- 网质页
+- 图片
+- 视频
+- 学术
+- 词典
+- 地圈
+- 更多
+- 工具
+- 约3,420,000个结果
+- EasyScholar
+- 深入了解easyscholar
+- https://microsoftedge.microsoft.com/addons/detail/bpepicgagmdchlkjeeiekpoaf.
+- 免3.8/5青食食食合229·easyScholar
+- Qeasyscholar官网
+- 显示各种文献排名，并目提供翻译、文献收藏功能，助力科研
+- 从Edge加载项商店获取
+- Qeasyscholar密钥
+- Qeasyscholar密钥申请
+- easyScholar
+- https://www.easyscholar.cc
+- Qeasyscholar插件下载
+- easyScholar|显示期刊等级\SCI分区
+- 2025年10月3日，easyScholar浏览器扩展
+- Qeasyscholar登录
+- easyScholar下载界面
+- 页面未找到
+- easyScholar browser extension helps ..
+- easyScholar浏览器扩展
+- easyscholar Zotero
+- 忘记密码
+- 登录
+- A free image hosting service powered by...
+- 使用Chevereto帐户登录以访问免费的图
+- Qeasyscholar不显示
+- 仅显示来自easyscholar.cc的搜索结果
+- 安装后进入easyScolar这伞网站用
+- 6.8
+- 16.8
+- 涛@68018354226
+- Microsoft Edge Addons
+- https://microsoftedge.microsoft.com>addomdef
+- 10^℃
+- Q搜索
+- 19:22
+- 晴朗
+- 2025/10/23
+
+## 02:34  `f_0052.jpg`
+
+- easyscholar-搜索
+- easyScholar|显示期刊等级\SCl分X
+- https://www.easyscholar.cc
+- 登录
+- 公告：2025年6月18日发布的JCR分区、影响因子已经更新完毕
+- 立即订阅→
+- 资讯，如何在Zotero上与easyScholar联动
+- 立即查看
+- easyScholar
+- 主页
+- 特性
+- 关于
+- 常见问题
+- 用户评价
+- 价格
+- 联系我们
+- 登录
+- 注册
+- easyScholar
+- 一款助力科研的浏览器扩展！
+- 目前已经有10W+用户
+- 正在使用easyScholar来提高阅读文献的效率！
+- 立即下载
+- 了解更多→
+- 小涛@
+- 8018354226
+- $10^℃
+- Q搜索
+- 19:22
+- 晴朗
+- 2025/10/23
+
+## 02:38  `f_0053.jpg`
+
+- a easyscholar-搜索
+- easyScholar|显示期刊等级\SCl分×
+- https://www.easyscholar.cc/console/user/open
+- 登录
+- 后台管理（可以适当缩小放大页面，以取得更好的浏览体验）
+- A><^A
+- 8用户信息
+- 6密钥
+- 已调
+- 我的信息
+- Secretkey
+- 用次
+- 285
+- 用户
+- 刷新
+- 我的邀请
+- 开放接口
+- 快速
+- https://www.easyscholar.cc/open/getPublicationRank?
+- 测试接口
+- 期刊名字
+- 调用接口
+- 生成
+- 登录信息
+- secretKey=8da3281d36174bb0b4912264092d43838xpublicationName=
+- 接口
+- □文献管理
+- 期刊等级查询接口文档
+- Q期刊等级查询
+- □自定义数据集
+- 产品概述
+- 考虑到众多第三方应用有查询期刊等级的需求，于是开放此接口供用户免登录查询。此接口相比于扩展接口，速度更快，稳定性更
+- 强，逻辑更加清楚，免密操作更安全。
+- 注意事项
+- 1.会员服务中所涉及的期刊等级查询功能并非此api接口。该接口不与会员服务绑定，目前免费对所有用户开放，祝各位科研工作
+- 者一切顺利！
+- 点击开放接口
+- 3.该接口不涉及登录操作，不会挤占当前用户的著录
+- $10^℃
+- Q 搜索
+- 中女
+- 19:23
+- 睛朗
+- 2025/10/23
+
+## 02:44  `f_0054.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLittleMCA:A Spatiall×
+- gEcc:A GPU-based higl×
+- 通过Zotero备份你的文库。
+- 设置同步了解更多
+- 不要再提问稍后提醒我
+- Q所有字段和标签
+- Trienzyme-like activities nanoreactor boosts
+- tumor ferroptosis and mild photothermal
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- therapy <i>via</i> gas/starvation synergy
+- 分类1
+- >The effect of KCl on the simultaneous removal of NO and toluenHu等
+- 信息
+- 我的出版物
+- Trienzyme-like activities nanoreactor boosts tumor ferroptosis ar Du等
+- 评级
+- □重复条目
+- 简记
+- 未分类条目
+- 条目类型期刊文章
+- 回收站
+- 标题Trienzyme-like activities
+- nanoreactor boosts tumor
+- ferroptosis and mild
+- photothermal therapy
+- <i>via</i> gas/starvation
+- synergy
+- 作者Du, Huan
+- 作者
+- Qi, Guiqiang
+- 作者
+- Zhao, Minghui
+- 作者
+- xie,Junyu
+- 作者
+- Dai, Shouping
+- 还有5个…
+- 刊名
+- Journal of Colloid and Interface
+- Science
+- IF9.7 SCIQ1 中科院化学1区
+- 卷次704
+- 期号
+- 页码
+- 139273
+- 日期
+- 2026-02-15
+- 编辑设置
+- 系列
+- 0.0
+- 系列标题
+- 0.0
+- 小涛@68018354226
+- 系列描述
+- 筛选嵌套标签
+- 刊名简称
+- Journal of Colloid and Interface
+- crionco
+- $10^℃
+- Q搜索
+- 19:23
+- 睛朗
+- 2025/10/23
+
+## 02:46  `f_0055.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLittleMCA:A Spatiall×gECC:AGPU-based higx
+- 通过Zotero备份你的文库。
+- 设置同步了解更多
+- Zotero设置
+- 不要再提问稍后提醒我
+- Trienzyme-like activities nanoreactor boosts
+- Q搜索
+- 常规
+- tumor ferroptosis and mild photothermal
+- 我的文库
+- 标题
+- therapy<i>via</i>gas/starvation synergy
+- 绿青蛙
+- 分类1
+- >The effect of KCl or
+- 乙同步
+- 信息
+- 我的出版物
+- Trienzyme-like acti
+- 期刊更新设置
+- 评级
+- 重复条目
+- easyScholar密钥:
+- 简记
+- 未分类条目
+- 自前还没有easyScholar密钥?点击注册申请密钥
+- 条目类型期刊文章
+- 回收站
+- 标题Trienzyme-like activities
+- 更新期刊信息之前清空"其他“字段
+- nanoreactor boosts tumor
+- 2高级
+- ferroptosis and mild
+- 添加条目时更新期刊信息
+- photothermal therapy
+- <i>via</i> gas/starvation
+- 添加条目时设置文献题目为句首字母大写
+- synergy
+- 作者Du,Huan
+- 绿青蛙
+- 添加条目时设置期刊名称为词首字母大写
+- 作者
+- Qi,Guiqiang
+- PDF下载
+- 更新期刊缩写
+- 作者
+- Zhao, Minghui
+- 期刊缩写带点
+- 作者
+- xie, Junyu
+- Style
+- 作者
+- Dai,Shouping
+- 如果以下类型条目查询不到，在期刊缩写处使用期刊全称：
+- 还有5个…
+- 刊名 Journal of Collid and Interface
+- 英文条目
+- 中文条目
+- Science
+- IF9.7 SCIQ1 中科院化学1区
+- 分区与影响因子设置
+- 卷次704
+- JCR分区
+- 中科院基础版
+- 期号
+- 页码
+- 139273
+- 中科院升级版
+- 影响因子(IF)
+- 日期
+- 2026-02-15
+- 系列
+- 0.9
+- 系列标题
+- 小涛@68018354226
+- 24
+- 筛选嵌套标签
+- Journal of Colloid and Interface
+- crionco
+- $10^℃
+- Q搜索
+- 19:23
+- 睛朗
+- 2025/10/23
+
+## 02:50  `f_0056.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLitleMCA:ASpatiall×gECC:AGPU-based hig×
+- 通过Zotero备份你的文库。
+- 设置同步了解更多
+- Zotero设置
+- 不要再提问稍后提醒我
+- Trienzyme-like activities nanoreactor boosts
+- Q搜索
+- 常规
+- tumor ferroptosis and mild photothermal
+- 我的文库
+- 标题
+- 英文条目
+- 中文条目
+- therapy<i>via</i>gas/starvation synergy
+- 分类1
+- >Theeffect of KCl or
+- 乙同步
+- 信息
+- 我的出版物
+- Trienzyme-like acti
+- 分区与影响因子设置
+- 评级
+- 重复条目
+- 导出
+- JCR分区
+- 中科院基础版
+- 简记
+- 未分类条目
+- 条目类型期刊文章
+- 回收站
+- 中科院升级版
+- 影响因子(IF)
+- 标题Trienzyme-like activities
+- 5年影响因子
+- 工程索引(EI)
+- nanoreactor boosts tumor
+- ferroptosis and mild
+- 2高级
+- 中科院升级版Top分区
+- 中科院升级版小类分区
+- photothermal therapy
+- <i>via</i> gas/starvation
+- 中文核心/北大核心
+- synergy
+- 中国科学引文数据库（CSCD）
+- 绿青蛙
+- 作者Du,Huan
+- 南大核心
+- 科技核心
+- 作者
+- Qi, Guiqiang
+- PDF下载
+- 社会科学引文索引
+- ABS学术期刊指南
+- 作者
+- Zhao, Minghui
+- 作者
+- xie, Junyu
+- UTD24
+- FT50
+- Style
+- 作者
+- Dai,Shouping
+- 中国计算机学会
+- FMS
+- 还有5个.
+- 刊名 Journal of Collid and Interface
+- JCI
+- AHCI
+- Science
+- IF9.7 SCIQ1 中科院化学1区
+- 中科院预警
+- ESI学科分类
+- 卷次704
+- 复合影响因子
+- 综合影响因子
+- 期号
+- 页码
+- 139273
+- 大学期刊分类
+- 日期
+- 2026-02-15
+- 还可以勾选一些你需要的其他的东西
+- 系列
+- 43
+- 系列标题
+- 3.7
+- 筛选嵌套标签
+- crioncn
+- $10^℃
+- Q搜索
+- 19:23
+- 睛朗
+- 2025/10/23
+
+## 02:52  `f_0057.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 标签
+- 分类1
+- BigLittleMCA:A Sp
+- #标签
+- 通过Zotero备份你的文库。
+- 设置同步了解更多
+- 影响因子
+- 不要再提问稍后提醒我
+- 状态
+- 所有字段和标签
+- Trienzyme-like activities nanoreactor boosts
+- 评级
+- tumor ferroptosis and mild photothermal
+- 我的文库
+- 标题
+- 影响因子
+- 工程索引
+- therapy<i>via</i>gas/starvation synergy
+- 简记
+- 分类1
+- >The effect of KCl on the
+- 标注
+- 信息
+- 我的出版物
+- Trienzyme-like activities
+- 评级
+- 阅读时间
+- 重复条目
+- 简记
+- 未分类条目
+- 期刊标签
+- 条目类型
+- 期刊文章
+- 回收站
+- JCR分区
+- 标题
+- Trienzyme-like activities
+- 中科院升级版
+- nanoreactor boosts tumor
+- ferroptosis and mild
+- √影响因子
+- photothermal therapy
+- 5年影响因子
+- <i>via</i>gas/starvation
+- synergy
+- √工程索引
+- 作者
+- Du,Huan
+- 中国科学引文数据库（CSCD）
+- 作者
+- Qi,Guiqiang
+- 核心期刊/北大核心
+- 作者
+- Zhao, Minghui
+- 复合影响因子
+- 作者
+- Xie,Junyu
+- 作者
+- Dai,Shouping
+- 综合影响因子
+- 还有5个
+- 南农核心
+- 刊名
+- Journal of Colloid and Interface
+- 南农高质量
+- Science
+- IF9.7SCIQ1中科院化学1区
+- CCF
+- 卷次
+- 704
+- Scopus
+- 期号
+- 更多列
+- 页码
+- 139273
+- 二次排序（中国科学引文数据库（CSCD)）
+- 日期
+- 2026-02-15
+- 系列
+- 一些你需要的其他的东西
+- 00
+- 还可以勾选
+- 系列标题
+- 0.0
+- 恢复列顺序
+- 筛选嵌套标签
+- 列设置(标题)
+- ccinnco
+- 10℃
+- 140
+- 英女
+- 19:24
+- 晴朗
+- 2025/10/23
+
+## 02:56  `f_0058.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLittleMCA:A Spatiall×gECC:AGPU-based hiq×
+- 通过Zotero备份你的文库。
+- 设置同步了解更多
+- 不要再提问稍后提醒我
+- 所有字段和标签
+- Trienzyme-like activities nanoreactor boosts
+- tumor ferroptosis and mild photothermal
+- 我的文库
+- 标题
+- 创建者
+- 期刊标签
+- 影响因子
+- 工程素引
+- therapy <i>via</i> gas/starvation synergy
+- 分类1
+- >The effect of KClon the simultaneous remc Hu等
+- IF9.7SCIQ1中科院化学1区
+- 信息
+- 我的出版物
+- Trienzyme-like activities nanoreactor boost Du 等
+- IF9.7
+- SCIQ1中科院化学1区
+- 评级
+- 重复条目
+- 简记
+- 未分类条目
+- 条目类型期刊文章
+- 回收站
+- 标题Trienzyme-like activities
+- nanoreactor boosts tumor
+- ferroptosis and mild
+- photothermal therapy
+- <i>via</i> gas/starvation
+- synergy
+- 作者 Du, Huan
+- 作者
+- Qi,Guiqiang
+- 作者
+- Zhao, Minghui
+- 作者
+- xie, Junyu
+- 作者
+- Dai, Shouping
+- 还有5个.
+- 刊名
+- Journal of Colloid and Interface
+- Science
+- IF9.7 SCIQ1中科院化学1区
+- 卷次704
+- 期号
+- 页码
+- 139273
+- 日期
+- 2026-02-15
+- 勾选影响因件标签
+- 系列
+- 0.0
+- 小涛
+- 系列标题
+- 0.0
+- @68018354226
+- 筛选嵌套标签
+- Ccionco
+- $10^℃
+- Q搜索
+- 英女
+- 19:24
+- 睛朗
+- 2025/10/23
+
+## 03:00  `f_0059.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 分类1
+- BigLitleMCA:ASpatiall×gECC:AGPU-based hig×
+- 通过Zotero备份你的文库。设置同步了解更多
+- 不要再提问稍后提醒我
+- 所有字段和标签
+- Trienzyme-like activities nanoreactor boosts
+- tumor ferroptosis and mild photothermal
+- 我的文库
+- 标题
+- 创建者
+- 期刊标签
+- 影响因子
+- 工程索引
+- therapy <i>via</i> gas/starvation synergy
+- 分类1
+- >The effect of KCl on the simultaneous remHu等
+- IF9.7SCIQ1中科院化学1区
+- 信息
+- 我的出版物
+- Trienzyme-like activities nanoreacto
+- 打开快照到新标签页
+- 9.7SCIQ1中科院化学1区
+- 重复条目
+- 打开快照到新窗口
+- 简记
+- 未分类条目
+- 在线查看
+- 条目类型期刊文章
+- 回收站
+- 打开文件目录
+- 标题Trienzyme-like activities
+- nanoreactor boosts tumor
+- ferroptosis and mild
+- 血在文献库中显示
+- photothermal therapy
+- <i>via</i> gas/starvation
+- 添加笔记
+- synergy
+- 添加附件
+- 作者Du, Huan
+- 作者
+- Qi,Guiqiang
+- 查找全文
+- 作者
+- Zhao, Minghui
+- 添加到分类
+- 作者Xie, Junyu
+- 作者Dai,Shouping
+- 从分类中移除条目
+- 还有5个.
+- 创建条目副本
+- 刊名Journal of Colloid and Interface
+- 删除条目..
+- Science
+- IF9.7 SCIQ1 中科院化学1区
+- 导出条目.
+- 卷次704
+- 三用所选条目创建参考文献表..
+- 期号
+- 页码139273
+- 生成条目报告..
+- 日期2026-02-15
+- 选择人easy scholar上获信息68018354226
+- AI生成标签
+- 00
+- 更新
+- 系列描述
+- 筛选嵌套标签
+- 刊名简称Journalof Colloidand Interface
+- 从easySchol更新期刊信息
+- ccionco
+- $10^℃
+- 19:24
+- 睛朗
+- 更新条目元数据
+- 2025/10/23
+
+## 03:08  `f_0060.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 分类1
+- BigLitlemCA:A Spatiall ×gE pluagins Mananer
+- Select plugin to install
+- 血我的文库
+- 此电脑Data(D:)>Zoteroplugins
+- 在plugins 中搜索
+- 分类1
+- 组织
+- 新建文件夹
+- 我的出版物
+- 毕业论文相关
+- 名称
+- 修改日期
+- 类型
+- 大小
+- 重复条目
+- plugins
+- better-notes-for-zotero.xpi
+- 2025/10/2311:02
+- XPI文件
+- 5,0
+- 未分类条目
+- video
+- chartero.xpi
+- 2025/10/2311:10
+- XPI文件
+- 回收站
+- green-frog.xpi
+- 2025/10/2311:05
+- XPI文件
+- nightxpi
+- 此电脑
+- 2025/10/23 11:29
+- XPI文件
+- sci-pdfxpi
+- 2025/10/23 10:55
+- XPI文件
+- Windows (C)
+- scite-zotero-plugin-2.0.4.xpi
+- 2025/10/23 11:35
+- XPI文件
+- Data (D:)
+- date journal information from easyScholar
+- □translate-for-zotero.xpi
+- 2025/10/23 11:17
+- XPI文件
+- 网络
+- zotcard-3.3.0.xpi
+- 2025/10/23 11:00
+- XPI文件
+- 1.21
+- 文件名（N)：
+- Plugins
+- Sci-Hub automatically For Zotero7
+- 打开(0)
+- 取消
+- 下载插件。
+- 小涛@68018354226
+- CeO/Tio catalyst
+- Density functional theory
+- Energy homeostasis disrupte.
+- Feroptosis Gas therapy
+- KCI poisoning
+- 找到translate这个插件安装
+- Mild photothermal therapy
+- 5.6
+- 筛选标签
+- 10°℃
+- Q搜索
+- 19:34
+- 睛朗
+- 2025/10/23
+
+## 03:12  `f_0061.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLitleMCA:A Spatiall×
+- gECC:A GPU-based hig×
+- Zotero设置
+- 我的文库
+- 标题
+- Q搜索
+- 分类1
+- 常规
+- >The effect of KCl on
+- 我的出版物
+- Trienzyme-like activ
+- 心同步
+- 重复条目
+- 未分类条目
+- 导出
+- 回收站
+- 引拥
+- 高级
+- 翻译
+- 此视图中有2个条目
+- 绿青蛙
+- PDF下载
+- Style
+- 小涛@68018354226
+- CeO/TiO catalyst
+- Density functional theory
+- Energy homeostasis disrupte.
+- Ferroptosis Gas therapy
+- KCI poisoning
+- 安装后点击编辑设置
+- Mild photothermal therapy
+- 筛选标签
+- $10^℃
+- Q搜索
+- 中女
+- 19:34
+- 睛朗
+- 2025/10/23
+
+## 03:14  `f_0062.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLitleMCA:A Spatiall×
+- gEcC:AGpU-based hig×
+- Zotero 设置
+- 我的文库
+- 标题
+- Q搜索
+- 分类1
+- 常规
+- >The effect of KClor
+- 在弹窗中显示“添加翻译至笔记”
+- 自我的出版物
+- >Trienzyme-like acti
+- C同步
+- 重复条目
+- 添加翻译至笔记时替换原始文本
+- 未分类条目
+- 弹窗中显示播放按钮
+- 导出
+- 回收站
+- 自动播放发音
+- 服务
+- 2高级
+- 翻译服务
+- CNKI密钥
+- 配置
+- 服务！需要自定义配置；需要密钥。详情请参阅GitHub
+- 翻译
+- English (United States)
+- 翻译到
+- Chinese (S)√
+- 此视图中有2个条目
+- 绿青蛙
+- 向GPT/Claude/Gemini服务提供论文标题和摘要
+- 使用字典服务翻译词语
+- PDF下载
+- 涛68018354226
+- 字典服务
+- style
+- 用户界面
+- 字体大小
+- 12
+- CeO/TiO catalyst
+- 行高
+- 1.5
+- Density functional theory
+- Energy homeostasis disrupte..
+- 条目上下文菜单：显示标题翻译
+- Ferroptosis Gas therapy
+- 03
+- KCI poisoning
+- Mild photothermal therapy
+- 00
+- 筛选标签
+- 10℃
+- Q搜索
+- 英合女
+- 19:35
+- 睛朗
+- 2025/10/23
+
+## 03:22  `f_0063.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLitleMCA:A Spatiall×
+- gECC:A GPU-based hig×
+- Zotero 设置
+- 我的文库
+- 标题
+- Q搜索
+- 分类1
+- 常规
+- >The effect of KCl or
+- 在弹窗中显示“添加翻译至笔记”
+- 我的出版物
+- >Trienzyme-like acti
+- 心同步
+- 添加翻译至笔记时替换原始文本
+- 重复条目
+- 未分类条目
+- 弹窗中显示播放按钮
+- 导出
+- 回收站
+- 自动播放发音
+- 服务
+- 2高级
+- 翻译服务
+- 服务需要自定义配置；需要密钥。详情请参阅GitHub
+- 翻译
+- 从nglish(United States)
+- 354226
+- Chinese
+- 此视图中有2个条目
+- 欧绿青蛙
+- 使用字典服务翻译词语
+- PDF下载
+- 字典服务
+- 必应词典(en→zh)密钥
+- Style
+- 用户界面
+- 字体大小
+- 12
+- CeO/TiO catalyst
+- Density functional theory
+- 行高
+- 1.5
+- Energy homeostasis disrupte..
+- 条目上下文菜单：显示标题翻译
+- Ferroptosis Gas therapy
+- 配置好后
+- 0.0
+- KCI poisoning
+- Mild photothermal therapy
+- 0.0
+- 筛选标签
+- 10℃
+- Q搜索
+- 英女
+- 19:35
+- 睛朗
+- 2025/10/23
+
+## 03:24  `f_0064.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往
+- 工具
+- 帮助
+- 未分类条目
+- BigLitleMCA:A Spatiall×gECC:AGPU-based hig×
+- 3D GNLM: Efficient 3DN×
+- 2/22
+- AAT
+- 共1个版本Q
+- CCS Concepts:.Computer systems organizationParallel architectures:Real-time system archi
+- tecture;Embedded systems;·Theory of computation→Design and analysis ofalgorithms;
+- Additional KeyWordsandPhrases:3Dnon-localmeans,image denoising,GPU kernel,embeddedGPU
+- ACM Reference Format:
+- XiangLi,QiongChang,YunLi,and JunMiyazaki.2025.3DGNLM:Efficient3DNon-LocalMeansKernelwith
+- Nested ReuseStrategiesforEmbeddedGPUs.ACMTrans.Arch.CodeOptim.22,3,Article90(September2025),
+- 22 pages. https://doi.org/10.1145/3744909
+- Introduction
+- The Non-Local Means (NLM) algorithm, proposed by Antoni Buades et al. in 2o05 4l,is
+- effective image.denoisig techmique that gedueesnoise y eypleilins piel similarity. while
+- 非局部均值（Non-LocalMeans，NLM）算法由Antoni
+- Buades等人于2005年提出[4]，是一种有效的图像去噪技
+- serving importan fexure-deais bas ee proyen lo exhbit gkcehetd performance in vari
+- 术，通过利用像素相似性来降低噪声，同时保留重要的纹理
+- image processing tasks, such as feature extraction [11, 12, 36], image classification [28, 37],
+- 细节，它已被证明在各种图像处理任务中表现出优异的性
+- object detection 39, 42. Furthermore, the NLM algorithm has shown remarkable applicabilit
+- 能，如特征提取[11,12,36]、图像分类[28、37]和目标检测
+- industrial fields, including medical imaging, autonomous driving, embedded imaging device
+- [39、42]。此外，NLM算法在工业领域，包括医学成像
+- laboratories, and security monitoring systems. Compared to traditional filtering methods, suc
+- 自动驾驶、实验室中的嵌入式成像设备和安全监控系统等
+- 都表现出了显着的适用性。与传统的滤波方法，如均值滤波
+- mean and Gaussian filters, NLM outperforms in preserving fine texture details. In addition,
+- 器和高斯滤波器相比，NLM在保持精细纹理细节方面更有优
+- like neural network-based approaches [20, 36], the mathematical interpretability ofNLM and
+- 势。此外，与基于神经网络的方法[20、36]不同，NLM的
+- minimal reliance on labeled data make it a competitive choice in a wide range of applications
+- 数学可解释性和对标记数据的最小依赖使其在广泛的应用中
+- In recent years, the proliferation of high-resolution 3D image datasets has introduced grei
+- 成为一种竞争性的选择[17].
+- computational challenges for image denoising techniques. The 3D extension of NLM has beem
+- proven to outperform traditional 2D slice-by-slice filtering methods [32]. By leveraging non-local
+- similarities across the entire 3D neighborhood, 3DNLM captures spatial correlations in all dimen-
+- sions, resulting in superior denoising performance compared to2Dmethods. Consequently, the 3D
+- NLM algorithm is highly suitable for applications in critical industrial fields such as medical imag-
+- 16
+- RF[7.18,35]
+- 0.0
+- detectioasess
+- computedtomography(CT)[16, 40,41],and positron emission tomography (PET)[1,2,23]
+- Similarlv. in remote sensing applications. including Svnthetic Aperture Radar (SAR)[3. 19. 33]
+- 10℃
+- Q搜索
+- 英女
+- 19:38
+- 睛朗
+- 2025/10/23
+
+## 03:30  `f_0065.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 未分类条目
+- BigLittleMCA:A Spatiall ×
+- gEpiugins Manaaer
+- 通过Zotero备份你的文库。
+- 设置
+- Select plugin to install
+- ，此电脑Data(D:)Zotero>plugins
+- 在plugins中搜索
+- 我的文库
+- 组织
+- 新建文件夹
+- 分类1
+- 毕业论文相关
+- 名称
+- 惨改日期
+- 类型
+- 大小
+- 我的出版物
+- plugins
+- 插件安装
+- 2025/10/2311:02
+- XPI文件
+- 5,0
+- 重复条目
+- chartero.xpi
+- 未分类条目
+- video
+- □green-frogxp
+- 回收站
+- □night.xpi
+- ■此电脑
+- Windows (C:)
+- Data(D:)
+- date journal infornjon from easyScholar
+- zotero card
+- 2025/10/2311:17
+- XPI文件
+- 网络
+- ForZotero7
+- 文件名（N）
+- 卡片笔记
+- ,metadata,annotations, notes to thetargetlanguage.S..
+- 这个插件于我们在读献时记笔记
+- 5.0
+- 筛选嵌套标签
+- 10°℃
+- Q搜索
+- 中女
+- 19:43
+- 睛朗
+- 2025/10/23
+
+## 03:34  `f_0066.jpg`
+
+- 欢迎分享你的卡片模版018/zc×
+- 8品+
+- https://github.com/018/zotcard/discussions/2
+- 高水平开放加快构建新发
+- 60
+- ★书签
+- e上网导航NOW直播
+- 天猫精选
+- 京东商城flash游戏腾讯视频游戏中心
+- 爱淘宝
+- 欢迎分享你的卡片模版#2
+- 018 on Sep 2, 2021· 45 comments·45 replies
+- Return to top
+- zmm1823 on May 4, 2024
+- 小图标怎么添加的，复制过去是黑白的，求解答！
+- Copy link
+- All reactions
+- 小涛@68018354226
+- Quote reply
+- Arti-Ir on Dec 14,2022
+- 简明重点卡
+- Copy link
+- Quote reply
+- <h1>重点卡-<span>&lt;标题egt;</span></h1>\n
+- <p>strong>出处</strong>：$litemType？<ahref=$ltemLink]>$[authors]<$(title}》($(yearl) P<span>lt,页码gt;</span></a>:<ahref=$(cowcum
+- <p>strong>重点</strong)：<span>$[text?text："alt;原文句子gt;"}</span></p>
+- <p><strong)标签</strong>：{无]</p><p>
+- <p><strong>日期</strong>：$lnow}$lveek_en}</p>
+- ↑2 All reactions
+- 0 replies
+- FemiSphere on Feb 1,2023
+- 0.0
+- 【卡片名】：SCI论文模版
+- 即将开始的比赛
+- Q搜索
+- 19:55
+- 财报
+- 2025/10/23
+
+## 03:36  `f_0067.jpg`
+
+- 欢迎分享你的卡片模版·018/zc×
+- 88 +
+- Qhttps://github.com/018/zotcard/discussions/2
+- 高水平开放加快构建新发
+- ①-60
+- ★书签e上网导航NOW直播
+- 天猫精选
+- 京东商城flash游戏腾讯视频 游戏中心爱淘宝
+- 欢迎分享你的卡片模版#2
+- Return to top
+- 018 on Sep 2, 2021· 45 comments· 45 replies
+- https:llgithub.com/018/zotcard/discussionsl2
+- 3药品：
+- 小涛@68018354226
+- B表征：
+- 田其他：
+- 【卡片模版】：
+- <h1><span>@lt;笔记标题agt;</span></hl>\n<hr/>
+- </span></h1>\n<h2 style=color:#1B5E20; background-color:#F1F8E9:">Meta Data
+- </h2><table>
+- <tr>
+- <th style="background-color:#dbeedd:">
+- <pstyle=text-align:right'>Title</p>
+- </th>
+- <td=
+- </tr>
+- <th style="background-colornf3faf4;">
+- <pstyle=text-align:right">Journal</p>
+- </th>
+- <td style="backgrou
+- </td>
+- </tx)
+- <tr)
+- <th style="background-color:#dbeedd;">
+- <p style="text-align:right">authors </p>
+- </th>
+- </tr>
+- <th style=background-color:mf3faf4.">
+- <p style="text-align:right">Pub.date</p>
+- </th>
+- <td style="backgroun
+- </table>
+- </span></h1>\n<h2style=color：E65100.backgroumd-color：FF8E1;>研究背景基础目的</h2><hr/>
+- <p></p>
+- </span></h1>\n<h2style=color:#2E7D32;background-color:
+- 1F8E9.>x1F4CA研究内容</h2><hr/>
+- <p></p>
+- </span></h1>\n<h2style=color:#4a148C;background-color:
+- 5F5P5>研究结论</h2>hr/>
+- <p></p>
+- </span></h1>\n<h2style=color:#006064;background-color：E087Fa.">想疑问</h2><hr/>
+- <p></p>
+- 0.0
+- <h3><span><apanstylg=color:#156bco>药品：</span></pan<
+- <h3><spanstyle=co1or:1565c0>征:</span></h3>
+- https://user-images.githubusercontent.com/20103615/216014046-8d964b63-0e70-481f-aa18-fea1f6988467.png
+- 即将开始的比赛
+- Q搜索
+- 19:55
+- 财报
+- 2025/10/23
+
+## 03:38  `f_0068.jpg`
+
+- 欢迎分享你的卡片模版·018/zc×
+- https://github.com/018/zotcard/discussions/2
+- “国家队买入!牛市进入新
+- ★书签
+- 上网导航
+- NOW直播
+- 天猫精选
+- D京东商城
+- flash游戏腾讯视频游戏中心
+- 爱淘宝
+- 欢迎分享你的卡片模版#2
+- 018 on Sep2, 2021. 45 comments· 45 replies
+- Return to top
+- 0a
+- 表征：
+- https:llgithub.com/018/zotcard/discussions/2
+- B其他：
+- 小涛@68018354226
+- 【卡片模版】：
+- h1><span>1t.笔记标题bgt.</span></h1)\n<hr/)
+- /span></hl>\n<h2 style=color:#1B5820; background-color:#F1F8B9,>Meta Data
+- /h2) <table>
+- <tr
+- (th style=background-color:#dbeedd,">
+- <p style=text-align:right'>Title </p>
+- </th)
+- <td
+- </tx>
+- <th style="background-color:#f3faf4;>
+- (p style='text-align:right'>Journal </p>
+- </th>
+- <td style='backgro
+- </td>
+- </tr)
+- (tr)
+- <th style="background-color:#dbeedd;>
+- <p style=text-align:right'>authore </p>
+- </th>
+- </tr>
+- <th style="background-color:#f3faf4>
+- <p style=text-align:right'>Pub.date</p>
+- </th>
+- <td style="backeroum
+- </table>
+- /span></h1>\n(h2style=color:E65100，background-colox：FBE1，>研究背景基日的</h2><hr/>
+- (p></p>
+- </span></h1>\n<h2 style=color:#287D32, backeround-color:
+- 1F8E9>x1F4CA研究内容</h2><hr/>
+- p></p>
+- /span></h1>\n<h2 style=color:#4at48c, baclkgroumd-color:
+- 5F5F5>研究结论</h2><hr/>
+- p></p>
+- /span>×/h1>\n(h2style=color:#0060e4;background-color:E0F7F>题想疑问</h2><hr/>
+- p></p>
+- </=pan></h1>\n<h2tyle=color:#1565c0，backgroumd-color：E15FE，>究方法</h2>(h/>
+- h3><span><spanstyle=color:并1565c0>药品：</span></span></h3>
+- (h3>
+- <spanstyle=color:#1565co>表征：</span>/h3>
+- (h3>
+- <spanatyle=co1or:1565co>其他：</span></h3
+- 可以选择喜欢的复制过来
+- 68
+- 1.9
+- 个53
+- All reactions
+- 0replies
+- 即将开始的比赛
+- Q搜索
+- 19:55
+- 财报
+- 2025/10/23
+
+## 03:42  `f_0069.jpg`
+
+- 文件
+- 编错
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- BigLitleMCA:ASpatiall×gECC:AGPU-based hig×3D GNLM:Efficient 3D×Attackand Defense:En×
+- 通过Zotero备份你的文库。设置同步了解更多
+- Zotero设置
+- 不要再提问稍后提醒我
+- AaAg
+- A②
+- Q搜素
+- 血我的文库
+- 常规
+- 标题
+- 分类1
+- ##四问笔记卡
+- 我的出版物
+- BigLittleMCAA Sp
+- 由018专门为卡片法笔记开发的提效工具，提供了卡片模版（如概念卡、人物卡、反常识卡等等卡片
+- 这本书讲了什么？
+- □重复条目
+- ><>Addon Item
+- 导出
+- 模版），让你快速自定义模板快速写卡、批量卡片管理，如读卡、删除、移动、批量编辑、打印等操
+- 未分类条目
+- 作，以及卡片报告，汇总了卡片情况，让你对自己的卡片有一个全盘概念。
+- Anewclass ofcarb
+- 回收站
+- 引调
+- 打开Zottàrd 设置
+- -这本书想解决什么问题？
+- ##技巧卡-<标是
+- ##结构卡-<标是
+- 备份ZotCard设置
+- 还原ZotCard设置
+- 重置ZotCard设置
+- ##四问笔记卡
+- 2高级
+- 这本书说的有道理吗？
+- ##四问笔记卡
+- ##摘要卡-<大
+- 翻译
+- Supplementary 1
+- 官网
+- 这本书与我有什么关系？
+- >Engineering the int
+- 绿青蛙
+- https://github.com/018/zotcard
+- >3DGNLM:Efficient
+- stars 612
+- Downloads
+- 882k
+- PDF下载
+- >Attack and Defense
+- 出处：(authors)《(title)》（fyear))
+- >The effect of Kcl ot
+- 标签：[无]
+- Style
+- >Trienzyme-like acti
+- 日期：2025-10-23
+- 目ZotCard
+- 添加新的模板
+- 00
+- 0个标签
+- 00
+- 筛选嵌套标签
+- 0个相关
+- 即将开始的比赛
+- Q搜索
+- 19:55
+- 财报
+- 2025/10/23
+
+## 03:44  `f_0070.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLittleMCA:A Spatiall×
+- ZotCard 配置
+- 通过Zotero备份你的文库。 设置同步了解更多
+- Zotero设置
+- 文件(F) 编辑(E)
+- 我的文库
+- 小涛@68018354226
+- 分类1
+- 卡片设置
+- ECCA-GPU-basec
+- 同步
+- 我的出版物
+- >BigLittleMCA:A Sp
+- 摘要卡
+- 自定义卡片数量
+- □重复条目
+- ><>Addon Item
+- 导出
+- 卡片背量颜色
+- 还原到默认
+- 未分类条目
+- Anew class of carb
+- 金句卡
+- 回收站
+- ##技巧卡-<标是
+- 报告设置
+- ##结构卡-<标是
+- 概念卡
+- 一周的菊一天
+- 周日
+- 2高级
+- ##四问笔记卡
+- 其他设置
+- ##四问笔记卡
+- 日人物卡
+- 卡片字数统计样式
+- 完整
+- ##摘要卡-<大
+- 翻译
+- Supplementary 1
+- 反常识卡
+- 字数=国中文+英文+数字，占比中文或英文或教字字数/卡片内容长度，内容比=字数/占空间大
+- >Engineering the int
+- 绿青蛙
+- 技巧卡
+- 卡片内容长度：卡片的内容的长度，包括中文、英文、数字、标点符号等。
+- >3DGNLM: Efficient
+- PDF下载
+- 占空间大小：卡片存储到zotero的实际空间大小
+- >Attack and Defense
+- 结构卡
+- 完整：6：1(1%)：2(2%):3(3%)
+- >The effect of Kcl or
+- Style
+- 仅字教（包插汉字、英文和数字）：6
+- >Trienzyme-like acti
+- 短文卡
+- 目ZotCard
+- Tinify Api Key
+- 丽前往https://tinify.cn/developers申两
+- card1
+- 最近移动分类个数
+- card2
+- 粘贴刚刚复制的
+- 0.0
+- 筛选嵌套标签
+- 0个相关
+- 即将开始的比赛
+- Q 搜索
+- 19:55
+- 财报
+- 2025/10/23
+
+## 03:46  `f_0071.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具 帮助
+- 我的文库
+- BigLitleMCA:ASpatiall×gECC:AGPU-based hig×3DGNLM: Eficient 3D×Attackand Defense: En×
+- 通过Zotero备份你的文库。设置同步了解更多
+- 不要再提问稍后提醒我
+- 68018354226
+- 所有字段和标签
+- A new class of carbonate-oxychloride solid
+- electrolytes for high-performance sodium-
+- 我的文库
+- 评级
+- 工程索阅读时间
+- 期刊标签
+- ion all-solid-state batteries
+- 分类1
+- gECC:AGPU-based high-throu
+- 50s
+- 信息
+- 我的出版物
+- >BigLittleMCA:A Spatially-Optin
+- 1m
+- 标蹈翻译
+- 重复条目
+- ><>Addon Item
+- 评级
+- 未分类条目
+- A new class of carbonate-pxyct Wang…
+- 1m1F30.8 SCIQ1中科院工程技术11
+- 简记
+- 回收站
+- ##技巧卡-<标题>
+- 条目类型期刊文章
+- ##结构卡-<标题>
+- 标题Anew class of carbonate-
+- ##四问笔记卡
+- oxychloride solid electrolytes for
+- high-performance sodium-ion
+- #四问笔记卡
+- all-solid-state batteries
+- 作者 Wang, Xinmiao
+- ##摘要卡-<大苏打标题>
+- 作者Zhang,Simeng
+- Supplementary Information
+- 作者Yue, Junyi
+- >Engineering the interfacial wateWang.
+- 9.7
+- IF9.7 SCIQ1 中科院化学1区
+- 作者Wang,Xingyu
+- >3D GNLM:Efficient 3D Non-Lor Li等
+- 1.8
+- 3m
+- IF1.8 SCIQ2
+- 中科院工程技术4区
+- 作者Xu, Yang
+- >Attack and Defense: EnhancingLi等
+- 1.8
+- 1m
+- 1F1.8 SCIQ2
+- 中科院工程技术4区
+- 还有13个..
+- >The effect of KCl on the simulta Hu等
+- IF9.7SCIQ1中科院化学1区
+- 刊名Energy & Environmental Science
+- 9.7
+- IF30.8 SCIQ1
+- >Trienzyme-like activities nanoreDu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- 中科院工程技术1区
+- 卷次
+- 期号
+- 页码
+- 日期2025-10-11
+- 系列
+- 0.0
+- 系列标题
+- 07
+- 系列描述
+- 刊名简称Energy Environ.Sci.
+- 筛选嵌套标签
+- 即将开始的比赛
+- Q搜索
+- 19:55
+- 财报
+- 2025/10/23
+
+## 03:50  `f_0072.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具 帮助
+- 我的文库
+- BigLitleMCA:ASpatiall ×gECC:AGPU-based hig×3D GNLM:Efficient 3D×Attack and Defense: En×
+- 通过Zoterp备份你的文库.深同步了解更多8354226
+- 不要再提问稍后提醒我×
+- Q所有字段和标签
+- AaAg
+- A②
+- 血我的文库
+- 标题
+- 创建者
+- 影响因子
+- 评级
+- 工程索阅读时间
+- 期刊标签
+- Pu2025-10-11
+- 分类1
+- >gECC:AGPU-based high-throu
+- 50s
+- 我的出版物
+- >BigLittleMCA:A Spatially-Optin
+- 1m
+- te
+- 重复条目
+- ><>Addon Item
+- 未分类条目
+- 研究背景&基础&目的
+- Anew class of carbonate-oxyct Wang.
+- 1m IF30.8 SCIQ1 中科院工程技术11
+- 回收站
+- ##技巧卡-<标题>
+- ##结构卡-<标题>
+- ##四问笔记卡
+- 研究内容
+- #四问笔记卡
+- ##摘要卡-<大苏打标题>
+- 研究结论
+- <笔记标题>
+- Supplementary Information
+- >Engineering the interfacial wate Wang…
+- 9.7
+- 食食食
+- IF9.7SCIQ1中科院化学1区
+- 感想&疑问
+- >自3DGNLM: Efficient 3D Non-LotLi等
+- 1.8
+- 3m
+- IF1.8 SCIQ2
+- 中科院工程技术4区
+- Attack and Defense: Enhancing Li等
+- 1.8
+- 1m
+- IF1.8 SCIQ2中科院工程技术4区
+- >The effect of KCl on the simulta Hu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- 研究方法
+- >Trienzyme-like activities nanoreDu等
+- 9.7
+- IF9.7 SCIQ1 中科院化学1区
+- 药品：1
+- 表征：
+- 1= t铝
+- 其他：
+- 00
+- 这样就可以你的模板记笔记了
+- 0个标签
+- +00
+- 筛选嵌套标签
+- 0个相关
+- 即将开始的比赛
+- Q搜索
+- 19:56
+- 财报
+- 2025/10/23
+
+## 03:55  `f_0073.jpg`
+
+- 文件编错
+- 查春工具帮助
+- 我的文库
+- BigLittleMCA:A Spatiall ×
+- Plugins Manager
+- 通过Zotero备份你的文库
+- 这件(F) 编辑()
+- 我的文库
+- 标题
+- 创建者
+- Manage Your Plugins
+- 分类1
+- gECC:A GPU-based high-throu
+- 我的出版物
+- Plugins
+- BigLitleMCA:A Spatially-Optin
+- Enabled
+- 重复条目
+- Addon Item
+- 的未分类条目
+- A new class of carbonate-oxyct Wang.
+- Better Notes for Zotero
+- 回收站
+- #技巧卡-<标题>
+- Everything about note management. Allin Zotero.
+- ##结构卡-<标题>
+- ##四问笔记卡
+- Ethereal Style
+- ##四问笔记卡
+- Style for Zotero
+- ##摘要卡-<大苏打标题>
+- <第记标题>
+- Green Frog
+- ：Anew class of carbon
+- Zotero plugin for update journal information from easyScholar
+- Supplementary Information
+- >Engineering the interfacial watWang.
+- Sci-PDF
+- 3D GNLM:Efficient 3D Non-LovLi
+- Download PDFfrom Sci-Hub automatically For Zotero7
+- Attack and Defense: Enhancing
+- ui等
+- The effect of KCl on the simulta Hu
+- Translate for Zotero
+- Trienzyme-like activities nanore Du等
+- Translate PDF, EPub, webpage, metadata, annotations, notes to the target language.S...
+- ZotCard
+- 1.0
+- riting card is more smooth, reading card is more smooth.
+- $10^℃
+- Q搜索
+- 20:01
+- 睛朗
+- 2025/10/23
+
+## 03:56  `f_0074.jpg`
+
+- 文件 编错 查看工具 帮助
+- 我的文库
+- BigitleMCAASpatiall ×gECCA GPU-based hig ×3D GNLM: Efficient 3D xAttack and Defense: En x
+- 通过Zotero备份你的文库，设置同步了解更多
+- 不要再播问稍后提翻我
+- 小涛@68018354226
+- Q-所有字租和标
+- AAg②=Q
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- 评级
+- 工程索…
+- 阅读时间
+- 明刊标器
+- 间题陈述：
+- 分类1
+- gECC:A GPU-based high-throu
+- 50s
+- 我的出版物
+- >BigLittleMCA:A Spatially-Optin
+- 1m
+- 重复条目
+- <>Addon ltem
+- 未分类条目
+- 他人已有观点及发现：
+- A new class of carbonate-oxyct Wang
+- 1m
+- 1F30.BSC1Q1中科院工程技术1
+- 回收站
+- ##技巧卡-<标题>
+- ##结构卡-<标题>
+- 欢迎使用BetterNotes!
+- ##四问笔记卡
+- 对已有研究的总结：
+- ##四问笔记卡
+- ##摘要卡-<大苏打标题>
+- 深度挖掘
+- <笔记标题>
+- 题:A new class of carbon
+- 创新点：
+- Supplementary Information
+- >Engineering the interfacial wateWang.
+- 9.7
+- F9.7S0IQ1中科院化学1区
+- 3DGNLM: Efficient 3D Non-Lor Li
+- 1.8
+- IF1.8 S0IQ2 中科院工程技术4区
+- 不足：
+- Attack and Defense: Enhancing
+- L等
+- 1.8
+- BetterNotes是一个强大的笔记工具，帮助您组
+- 1F1.8SC1Q2中科元工程技术4区
+- The effect of KCl on the simulta Hu等
+- 9.7
+- 织阅读论文时的概念和想法。本指南将帮助您开始使
+- 1F9.7SCIQ1中科化学1区
+- >Trienzyme-like activities nanoreDu
+- 9.7
+- 用BetterNotes，并向您展示如何充分利用其功能。
+- IF9.7SGIQ1中科化学1区
+- 启发：
+- 1/14
+- Next
+- 稍后提醒我
+- 找到betternotes插件安装
+- 0个标益
+- 0个相关
+- $10^℃
+- Q搜索
+- 20:01
+- 晴朗
+- 2025/10/23
+
+## 03:58  `f_0075.jpg`
+
+- 文件
+- 编错
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A Spatiall×gECC:AGPU-based hig×3D GNLM: Efficient 3D×Attack and Defense: En×
+- 通过Zotero备份你的文库。设置同步了解更多
+- 不要再提问稍后提醒我×
+- 小寿68018354226
+- Q所有字段和标签
+- AaA
+- A②
+- 我的文库
+- 创建者
+- 影响因子
+- 评级
+- 工程索.阅读时间
+- 期刊标签
+- 分类1
+- 3 问题陈述：
+- gECC:AGPU-based high-throu
+- 505
+- 我的出版物
+- >BigLittleMCA:ASpatially-Optin
+- 1m
+- 重复条目
+- ><>Addon Item
+- 未分类条目
+- 他人已有观点及发现：
+- Anew class of carbonate-oxyclWang.
+- 1mIF30.8 SCIQ1 中科院工程技术11
+- 回收站
+- ##技巧卡-<标题>
+- ##结构卡-<标题>
+- ##四问笔记卡
+- 3对已有研究的总结：
+- ##四问笔记卡
+- ##摘要卡-<大苏打标题>
+- 深度挖掘
+- <笔记标题>
+- 标题：A new class of carboni
+- 创新点：
+- Supplementary Information
+- >Engineering the interfacial wateWang…
+- 9.7
+- IF9.7SCIQ1 中科院化学1区
+- 3DGNLM: Eficient 3DNon-LotLi等
+- 1.8
+- 3m
+- IF1.8SCIQ2中科院工程技术4区
+- 不足：
+- >Attack and Defense: Enhancing
+- li等
+- 1.8
+- 1m
+- IF1.8 SCIQ2
+- 中科院工程技术4区
+- >The effect ofKCl on the simultaHu等
+- 9.7
+- IF9.7SCIQ1 中科院化学1区
+- >Trienzyme-like activities nanoreDu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- 启发：
+- 0.0
+- 找到betternotes插件安装
+- 0个标签
+- 00
+- 筛选嵌套标签
+- 0个相关
+- $10^℃
+- Q搜索
+- 20:01
+- 睛朗
+- 2025/10/23
+
+## 03:59  `f_0076.jpg`
+
+- 文件编锁
+- 查看工典帮助
+- 我的文库
+- BigLittleMCA:A Spatial ×gECC:A GPU-based hig ×3D GNLM: Efficient 3D1 ×Attack and Defense: Enl X
+- 通过Zotero备份你的文库。
+- 设置同步了解更多
+- 不要再揭问稍后提创我
+- 小涛@68018354226
+- Q·有字银和标当
+- tAAgAeQ
+- 我的文南
+- 评级
+- 工程素.
+- 阅读时间
+- 明刊标签
+- 分类1
+- XT8PHA2C[readingTime":"page"22"data"
+- gECC:A GPU-based high-throu
+- 50s
+- 0"80."1":70.2"70
+- 我的出版物
+- BigLittleMCA:A Spatially-Optin
+- 1m
+- 亚复条目
+- Addon Item
+- 末分类条目
+- 3BLR7MQI
+- 回收站
+- 3INESEAT
+- GMA63SWY
+- IC9WRJYN
+- QS2WSSSG
+- XT8PHA2C
+- 1m
+- F30.8 SG1Q1中科院工程技术
+- 打开笔记
+- 您可以通过双击在BetterNotes标签页中打开一个笔记。
+- 4/14
+- 打开笔记
+- 四可第记卡
+- ##摘要卡<大苏打标题>
+- <笔记标箱>
+- 标题：A new class of carbon
+- "Supplementary Information
+- 仁铝
+- >Engineering the interfacial wate Wang
+- 9.7
+- IF9.7SC1Q1中4化学1区
+- 3DGNLM:Efficient 3D Non-LotLis
+- 这里安装好了会有指引
+- SCIQ2中科院工程技术4区
+- >Attack and Defense:EnhancingUi ts
+- SCIQ2中科院工程技术4区
+- 0个标签
+- >The effectof KCl on the simultaHu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- 0个相关
+- Trienzvme-like activities nanore
+- Du
+- 07
+- $10^℃
+- Q搜索
+- 20:01
+- 晴朗
+- 2025/10/23
+
+## 04:00  `f_0077.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A Spatiall×gECC:AGPU-based hig×3D GNLM: Efficient 3D×Attack and Defense: Enh×
+- Welcome to Better Note ×
+- AaAgA=Q
+- 0个标签
+- 0个相关
+- Welcome to Better Notes
+- ntroduction
+- Get Started
+- the user guide again from menu Help->Better Notes User Guide.
+- Resources
+- Introduction
+- Everything about note management.AllinZotero.
+- Better Notes(BN)isaplugin forZotero
+- BN streamlines your workflows of:
+- • paper reading
+- .annotating
+- • note taking
+- • metadata analyzing
+- . knowledge exporting
+- Al writing assistant
+- and:
+- works outof the box
+- highly customizable
+- all in Zotero
+- GetStarted
+- See the Quick Start Guide to get started.
+- Resources
+- 0.0
+- 可以看下怎么用
+- You can
+- 0.0
+- . Documentation
+- •Issues
+- $10^℃
+- Q搜索
+- 英女
+- 20:01
+- 睛朗
+- 2025/10/23
+
+## 04:02  `f_0078.jpg`
+
+- 欢迎分享你的卡片模版·018/zotc
+- windingwind/zotero-betterx
+- 88 +
+- https://github.com/windingwind/zotero-better-notes/discussions/categories/note-templa中国成功研制新型芯片
+- ★书签e上网导航Now直播
+- 天猫精选
+- 京东商城flash游戏腾讯视频
+- 游戏中心
+- 爱淘宝
+- 0a
+- Platfomv
+- Solutionsv
+- Resourcesv
+- Open Source
+- Enterprisev
+- pricing
+- Search or jump to.
+- Sign in
+- Sign up
+- 涛@68018354226
+- windingwind /zotero-better-notes
+- Public
+- Sponsor
+- Notifications
+- Eork 222
+- ☆Star 6.9k
+- <> Code  lssues4
+- 8Pull requests
+- DiscussionsActionsWikiSecurity. Insights
+- Welcome to zotero-better-notes Discussions!
+- Announcements· windingwind
+- Q is:open category:"Note Templates"
+- Sort by: Latest activity
+- Label
+- Flter:Open
+- Categories
+- Note Templates
+- Note templates from community
+- View all discussions
+- 00
+- Announcements
+- Pinned to Note Templates
+- 0.0
+- General
+- About Note Templates
+- 马刺-独行侠
+- Q搜索
+- 英女
+- 20:20
+- 比赛分数
+- 2025/10/23
+
+## 04:03  `f_0079.jpg`
+
+- 欢迎分享你的卡片模版·018/zotc
+- windingwind/zotero-betterx
+- https://github.com/windingwind/zotero-better-notes/discussions/categories/note-templa
+- ☆中国成功研制新型芯片
+- 书签
+- https:llgithub.com/windingwind/zotero-better-notes
+- Q is:open categs
+- jdiscussionslcategories/note-templates.
+- 0a
+- Filter:Open
+- 小涛@68018354226
+- Categories
+- Note Templates
+- Note templates from community
+- View all discussions
+- Announcements
+- Pinned to Note Templates
+- General
+- About Note Templates
+- Ideas
+- |Note Templates
+- windingwind started on Nov 20,2022 in Note Templates
+- Polls
+- Discussions
+- Q&A
+- 个185
+- [Item]PaperNote适配Zotero67中英献自用SCI笔记模版简约清晰风格
+- Zotero 6 and 7 paper note template. Simple and clear style.
+- 260
+- Most helpful
+- jackhanyuan started on Oct 31,2023 in Note Templates
+- Be sure to mark someone' s comment as an answer
+- if it helps you resolve your question—they deserve
+- the credit!
+- ↑124
+- [item](2024.06.19适配7)自用读中献、读英文文献笔记模板两套，简约风格
+- 150
+- Community guidelines
+- notetainnlateitem
+- SuRpOr BN 1,1+
+- 同样它也有个模板网站
+- 0.0
+- 个1
+- [Item1AF2N中文模版 书籍长文献批注分音节结构化输出到笔记支持前贴板
+- 马刺-独行侠
+- Q搜索
+- 20:20
+- 比赛分数
+- 2025/10/23
+
+## 04:04  `f_0080.jpg`
+
+- 欢迎分享你的卡片模版·018/zotc
+- windingwind/zotero-better-x
+- https://github.com/windingwind/zotero-better-notes/discussions/categories/note-templa
+- ☆事关国态电池工信部最新
+- 书签
+- https:/lgithub.com/windingwind/zotero-better-notes
+- Announceme
+- jdiscussions/categories/note-templates
+- 0a
+- General
+- 小涛642win sare onNov o 2i ae pltres
+- 口2
+- Ideas
+- INote Templates
+- Polls
+- Discussions
+- Q&A
+- ↑185
+- [Item]PaperNote.适配Zotero67中英文文献自用SCI笔记模版简约清断风格
+- Zotero 6 and 7 paper note template. Simple and clear style.
+- 260
+- Most helpful
+- jackhanyuan started on Oct 31, 2023 in Note Templates
+- Be sure to mark someone' s comment as an answer
+- if it helps you resolve your question—they deserve
+- the credit!
+- ↑124
+- [item](2024.06.19适配7)自用读中文献、读英文文献笔记模板两套，简约风格
+- 150
+- ECommunity guidelines
+- note template:item
+- Support BN 11+
+- HirezmingD started on Oct 5, 2023 in Note Templates
+- [Item]AF2N中文模版，将书籍、长文献批注分章节结构化输出到笔记，支持剪贴板
+- md 到obsidian
+- aidecameron started last week in Note Templates
+- 同样它也有电模板网站
+- 0.0
+- 00
+- ShinnosukeLu started on Sep 18 in Note Templates
+- https://github.com/windingwind/zotero-better-notes/discussions/771
+- 马刺-独行侠
+- Q搜索
+- 20:20
+- 比赛分数
+- 2025/10/23
+
+## 04:06  `f_0081.jpg`
+
+- 欢迎分享你的卡片模版·018/zotc
+- [tem] PaperNote 适配zotex
+- https://github.com/windingwind/zotero-better-notes/discussions/771
+- ☆ 男子强行摘镜生活后视力
+- -6-0
+- 书签
+- https:llgithub.com/windingwind/zotero-better-notes
+- jacknanyuan
+- idiscussionslcategories/note-templates
+- Return to top
+- 0a
+- iest version
+- • Zotero version: 7.0.8
+- Item
+- Zotero7 PaperNote Template
+- # Zotero7 PaperNote Template
+- #author[jackhanyuan] (https://github.con/jackhanyuan)
+- #source[zotero-better-plugin](https://github.con/jackhanyuan/zotero-better-plugin）
+- #This template is specifically for importing/sharing, using better
+- # notes'import from clipboard': copy the content and
+- #goto Zotero nenu bar, click Edit->Wev Teaplate from Clipboard.
+- # Do not copy-paste this to better notes template editor directly.
+- nane:"[Iten]PaperNote"
+- content:|-
+- <1--Title->
+- <hl style=color:#193c47:background-color:feef9fd;padding:8px:>
+- $1（0=>1
+- const date= topItem.getField("date").split(T')[o]:
+- const title =topIten.getField('title"):
+- const titleTranslation = topItem.getField("titleTranslation'):
+- if(date Bd titleTranslation) [
+- return(s[date}) ${titlel (sltitleTranslationl):
+- 1 else if (date) l
+- 我的文库-Zotero
+- Plugins Manager
+- 2模板编银器
+- return(${datel) $ltitlel:
+- 1 elsel
+- return$ltitlel:
+- 复制一个
+- 0.0
+- 1)01
+- 00
+- </h1>
+- <1--ata Data--)
+- 马刺·独行侠
+- a搜索
+- 20:20
+- 比赛分数
+- 2025/10/23
+
+## 04:08  `f_0082.jpg`
+
+- 欢迎分享你的卡片模版·018/zotc
+- [tem] PaperNote 适配zotex
+- 88 +
+- https://github.com/windingwind/zotero-better-notes/discussions/771
+- 男子采了7株花回家被判
+- -6-0=
+- ★书签e上网导航NOW直播
+- 天猫精选
+- D京东商城
+- flash游戏腾讯视频游戏中心
+- 润爱淘宝
+- [Item]PaperNote 适配Zotero 67中英文文献自用SCl笔记模版简约清逝风格Zotero 6 and 7paper note template.Simple and clear style.#771
+- jackhanyuan on Oct 31,2023. 82 comments· 178replies
+- Return to top
+- 0a
+- iest version
+- • Zotero version:7.0.8
+- 模板编辑器
+- • Better Notes version: Release 2.0.18
+- 类型
+- 名称
+- 模板类型？
+- Preview not available for
+- • Ethereal Style:5.1.7
+- 小涛
+- 内面
+- template New Template:
+- CO
+- Item
+- 1761221999738
+- 内置
+- Quick Note(.…
+- Zotero7 PaperNote Template
+- 内置
+- [avaScript Application]
+- 内置
+- # Zotero7 PaperNote Tenplate
+- 内置
+- 似乎您正在尝试直接保存一个笔记模板分享代码。您想要将其导入为模板吗？
+- #author[jackhanyuan](https://github.con
+- #source[zotero-better-plugin](https://gi
+- 内置
+- # This template is specifically for importi
+- OK
+- Cancel
+- #notes'import from clipboard': copy the c
+- # goto Zotero nenu bar, click Edit->Wev Tem
+- New Templa..
+- 186
+- <h3> Thought Inspi
+- <p></p>
+- # Do not copy-paste this to better notes te
+- 187
+- nane:"[Iten]PaperNote"
+- 188
+- <p></p>
+- content:|-
+- <1--Title->
+- <h1 style=color:m193c47;background-colo
+- 便用markdown
+- 充许内容刷新
+- $1(0=>1
+- const date=topItem.getField("date")
+- 新建
+- 保存
+- 删除
+- 分享
+- 更多模板
+- 选项
+- const title = topIten.getField("title
+- const titleTranslation = topItem.getField("titleTranslation):
+- if (date Be titleTranslation) [
+- return($[datel) $[titlel (sltitleTranslationl):
+- 1 else if (date) l
+- return($ldate]) $[titlel:
+- 1 else1
+- return$ltitlel:
+- 在这个插件的设置中粘贴进去
+- 0.0
+- 1)01
+- 00
+- </h1>
+- <1--Mat.a Data-)
+- 马刺-独行侠
+- Q搜索
+- 20:20
+- 比赛分数
+- 2025/10/23
+
+## 04:10  `f_0083.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A×gECC:AGPU-b×3D GNLM: Effic×Attack and Def×Welcome to Be×
+- A new class of ×
+- 标题：A new clax卡片管理器
+- Q所有字段和标签
+- AaAgA②=Q
+- 我的文库
+- 10
+- 标题
+- 创建者  影响因子 评级
+- 工程索阅读时间
+- 期刊标签
+- 分类1
+- Welcome to Better Notes
+- 自我的出版物
+- >gECC:A GPU-based high-throu
+- 50s
+- 重复条目
+- >BigLittleMCA:A Spatially-Optin
+- 1m
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- Anew class of carbonate-oxyctWang…
+- 1m
+- IF30.8 SCIQ1中科院工程技术11
+- 小涛@68018354226
+- ##技巧卡-<标题>
+- #结构卡-<标题>
+- [avaSeript Application]
+- ##四问笔记卡
+- Import template"[tem]PaperNote"?
+- ##四问笔记卡
+- ##摘要卡-<大苏打标题>
+- Cancel
+- <笔记标题>
+- 标题：A new class of carboni
+- Supplementary Information
+- >Engineering the interfacial wate Wang…
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- >3DGNLM: Efficient 3DNon-Lor
+- Li等
+- 1.8
+- 3m
+- IF1.8 SCIQ2 中科院工程技术4区
+- >Attack and Defense: Enhancing Li等
+- 1.8
+- 1m
+- IF1.8SCIQ2 中科院工程技术4区
+- >The effect of KCl on the simulta Hu等
+- 9.7
+- IF9.7 SCIQ1中科院化学1区
+- >Trienzyme-like activities nanore Du等
+- 9.7
+- 食食食
+- IF9.7 SCIQ1中科院化学1区
+- 4.6
+- 0个标签
+- +80
+- 筛选嵌套标签
+- @0个相关
+- 马刺-独行侠
+- Q搜索
+- 20:21
+- 比赛分数
+- 2025/10/23
+
+## 04:12  `f_0084.jpg`
+
+- 文件编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A×gECC:A GPU-b×3D GNLM: Efic×Attack and Defi×Welcome to Be×
+- A new class of ×
+- 标题：Anewcl×卡片管理器
+- Q所有字段和标签
+- A new class of carbonate-oxychloride solid
+- electrolytes for high-performance sodium-
+- 我的文库
+- 10
+- 标题
+- 新建独立笔记
+- 因子 评级
+- 工程索.阅读时间
+- 期刊标签
+- ion all-solid-state batteries
+- 分类1
+- Welcome to Better No1
+- 新建条目笔记
+- 信息
+- 我的出版物
+- >gECC:A GPU-based hic
+- 新建独立短文卡
+- 50s
+- 标题翻译
+- 重复条目
+- >BigLittleMCA:A Spatial
+- 新建独立结构卡
+- 1m
+- 未分类条目
+- ><>Addon Item
+- 简记
+- 回收站
+- 新建独立技巧卡
+- Anew class of carbona
+- 1mIF30.8 SC1Q1中科院工程技术1
+- 条目类型期刊文章
+- 新建独立反常识卡
+- 标题A new class of carbonate-
+- @68018354226
+- oxychloride solid electrolytes for
+- ##技巧卡-<标题>
+- high-performance sodium-ion
+- ##结构卡-<标题>
+- all-solid-state batteries
+- 新建独立金句卡
+- 作者Wang,Xinmiao
+- ##四问笔记卡
+- 新建独立摘要卡
+- 作者Zhang, Simeng
+- ##四问笔记卡
+- 作者Yue, Junyi
+- ##摘要卡-<大苏打
+- 新建独立card1
+- 作者Wang,Xingyu
+- <笔记标题>
+- 新建独立card2
+- 作者xu,Yang
+- 标题：A new class ol
+- 新建独立card3
+- 还有13个
+- Supplementary Infoi
+- 刊名Energy & Environmental Science
+- 批量建卡
+- IF30.8 SCIQ1
+- >Enqineering the interfa
+- 从模板新建独立笔论
+- IF9.7SCIQ1中科院化学1区
+- 中科院工程技术1区
+- >3DGNLM:Efficient 3D
+- 从模板新建条目子笔记
+- 3m
+- IF1.8SCIQ2中科院工程技术4区
+- 卷次
+- >Attack and Defense: Er
+- 1m
+- IF1.8SCIQ2中科院工程技术4区
+- 期号
+- 导入MarkDown为笔记
+- >The effect of KCl onthe
+- IF9.7 SCIQ1 中科院化学1区
+- 页码
+- 日期2025-10-11
+- >Trienzyme-like activities nanoreDu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- 系列
+- 系列标题
+- 然后点击上的笔记图标
+- 系列描述
+- 刊名简称Energy Environ.Sci.
+- 语言en
+- 筛选嵌套标签
+- DOI10.1039/D5EE03490F
+- 体育头条
+- Q搜索
+- 20:22
+- 火箭vs雷霾主裁.
+- 2025/10/23
+
+## 04:16  `f_0085.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A×gECC:AGPU-b×3D GNLM: Effic×Attack and Def×Welcome to Be×
+- A new class of ×
+- 标题:a new clax
+- 卡片管理器
+- Q所有字段和标签
+- A new class of carbonate-oxychloride solid
+- electrolytes for hiqh-performance sodium-
+- 我的文库
+- 10
+- 标题
+- 创建者 影响因子 评级
+- 工程索阅读时间
+- 期刊标签
+- lon all-solid-state batteries
+- 分类1
+- Welcome to Better Notes
+- 信息
+- 我的出版物
+- >gECC:A GPU-based high-throu
+- 50s
+- 标题翻译
+- 重复条目
+- >BigLittleMCA:A Spatially-Optin
+- 1m
+- 评级
+- 未分类条目
+- 简记
+- ><>Addon Item
+- 回收站
+- A new class ofcarbonate-oxycf Wang...
+- 1m
+- IF30.8 SCIQ1中科院工程技术1I
+- 条目类型期刊文章
+- 标题Anew class of carbonate-
+- oxychloride solid electrolytes for
+- ##技巧卡-<标题>
+- high-performance sodium-ion
+- ##结构卡-<标题>
+- all-solid-state batteries
+- 涛@68018354226
+- 作者Wang,Xinmiao
+- #四问笔记卡
+- 作者Zhang, Simeng
+- ##四问笔记卡
+- 作者Yue, Junyi
+- ##摘要卡-<大苏打标题>
+- 作者Wang, Xingyu
+- <笔记标题>
+- 作者xu, Yang
+- 标题：A new class of carboni
+- 还有13个.
+- Supplementary Information
+- 刊名Energy& Environmental Science
+- >Engineering the interfacial wate Wang…
+- IF30.8 SCIQ1
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- 中科院工程技术1区
+- >3DGNLM:Efficient 3DNon-Lor
+- Li等
+- 1.8
+- 3m
+- IF1.8SCIQ2中科院工程技术4区
+- 卷次
+- >Attack and Defense: Enhancing Li等
+- 1.8
+- 1m
+- IF1.8SCIQ2 中科院工程技术4区
+- 期号
+- >The effect of KCl on the simultaHu等
+- 9.7
+- IF9.7 SCIQ1中科院化学1区
+- 页码
+- 日期2025-10-11
+- >Trienzyme-like activities nanoreDu等
+- 9.7
+- IF9.7 SCIQ1中科院化学1区
+- 系列
+- 系列标题
+- 选择自己的模板
+- 系列描述
+- 0.0
+- 刊名简称Energy Environ.Sci.
+- 0.0
+- 语言en
+- 筛选嵌套标签
+- DO110.1039/D5EE03490F
+- 体育头条
+- Q搜索
+- 20:22
+- 火箭v雷霾主..
+- 2025/10/23
+
+## 04:18  `f_0086.jpg`
+
+- 文件编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A×gECC:AGPU-b×3D GNLM: Effic×Attack and Def×Welcome to Be×
+- A new class of ×
+- 标题：Anew cli×卡片管理器
+- Q所有字段和标签
+- 我的文库
+- 标题
+- 创建者 影响因子 评级
+- 工程索阅读时间
+- 期刊标签
+- 分类1
+- (2025-10-11) A new class of
+- Welcome to Better Notes
+- carbonate-oxychloride solid
+- 我的出版物
+- >gECC:AGPU-based high-throu
+- 50s
+- electrolytes for high-performance
+- 重复条目
+- >BigLittleMCA:ASpatially-Optin
+- 1m
+- sodium-ion all-solid-state batteries
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- Author:Xinmiao Wang; Simeng Zhang; Junyi
+- Anew class of carbonate-oxyct Wang.
+- 1m
+- IF30.8SCIQ1中科院工程技术11
+- Yue;Xingyu Wang:Yang Xu; YueGong;LiyuZ
+- hou;Changtai Zhao;Jianwen Liang;Xiangzhen
+- Zhu; et al.
+- ##技巧卡-<标题>
+- Local Link:wang-u-ANewcassoT
+- ##结构卡-<标题>
+- arbonate-oxychloride solid electrolytes for hi
+- ##四问笔记卡
+- gh-performance sodium-ion all-solid-st.pdf
+- 小涛@68018354226
+- #四问笔记卡
+- DOI:10.1039/D5EE03490F
+- ##摘要卡-<大苏打标题>
+- Abstract:As a key component of sodium-ion a
+- ll-solid-state batteries(ASSBs)withpromising h
+- <笔记标题>
+- igh safety and energy density, solid-state electr
+- (2025-10-11)A new class of
+- olytes (ssEs) play a critical role in determining
+- electrochemical performance. However, current
+- 标题：A new class of carboni
+- synthesis methods for high-performance SSEs
+- Supplementary Information
+- still leave room for improvement. This study int
+- >Engineering the interfacial wate Wang…9.7
+- IF9.7SCIQ1中科院化学1区
+- roduces a series of novel amorphous sodium-io
+- 1.8
+- nSSEs（(MCly-xNa2CO3,M=Ta,Nb,Hf,Zr,an
+- >3D GNLM:Efficient 3D Non-LorLi等
+- 3m
+- IF1.8SCIQ2中科院工程技术4区
+- d Al synthesized efficientty via high-energy bal
+- >Attack and Defense: Enhancing
+- Li等
+- 1.8
+- 1m
+- IF1.8SCIQ2中科院工程技术4区
+- I milling. We obtained the TaCl5-1.2Na2CO3 s
+- SE with an impressive room temperature (RT) i
+- >The effect ofKCl on the simulte Hu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- >Trienzyme-like activities nanore Du等
+- onic conductivity of 1.11 mS cm–1 in just10m
+- 9.7
+- IF9.7 SCIQ1中科院化学1区
+- inutes. Furthermore, the optimal Na+ conducti
+- 然后我们就可以边读献边记笔记了
+- vity of TaCI5-0.5Na2CO3(TC-NCO) can reach
+- 38
+- 0个标签
+- 筛选嵌套标签
+- 0个相关
+- 体商头条
+- Q搜索
+- 20:22
+- 火箭vs雷理主
+- 2025/10/23
+
+## 04:19  `f_0087.jpg`
+
+- 文件编辑
+- 查看
+- 前往工具
+- 帮助
+- 我的文库
+- BigLitleMCA:A×gECC:A GPU-b×3D GNLM: Effici×Attack and Del×Welcome to Be×
+- A new class of×
+- 标题：A new cl:×卡片管理器
+- 1 /28
+- AAT
+- 共1个版本Q
+- Anewclassof carbonate-oxychloride solidelectrolytes for hig…
+- Znou,Cnangtaiznao."JianwenLiang.""Xiangznenznu,~Hanwu,"XiaoiongYan."Biwei
+- Xiao,d Meng LidChenxiang Li,d Shuo Wang,abe Xueliang Sun,*abeand Xiaona Li*abe
+- AaA A②=Q
+- oxychloride solid electrolytes for high-
+- aEastern Institute for Advanced Study, Eastern Institute ofTechnology, Ningbo, Zhejiang 315200, P.R.
+- performance sodium-ion all-solid-state batteries
+- China
+- Author:Xinmiao Wang Simeng Zhang Junyi Yue: Xingyu Wa
+- ng:Yang Xu Yue Gong Liu Zhou: Changtai Zhao: Janwen Lia
+- bNingboKeyLaboratory ofAll-Solid-State Battery, Zhejiang Key Laboratory ofAll-Solid-State
+- ng;Xianazhen Zhu; et al.
+- Battery, Eastern Institute of Technology, Ningbo,Zhejiang315200, P.R.China
+- DOF:10.1039/D5EE03490F
+- Ningbo Instituteof Digital Twin. Ningbo, Zhejiang 315200, P.R. China
+- Abstract:As a key component of sodium-ion all-solid-state bat
+- d Solid State Batteries Research Center, GRINM(Guangdong) Institute for Advanced Materials and
+- teries (AssBs)with promising hiqh safety andeneray density,so
+- lid-state efectrolytes (ssEs)play a critical role indetermining el
+- Technology, Foshan Key Laboratory of Advanced Electrachemical Functional Materials and
+- ectrochermical performance. However, current syathesis method
+- 小涛@68018354226
+- s for high-performance SsEs still leave room for improvement.
+- Technology, Foshan, Guangdong, 528051,P.R. China
+- This study introduces a series of novel amorphous sodium-ion S
+- eKeyLaboratory ofAutomobileMaterialsofMinistry of Education&SchoolofMaterialsScience and
+- SEs(MCby-xNa2CO3,M=Ta,Nb,HfZ1,andAl)synthesizedeff
+- icientty via high-energy ballmilling. We obtoined the IaC15-1.
+- Engineering, Jilin University, Changchun 130025, P.R. China
+- 2Na2CO3 SSEwith an impressive room temperoture (RT)ionic
+- ↑X.W.and S.Z.contributed equally to this work.
+- conductivity of1.11 mScm-1. in just 10 minutes Furthermore.
+- theoptimal Na+conductivityofToC15-0.5Na2CO3(TC-NCO)
+- con reach5.01m5 cm-1.Local structure features.Ta-centered
+- eolyhedrg, either isolated or connected bybridging gxygensdis
+- persed within a disordered amorphous matrix that facilitates N
+- a+tronspart.TheTC-NCO SSEexhibits high-voltoge stability
+- (4.24 V vs. Na15Sn4) and compatibility with various cathodes i
+- nASSBs When paired with an O3-type oxide cathode,it retains
+- 9296capacityafter300cyclesat.0.5C.These findingsenable th
+- e rapid synthesis of high-performance sodium-ion SsEs, contrib
+- 0.0
+- 0个相关
+- 体育头条
+- Q搜索
+- 20:23
+- 火箭vs雷霾主.
+- 2025/10/23
+
+## 04:22  `f_0088.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往工具 帮助
+- 我的文库
+- BigLitleMCA:A×gECC:A GPU-b×3D GNLM: Effici×Attack and Del ×Welcome to Be×
+- A new class of×
+- 标题：A new clex
+- 卡片管理器
+- 1/28
+- AA□T□
+- 共1个版本Q
+- Anewclassofcarbonate-oxychloride solid electrolytesfor hig.
+- Znou,Cnangrai Znao,"JianwenLiang,""xiangznenZnu,~Hanwu,"xiaoiongYan,"Biwel
+- Xiao,dMeng Li,d Chenxiang Li,dShuo Wang,abe Xueliang Sun,*abe and Xiaona Liabe
+- AaAA②=Q
+- (4.24 V vs. Na15Sn4)and compatibility with various cathodes i
+- aEastern Institute forAdvanced Study, Eastern Institute ofTechnology, Ningbo, Zhejiang 315200, P.R.
+- n ASSBs. When paired with an O3-type oxide cathode, it retains
+- China
+- 92% capacity after 300 cycles at 0.5C These findings enable th
+- e rapid synthesis of high-performance sodium-ion SSEs, contrib
+- bNingbo Key Laboratory ofAll-Solid-State Battery, Zhejiang Key Laboratory ofAll-Solid-State
+- uting to the advancement of ASSBs.
+- Tags:
+- Battery,EasternInstituteof Technology,Ningbo,Zhejiang315200, P.R.China
+- Note Date: 2025/10/23 20:22:38
+- Ningbo Institute of Digital Twin, Ningbo, Zhejiang 315200, P.R. China
+- d Solid State Batteries Research Center, GRINM(Guangdong) Institute for Advanced Materials and
+- Research Core
+- Technology, Foshan Key Laboratory of Advanced Electrochemical Functional Materials and
+- Tips: What was done, what problem was solved,
+- Technology, Foshan, Guangdong,528051, P.R.China
+- innovations and shortcomings?
+- Key Labortoryof Atomobile aterilsof inisyof E uctiofne8354226
+- Engineering, Jilin University, Changchun 130025, P.R. China
+- Content
+- ↑X.W.and S.Z.contributed equally to this work.
+- Innovations
+- Shortcomings
+- F2
+- Research Content
+- 0.0
+- 0个标签
+- 0.0
+- 0个相关
+- 体育头条
+- Q搜索
+- 20.23
+- 火箭vs雷霾主.
+- 2025/10/23
+
+## 04:24  `f_0089.jpg`
+
+- 插件安装
+- reading list
+- 阅读状态
+
+## 04:25  `f_0090.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A×gECC:AGP
+- Plugins Manager
+- 文件(F）编辑(E)
+- 我的文库
+- 10
+- 标题
+- 分类1
+- Welcome to Better Notes
+- Manage Your Plugins
+- 我的出版物
+- >gECC: A GPU-based high-throughputf
+- Plugins
+- Check for Updates
+- 重复条目
+- >BigLittleMCA:A Spatially-Optimal Tilec
+- Enabled
+- View Recent Updates
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- Install Plugin From File.
+- >Anew class of carbonate-oxychloride:
+- Better Notes for Zotero
+- >Engineering the interfacial water hydrc
+- Everything about note management. All in Zote Update Plugins Automatically
+- Beset All Plugins to Update Automabically
+- >3D GNLM: Efficient 3DNon-Local Mea
+- >Attack and Defense: Enhancing Robust
+- Ethereal Style
+- Style forZotero
+- >The effect of KCl on the simultaneous 1
+- >Trienzyme-like activities nanoreactor b
+- Green Frog
+- Zotero plugin for update journal information from easyScholar
+- 小涛@68018354226
+- Sci-PDF
+- Download PDF from Sci-Hub automaticallyForZotero7
+- Translate for Zotero
+- Translate PDF,EPub, webpage, metadata, annotations,notes to the target language.S..
+- 用来显示每个献的阅读状态
+- ZotCard
+- adingcard ismore smooth.
+- 0.0
+- 筛选嵌套标签
+- Q搜索
+- 20:26
+- 腾朗
+- 2025/10/23
+
+## 04:28  `f_0091.jpg`
+
+- 文件编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLittleMCA:A×gECC:AGP}
+- Plugins Manager
+- Q回
+- Select plugin to install
+- 我的文库
+- 10
+- 标题
+- 此电脑，Data(D:)>Zoteroplugins
+- 在plugins 中搜索
+- 分类1
+- Welcome to Better Notes
+- 我的出版物
+- >gECC:A GPU-based high-throughputf
+- 组织
+- 新建文件夹
+- 重复条目
+- 毕业论文相关
+- 名称
+- 修改日期
+- 类型
+- 大小
+- >BigLittleMCA:A Spatially-Optimal Tilec
+- 未分类条目
+- □scite-zotero-plugin-2.0.4.xpi
+- ><>Addon Item
+- plugins
+- 2025/10/2311:35
+- XPI文件
+- 回收站
+- □translate-for-zotero.xpi
+- >Anew class of carbonate-oxychloride
+- video
+- 2025/10/2311:17
+- XPI文件
+- zotcard-3.3.0.xpi
+- >Engineering the interfacial water hydrc
+- 2025/10/2311:00
+- XPI文件
+- 1,21
+- >3D GNLM: Efficient 3DNon-Local Mea
+- □zotero7-scholaread-zh.xpi
+- 2025/10/2310:29
+- XPI文件
+- 此电脑
+- >Attack and Defense: Enhancing Robust
+- □zotero-pdf-preview.xpi
+- 2025/10/2312:28
+- XPI文件
+- Windows (C:)
+- zotero-reading-list.xpi
+- 2025/10/2311:07
+- XPI文件
+- >The effect of KCl on the simultaneous 1
+- >Trienzyme-like activities nanoreactor b
+- Data (D:)
+- zotero-reference.xpi
+- 2025/10/2311:16
+- XPI文件
+- 网络
+- □zotero-stylexpi
+- 2025/10/2310:57
+- XPI文件
+- 1,2
+- 文件名(N)：zotero-reading-list.xpi
+- Plugins
+- 小涛@68018354226
+- 取消
+- auomaticalvTot Zoten
+- Translate for Zotero
+- Translate PDF,EPub, webpage, metadata, annotations, notes to the target language.S.
+- t≤ tg
+- 找到readinglt这个插件, reaing ar is ore moth
+- ZotCard
+- 筛选嵌套标签
+- Q搜索
+- 20:26
+- 腾朗
+- 2025/10/23
+
+## 04:30  `f_0092.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLittleMCA:A×gECC:A GPU-b×3D GNLM: Effic×Attack and Def×Welcome to Be×
+- Anew class of x
+- 标题：Anew cl×
+- 卡片管理器
+- Q所有字段和标签
+- 我的文库
+- 10
+- 标题
+- Q搜索
+- 期刊标签
+- 分类1
+- 常规
+- Welcome to Better
+- 我的出版物
+- >gECC:AGPU-basec
+- C同步
+- 50s
+- 重复条目
+- >BigLittleMCA: A Sp
+- 1m
+- 未分类条目
+- ><>Addon Item
+- 导出
+- 回收站
+- >A new class of carb
+- 3m
+- IF30.8SCIQ1中科院工程技术1区
+- >Engineering the int
+- 1F9.7
+- SCIQ1中科院化学1区
+- >3DGNLM: Efficient
+- 7m
+- IF1.8
+- SCIQ2
+- 中科院工程技术4区
+- >Attack and Defense
+- 高级
+- 1m
+- IF1.8
+- SC1Q2
+- 中科院工程技术4区
+- >The effect of Cl or
+- IF9.7
+- SCIQ1中科院化学1区
+- >Trienzyme-likeacti
+- 翻译
+- IF9.7 SCIQ1 中科院化学1区
+- 绿青蛙
+- Better Notes
+- 小涛@68018354226
+- PDF下载
+- 国Reading List
+- Style
+- t≤ te
+- 在设置中我们可以自定义
+- 39
+- 筛选嵌套标签
+- Q搜索
+- 20:27
+- 腾朗
+- 2025/10/23
+
+## 04:34  `f_0093.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- BigLitleMCA:A×gECC:AGPU-b×3D GNLM: Effic×Attack and Defi×Welcome to Be×
+- A new class of ×
+- 标题：Anew clex
+- 卡片管理器
+- Zotero设置
+- Q所有字段和标签
+- 我的文库
+- 标题
+- Read Status
+- 常规
+- Q搜索
+- 分类1
+- Welcome to Better
+- 一snortcuts!
+- 我的出版物
+- >gECC:AGPU-basec
+- 乙同步
+- 重复条目
+- >BigLittleMCA:A Sp
+- Read Status Column Format
+- New（全新未读）
+- 未分类条目
+- ><>Addon Item
+- 导出
+- Oshowicon and text (eg.New)
+- 回收站
+- >Anew class of carb
+- show only text (eg. New)
+- CIQ1中科院工程技术1区
+- To Read (准备读)
+- >Engineering the int
+- 1Q1 中科院化学1区
+- show only icon (eg.)
+- >3DGNLM:Eficient
+- 1Q2中科院工程技术4区
+- Read(已读完）
+- >Attack and Defense
+- 2高级
+- show extension icon instead of"Read Status'as column header
+- 1Q2 中科院工程技术4区
+- >The effect of Kcl ot
+- 1Q1中科院化学1区
+- Trienzyme-like acti
+- Custom Reading Statuses
+- 翻译
+- 1Q1 中科院化学1区
+- Not Reading (不读)
+- Status Icon
+- Status Name
+- Reorder
+- 绿青蛙
+- 全新未读
+- 准备读
+- Better Notes
+- 正在读
+- PDF下载
+- 已读完
+- 不读
+- 小涛@68018354226
+- 目Reading List
+- Add New Status
+- Style
+- 1=tg
+- savel
+- Reset to Default
+- 筛选嵌套标签
+- Q搜索
+- 20:29
+- 腾朗
+- 2025/10/23
+
+## 04:36  `f_0094.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具郡助
+- 我的文库
+- BigLitleMCA:A×gECC:A GPU-b×3D GNLM:Effic×Attack and Defi×Welcome to Be×
+- A new class of×
+- 标题：Anew cl×卡片管理器
+- Q所有字段和标签
+- 我的文库
+- 10
+- 标题
+- 打开PDF到新标签页
+- 评级
+- 工程索引
+- 阅读时间
+- 期刊标签
+- Read Status
+- 分类1
+- Welcome to Better Notes
+- 打开PDF到新窗口
+- 我的出版物
+- >gECC:A GPU-based high-through
+- 在线查看
+- 505
+- ■准备读
+- 重复条目
+- Big itleMCA:A Spatilly-Optima
+- 打开文件目录
+- 1m
+- New（全新未读）
+- 未分类条目
+- ><>Addon Item
+- 添加笔记
+- 回收站
+- >Anew class of carbonate-oxychlo
+- To Read (准备读)
+- 3m
+- IF30.8SCIQ1中科院工程技术1区
+- >Engineering the interfacial water I
+- 通过注释添加笔记
+- IF9.7 SCIQ1 中科院化学1区
+- >3DGNLM:Efficient 3DNon-Local
+- 添加附件
+- 7m
+- IF1.8 SCIQ2
+- 中科院工程技术4区
+- Read(已读完）
+- >Attack and Defense: Enhancing Rc
+- 添加到分类
+- 1m
+- IF1.8 SC1Q2 中科院工程技术4区
+- >The effect of KCl on the simultane
+- 创建条目副本
+- IF9.7
+- SCIQ1中科院化学1区
+- >Trienzyme-like activities nanoreac
+- 除条目..
+- IF9.7 SC1Q1 中科院化学1区
+- Not Reading（不读)
+- 导出条目..
+- 三用所选条目创建参考文献表..
+- 生成条目报告.
+- 从easyScholar更新期刊信息
+- 更新条目元数据
+- 翻译标题
+- 小涛@68018354226
+- 翻译摘要
+- 1=t8
+- AlI生成标签
+- AI生成简记
+- 点击readstatus
+- 更新
+- Zotcard
+- 筛选嵌套标签
+- 卡片管理器
+- 20:29
+- 腾朗
+- Read Status
+- 2025/10/23
+
+## 04:38  `f_0095.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- BigLittleMCA:A×gECC:A GPU-b×3D GNLM: Effic×Attack and Def×Welcome to Be×
+- A new class of ×
+- 标题：Anew cl×卡片管理器
+- Q所有字段和标签
+- 我的文库
+- 10
+- 标题
+- 创建者
+- 影响因子
+- 评级
+- 工程索引
+- 阅读时间
+- 期刊标签
+- Read Status
+- 分类1
+- Welcome to Better Notes
+- 我的出版物
+- >gECC:A GPU-based high-throughp
+- 505
+- ■准备读
+- 重复条目
+- BiditleMCA:A Spatilly-Optimal T
+- 1m
+- ■正在读
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- >Anew class of carbonate-oxychlori Wang 等
+- 3m
+- IF30.8SCIQ1中科院工程技术1区
+- To Read（准备读）
+- >Engineering the interfacial water hy Wang等
+- 9.7
+- IF9.7 SC1Q1中科院化学1区
+- >3DGNLM: Efficient 3D Non-Local ALi等
+- 1.8
+- 7m
+- IF1.8 SCIQ2
+- 中科院工程技术4区
+- Read（已读完）
+- >Attack and Defense: Enhancing Rot Li等
+- 1.8
+- 1m
+- IF1.8 SC1Q2 中科院工程技术4区
+- >The effect of KCl on the simultaneo
+- Hu等
+- 9.7
+- 食食食
+- IF9.7 SCIQ1 中科院化学1区
+- >Trienzyme-like activities nanoreactcDu等
+- 9.7
+- IF9.7 SCIQ1 中科院化学1区
+- Not Reading（不读)
+- 涛@68018354226
+- 1=t8
+- 就能设置阅读状态了
+- 0.0
+- 筛选嵌套标签
+- Q搜索
+- 20:29
+- 腾朗
+- 2025/10/23
+
+## 04:42  `f_0096.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A×gECC:A GPU-b×3D GNLM:Effic×Attack and Defi×Welcome to Be×
+- A new class ofx
+- 标题：Anew cle×卡片管理器
+- Q所有字段和标签
+- 我的文库
+- 标题
+- 打开PDF到新标签页
+- 向因子
+- 评级
+- 工程索引
+- 阅读时间
+- 期刊标签
+- Read Status
+- 分类1
+- Welcome to Better Not
+- 打开PDF到新窗口
+- 我的出版物
+- >gECC:A GPU-based hig
+- 在线查看
+- 505
+- ■准备读
+- 重复条目
+- >BigLittleMCA:A Spatiall
+- 打开文件目录
+- 1m
+- 正在读
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- 添加笔记
+- 自new class of carbonal
+- 3m
+- IF30.8SC1Q1中科院工相技术1区
+- To Read（准备读）
+- Engineering the interfa
+- 通过注释添加笔记
+- IF9.7SC1Q1中科院化学1区
+- >3D GNLM: Efficient 3D1
+- 添加附件
+- 7m
+- IF1.8 SCIQ2中科院工程技术4区
+- Read（已读完）
+- >Attack and Defense: Enl
+- 添加到分类
+- 1m
+- IF1.8SC1Q2中科院工程技术4区
+- >TheeffectofKCl on the
+- 创建条目副本
+- IF9.7 SCIQ1 中科院化学1区
+- >Trienzyme-like activities
+- 除条目..
+- IF9.7SC1Q1中科院化学1区
+- Not Reading（不读)
+- 导出条目..
+- 三用所选条目创建参考文献表..
+- 生成条目报告.
+- 从easyScholar更新期刊信息
+- 更新条目元数掘
+- 翻译标题
+- 翻译摘要
+- AI生成标签
+- None
+- AI生成简记
+- 小涛
+- @68018354226
+- 正在读或者不打算读等等
+- 0.0
+- 更新
+- 0.0
+- ZotCard
+- 正在读
+- 筛选嵌套标签
+- 卡片管理器
+- 已读完
+- 20:30
+- 睛朗
+- Read Status
+- 2025/10/23
+
+## 04:44  `f_0097.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- BigLittleMCA:A×gECC:A GPU-b×3D GNLM: Effic×Attack and Del×Welcome to Be×
+- A new class of×
+- 标题：Anew cl=x
+- 卡片管理器
+- Q所有字段和标签
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- 评级
+- 工程索引
+- 阅读时间
+- 期刊标签
+- Read Status
+- 分类1
+- Welcome to Better Notes
+- 我的出版物
+- >gECC:A GPU-based high-throughp
+- 505
+- 准备读
+- 重复条目
+- >BigLitleMCA:A Spatially-Optimal T
+- 1m
+- 正在读
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- ■不读
+- >Anewclass of carbonate-oxychloriWang等
+- 3m
+- IF30.8SCIQ1中科院工程技术1区
+- Engineering the interfacial water hy Wang 等
+- 9.7
+- IF9.7SC1Q1中科院化学1区
+- >3DGNLM: Efficient 3DNon-LocalAL等
+- 1.8
+- 7m
+- IF1.8 SCIQ2
+- 中科院工程技术4区
+- 正在读
+- >Attack and Defense: Enhancing Rot Li等
+- 1.8
+- 1m
+- IF1.8 SC1Q2中科院工程技术4区
+- 准备读
+- >The effect of Kcl on the simultaneo
+- Hu等
+- 9.7
+- IF9.7
+- SCIQ1中科院化学1区
+- 已读完
+- >Trienzyme-like activities nanoreactc Du等
+- 9.7
+- IF9.7 SCIQ1 中科院化学1区
+- 全新未读
+- t= t铝
+- 涛@6801835422
+- 0.0
+- 筛选嵌套标签
+- Q搜索
+- 20:30
+- 时朗
+- 2025/10/23
+
+## 04:46  `f_0098.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLittleMCA:A×gECC:AGPU-b×3D GNLM:Effi×Attack and Def×Welcome to Bex
+- A new class of×
+- 标题：Anew cle×卡片管理器
+- Q所有字段和标签
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- 评级
+- 工程索引
+- 阅读时间
+- 期刊标签
+- Read Status
+- 分类1
+- Welcome to Better Notes
+- 我的出版物
+- >gECC:A GPU-based high-throughp
+- 505
+- ■准备读
+- 重复条目
+- >BigLittleMCA:A Spatially-Optimal T
+- 1m
+- 正在读
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- >Anewclassofcarbonate-oxychloriWang等
+- 3m
+- IF30.8SCIQ1中科院工程技术1区
+- ■不读
+- >Engineering the interfacial water hy Wang 等
+- 9.7
+- IF9.7SC1Q1中科院化学1区
+- 全新未读
+- >3DGNLM:Efficient3D Non-LocalALi等
+- 1.8
+- 7m
+- IF1.8SCIQ2中科院工程技术4区
+- 企在读
+- >Attack and Defense: Enhancing RotLi等
+- 1.8
+- 1m
+- IF1.8SC1Q2中科院工程技术4区
+- 准备读
+- >The effect ofKCl on the simultaneo
+- Hu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- ■已读完
+- >Trienzyme-like activities nanoreactcDu等
+- 9.7
+- IF9.7SCIQ1中科院化学1区
+- 全新末读
+- OAlt+1Z345
+- t=t
+- 也可以使快捷键Alt加数字12345\涛@6801835422
+- 0.0
+- 筛选嵌套标签
+- Q搜索
+- 20:30
+- 睛朗
+- 2025/10/23
+
+## 04:56  `f_0099.jpg`
+
+- 文件
+- 编辑
+- 工具
+- 帮助
+- 膨销
+- Ctrl+Z
+- BigLitleMCA:A Sp×gECC:A GPU-base×3D GNLM: Efficien×Attack and Defens×Anew class of car×Welcome to Better×
+- 标题：Anew class×
+- 重做
+- cti+Y
+- Q所有字段和标签
+- A new class of carbonate-oxychloride solid
+- 剪切
+- Ctl+x
+- electrolytes for high-performance sodium-
+- 我的文
+- 影响评级
+- 工程..阅读时间
+- 期刊标签
+- Read Status
+- ion all-solid-state batteries
+- 复制
+- Ctrl+c
+- :ome to Better Notes
+- ##四问笔记卡
+- 自我
+- 复制引注
+- Cul+Shit+A
+- ##四问笔记卡
+- C:A GPU-based high-thr
+- 50s
+- 不读
+- 复制参考文献表Ctrl+Shint+C
+- ##摘要卡-<大苏打标题>
+- ittleMCA:ASpatially-Op
+- 1m
+- 正在读
+- 粘贴
+- Car+v
+- <笔记标题>
+- on Item
+- 删除
+- Del
+- (2025-10-11)A new class of
+- w class of carbonate-ox
+- Wa....
+- 3m
+- IF30.8SCIQ1中科院工程技术
+- 不读
+- carbonate-oxychloride solid
+- 全选
+- Ctrl+A
+- Wa...
+- 9.7
+- 食食食
+- IF9.7SCIQ1中科院化学1区
+- ■不读
+- electrolytesforhigh-performance
+- neering the interfacial w
+- 正在读
+- sodium-ion all-solid-state batteries
+- 查找
+- Ct1+F
+- SNLM:Efficient3DNon-1
+- Li等
+- 1.8
+- 7m
+- IF1.8
+- SC1Q2
+- 中科院工程技术4
+- 标题：Anew class of carbonate
+- ck and Defense: Enhancin
+- li等
+- 1.8
+- 1m
+- F1.8
+- SCIQ2
+- 中科院工程技术4
+- 准备读
+- oxychloride solidelectrolytesfor high-
+- 高级搜索
+- Ctrl+Shift+F
+- effect of KCl on the simu
+- Hu..
+- 9.7
+- 食食
+- IF9.7
+- SCIQ1中科院化学1区
+- 已读完
+- performance sodium-ion all-solid-
+- state batteries
+- 设置
+- izyme-like activities nanc Du .
+- IF9.7 SCIQ1中科院化学1区
+- 9.7
+- 全新未读
+- 文库和分类
+- 盒我的文库
+- 1个标签
+- 0个相关
+- 小涛@68018354226
+- TLDR
+- 仪表盘
+- 已读0页/共0页
+- 1个文档附件/.
+- 点击查看
+- 9条笔记/共58..
+- 0.9
+- 筛选嵌套标签
+- Q搜索
+- 英女
+- 20:54
+- 腾朗
+- 2025/10/23
+
+## 04:58  `f_0100.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- BigLitleMCA:A×gECC:A GPU-b×3D GNLM:Effi×Attack and Del×Anew class of×Welcome to Be×
+- 标题：Anew cle ×
+- Chartero
+- 作息规律统计
+- Oct
+- Nov
+- Dec
+- Jan
+- Feb
+- Mar
+- Apr
+- May
+- Jun
+- Jul
+- Aug
+- Sep
+- Oct
+- Mon
+- 周日
+- 周一
+- 周二
+- 周三
+- 周四
+- 周五
+- 周六
+- Wed
+- Fri
+- 总阅读时长占比
+- 文库阅读进度
+- 点击扇形了解更多
+- 0秒
+- 未分类
+- 条目数7
+- ●总时长：0秒
+- 10
+- 12
+- 14
+- 16
+- 18
+- 20
+- 22
+- 一周内累计
+- 一天内累计
+- 小涛@68018354226
+- 就可以看到我们的阅读习惯
+- Q搜索
+- 英女
+- 20:54
+- 腾朗
+- 2025/10/23
+
+## 05:00  `f_0101.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 血我的文库
+- BigLitleMCA:A×gECC:A GPU-b×3D GNLM: Effic×Attack and Del×
+- A new class of x
+- Welcome to Be×
+- 标题：A new clex
+- Chartero
+- 作息规律统计
+- Oct
+- Nov
+- Dec
+- Jan
+- Feb
+- Mar
+- Apr
+- May
+- Jun
+- Jul
+- Aug
+- Sep
+- Oct
+- Mon
+- 周日
+- 周一
+- 周二
+- 周三
+- 周四
+- 周五
+- 周六
+- Wed
+- Fri
+- 总阅读时长占比
+- 文库阅读进度
+- 点击扇形了解更多
+- 我的文库/分类1
+- 0秒
+- Starvation therap
+- CeO/TiO catalyst
+- ceo/Tio catalyst
+- Mild
+- 条目数：1
+- 总时长：0秒
+- Density
+- photothermal
+- theory
+- functional
+- therapy
+- Gas therapy
+- KCI poisoning
+- Selective
+- Ferroptosis
+- catalytic
+- reduction
+- Energy
+- @68018354226
+- homeostasis
+- 10
+- 12
+- 14
+- 16
+- 18
+- 20
+- 22
+- disrupters
+- oxidation
+- 一周内累计
+- 一天内累计
+- 0.0
+- 和阅读情况的统计
+- 00
+- Q搜索
+- 20:54
+- 腾朗
+- 2025/10/23
+
+## 05:02  `f_0102.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- BigLittleMCA:A Sp×gECC:AGPU-base×3D GNLM: Efficient×Attack and Defens:×Anew classofcar×Welcome to Better ×
+- 标题：A new class×
+- Q所有字段和标签
+- 作者关系图
+- 三历史甘特图
+- 88号
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- 工程索引
+- Read Status
+- 期刊标签
+- 选择通讯作者
+- 分类1
+- 条目标髓
+- >3DGNLM:Efficient 3Dnon-local meiLi等
+- 1.8
+- 山正在读
+- IF1.8SC1Q2中科院工
+- 我的出版物
+- <阅读历史记录
+- static
+- 重复条目
+- >Anew class of carbonate-oxychlorid:Wang 等
+- ■不读
+- IF30.8 SC1Q1中科院
+- 作|通讯|明刊
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- >Attack and Defense: Enhancing Robu Li等
+- 1.8
+- ■准备读
+- IF1.8SCIQ2中科院工
+- >BigLittleMCA:ASpatially-Optimal Til
+- 正在读
+- >Engineering the interfacial water hydWang 等
+- 9.7
+- ■不读
+- IF9.7 SCIQ1中科院化
+- 通讯Zhisheng Yu
+- >gECC:A GPU-based high-throughpu
+- ■不读
+- >The effect of KCl on the simultaneou
+- 1Hu等
+- 9.7
+- 已读亮
+- IF9.7 SCIQ1 中科院化
+- >Trienzyme-like activities nanoreactorDu等
+- 9.7
+- 全新未读
+- IF9.7 SCIQ1中科院化
+- Welcome to Better Notes
+- 小涛@68018354226
+- Alkaline hydrogen evolution .
+- CeO/TiO catalyst
+- Density functional theory
+- 00
+- Electronic modulation
+- 还可以看到我们导入文献之间的关系
+- 0.0
+- Energy homeostasis disrupte...
+- 筛选标签
+- 此视图中有11个条目
+- Q搜索
+- 21:05
+- 睛朗
+- 2025/10/23
+
+## 05:04  `f_0103.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- BigLittleMCA:ASp×gECCA GPU-base×3DGNLM: Efficient×Attack and Defens:×Anew class of carb×Welcome to Better×标题：A new clas×
+- Q所有字段和标签
+- 8引文关系图
+- 标题词云图
+- 我的文库
+- 标题
+- 创建者
+- 影响因子
+- 工程索引
+- Read Status
+- 期刊标签
+- 选择数据源
+- 标签
+- 蹄选标签
+- 分类1
+- >3DGNLM:Efficient 3Dnon-local meiLi等
+- 1.8
+- 正在读
+- IF1.8SC1Q2中科院工
+- 自我的出版物
+- <>阅读历史记录
+- static
+- 重复条目
+- >Anew class of carbonate-oxychlorid:Wang等
+- ■不读
+- IF30.8 SCIQ1 中科院
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- >Attack and Defense: Enhancing Robu Li等
+- 1.8
+- 准备读
+- IF1.8 SCIQ2中科院工
+- Density functional
+- >BigLitleMCA:A Spatially-Optimal Til
+- 正在读
+- theory
+- 0秒
+- >Engineering the interfacial water hyd Wang等
+- 9.7
+- ■不读
+- IF9.7 SCIQ1 中科院化
+- >gECC:A GPU-based high-throughpu
+- ■不读
+- 9.7
+- 已读亮
+- ceaTio satalys
+- >The effect of KCl on the simultaneou
+- 1Hu等
+- IF9.7SCIQ1中科院化
+- KCa penitson
+- >Trienzyme-like activities nanoreactorDu等
+- 9.7
+- 全新未读
+- IF9.7 SCIQ1 中科院化
+- satytie rete
+- Simmltaneous deMo and totueme oxidatien
+- Welcome to Better Notes
+- Imtertaeint hypdrogen-bond network
+- 涛@68018354226
+- Alkaline hydrogen evolution …
+- CeO/TiO catalyst
+- Density functional theory
+- 0.0
+- Electronic modulation
+- 00
+- Energy homeostasis disrupte.
+- 筛选标签
+- 此视图中有11个条目
+- Q搜索
+- 21:05
+- 时朗
+- 2025/10/23
+
+## 05:05  `f_0104.jpg`
+
+- 插件安装
+- zotero reference
+- @68018354226
+- 获取文献中的参考文献
+
+## 05:14  `f_0105.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 我的文库
+- Plugins Manager
+- 文件(F) 编辑(E)
+- 我的文库
+- 11
+- 标题
+- 分类1
+- >3DGNLM: Efficient 3D non-local means k
+- Manage Your Plugins
+- 我的出版物
+- ><阅读历史记录
+- 重复条目
+- Plugins
+- >A new class of carbonate-oxychloride soli
+- Ethereal Reference has been removed.
+- undo
+- 未分类条目
+- ><>Addon Item
+- 回收站
+- >Attack and Defense: Enhancing Robustne
+- Enabled
+- >BigLittleMCA:A Spatially-Optimal Tiled H
+- >Engineering the interfacial water hydroge
+- Better Notes for Zotero
+- >gECC:AGPU-based high-throughput fran
+- Everything about note management. Allin Zotero.
+- 小涛@68018354226
+- >The effect of KCl on the simultaneous rer
+- >Trienzyme-like activities nanoreactor boo!
+- Chartero
+- Welcome to Better Notes
+- Charts for Zotero
+- Ethereal Style
+- Style for Zotero
+- Green Frog
+- Zotero plugin for update journal information from easyScholar
+- 1= tg
+- Night
+- Zotero Night
+- 然后打开文献
+- 0.4
+- Sci-PDF
+- 筛选嵌套标签
+- 此视图中有11个条目
+- Q搜索
+- 21:17
+- 腾朗
+- 2025/10/23
+
+## 05:16  `f_0106.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往
+- 工具
+- 帮助
+- 我的文库
+- BigLitleMCA:A Spatiall×
+- 26 / 26
+- AAT
+- BigLittleMCA: A Spatially-Optimal Tiled Hardware Accelerator
+- for MCMC Image Processing | ACM Transactions on
+- [52]DanielScharsteinandChrisPal.2007.Learning conditional random fields for stereo.InProceedingsof the2007 IEEE
+- Architecture and Code Optimization
+- Conference onComputerVision andPatternRecognition.1-8.D0I:https//doi.org/10.1109/CVPR.2007.383191
+- [53]D.Scharstein,R.Szeliski, andR.Zabih.2001.A taxonomy and evaluation of dense two-frame stereo correspondence
+- algorithms.InProceedingsoftheIEEEWorkshoponStereoandMulti-BaselineVision(SMBV01).131–140.D0I:https:
+- 66参考文献
+- //doi.org/10.1109/SMBV.2001.988771
+- [54]Robert JShiller.1984.Smoothness priorsandnonlinearregression.J.Amer.Statist.Assoc.79,387(1984),609–615.
+- [55]AaronStillmaker and BevanBaas.2017.Scaling equationsfor theaccurate prediction of CMOSdevice performance
+- from180nm to7nm.Integration58,0167-9260(2017),74–81.D0I:https://doi.org/10.1016/j.vlsi.2017.02.002
+- [56]EleneTerry.2019.Siliconattheheartof HoloLens2.InProceedingsof the2019IEEEHotChips31Symposium(HCS'19).
+- 1-26. D0I:https://doiLorg/10.1109/HOTCHIPS.2019.8875669
+- ACMTrans.Arch.CodeOptim.,Vol.22,No.3,Article86.Publicationdate:September2025.
+- 小涛@68018354
+- 66
+- 86:26
+- C. Kjellqvist et al.
+- [57] SiyangWang,Xiangyu Zhang,Yuxuan Li, Ramin Bashizade,SongYang, Chris Dwyer,and AlvinR.Lebeck.2016.
+- Acceleratingmarkovrandomfield inferenceusingmolecularoptical gibbssamplingunits.InProceedingsofthe2016
+- ACM/IEEE43rdAnnual International Symposium onComputerArchitecture (ISCA'16).558–569.D0I:https://doi.org/10.
+- 1109/1SCA.2016.55
+- [58]JianZhangandBernardGhanem.2018.ISTA-Net:Interpretableoptimization-inspireddeepnetworkforimagecom-
+- pressivesensing.InProceedingsof theIEEEConferenceonComputerVisionandPatternRecognition.1828–1837.
+- [59]XiangyuZhang,RaminBashizade,CraigLaBoda,ChrisDwyer,andAlvinR.Lebeck.2018.Architectingastochastic
+- computingunitwithmolecularoptical devices.InProceedingsof the2018ACM/IEEE45thAnnualInternationalSym-
+- 0.0
+- 在最右边栏找到刚刚安装的插件
+- 44
+- 00034
+- 0.0
+- [60]Xiangyu Zhang, Ramin Bashizade, Yicheng
+- ofmarkovchainmontecarloaccelerators.InProceedingsof the26thACM InternationalConferenceonArchitectural
+- Support forProgrammingLanguagesandOperatingSystems(Virtual, USA)(ASPLOS'21).AssociationforComputing
+- Q搜索
+- 21:22
+- 睛朗
+- 2025/10/23
+
+## 05:20  `f_0107.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往工具 帮助
+- 血我的文库
+- BigLitleMCA:A Spatiall×
+- 26/ 26
+- AAT□
+- BigLittleMCA: A Spatially-Optimal Tiled Hardware Accelerator
+- [56]EleneTerry.2019.Siliconat the heartofHoloLens2.InProceedingsof the2019IEEE HotChips31Sympositum(HCS'19).
+- for MCMC Image Processing I ACM Transactions on
+- 1-26.D0I:https://doi.org/10.1109/HOTCHIPS.2019.8875669
+- Architecture and Code Optimization
+- 66参考文献
+- ACMTrans.Arch.CodeOptim.,Vol.22,No.3,Article86.Publicationdate:September2025.
+- 关注作者Bilibili：Polygononon
+- Parse PDF References in Worker
+- Request References: BiqLittleMCA:A Spatially-Optimal Tiled
+- 小涛6801835422
+- Hardware Accelerator for MCMC Image Processing | ACM
+- Process paqe 23/26
+- 86:26
+- C. Kjellqvist et al.
+- 66
+- Fail in API Papers, please try again later
+- [57]SiyangWang.XiangyuZhang.Yuxuan Li,RaminBashizade,SongYang.ChrisDwyer,andAlvinR.Lebeck.2016.
+- Process page 24 / 26
+- Accelerating markov random field inference using molecular optical gibbs sampling units. In Proceedings of the 2016
+- ACM/IEEE43rdAnnualInternationalSymposiumonComputerArchitecture(ISCA'16).558–569.D0I:https://doi.org/10.
+- Process page 25 / 26
+- 1109/ISCA.2016.55
+- [58]JianZhangandBernard Ghanem.2018.ISTA-Net:Interpretableoptimization-inspireddeepnetworkforimagecom-
+- pressivesensing.InProceedingsof theIEEEConferenceonComputerVisionandPattermRecognition.1828=1837.
+- Process page 26 / 26
+- [59]XiangyuZhang.Ramin Bashizade,Craig LaBoda, Chris Dwyer,andAlvinR.Lebeck.2018.Architectingastochastic
+- computingunitwithmolecularopticaldevices.InProceedingsofthe2018ACM/IEEE45thAnnual InternationalSym-
+- posiumonComputerArchitecture (ISCA18).IEEE,LosAngeles,CA,301–314.D0I:https://doi.org/10.1109/ISCA.2018.
+- 00034
+- [60]XiangyuZhang.RaminBashizade,YichengWang,SayanMukherjee,andAlvinR.Lebeck.2021.Statisticalrobustness
+- ofmarkovchain montecarlo accelerators.InProceedings of the26thACM InternationalConference onArchitectural
+- Support forProgramming Languages andOperatingSystems(Virtual,USA)(ASPLOS'21)AssociationforComputing
+- Machinery,NewYork,NY,USA,959–974.D0I:https://doi.org/10.1145/3445814.3446697
+- Received27July2024;revised8March2025;accepted11April2025
+- 点击这个小圆圈
+- 26
+- 46.7
+- Q搜索
+- 21:23
+- 晴朗
+- 2025/10/23
+
+## 05:22  `f_0108.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往工具
+- 帮助
+- 血我的文库
+- BigLittleMCA: A Spatiall ×
+- 26/ 26
+- AAT□
+- BigLittleMCA:A Spatially-Optimal Tiled Hardware Accelerator
+- for McMC Image Processing | ACM Transactions on
+- Architecture and Code Optimization
+- 86:26
+- C. Kjellqvist et al.
+- Request Paper ID.
+- [57] Siyang Wang,Xiangyu Zhang,Yuxuan Li, Ramin Bashizade,SongYang, Chris Dwyer,and AlvinR.Lebeck.2016.
+- Process page 23 / 26
+- Acceleratingmarkovrandomfield inferenceusingmolecularoptical gibbssamplingunits.InProceedingsof the2016
+- ACM/IEEE43rd Annual Intermational Sympositum on Computer Architecture (ISCA'16).558–569.D0I:https://doi.org/10.
+- Fail in APl Papers, please try again later
+- 1109/ISCA.2016.55
+- @6801835422
+- [58]JianZhangandBermardGhanem.2018.ISTA-Net: Interpretableoptimization-inspired deepnetwork forimage com-
+- 小涛
+- pressivesensing.InProceedingsof theIEEEConferenceonComputerVisionand PattermRecognition.1828–1837.
+- [59]XiangyuZhang,RaminBashizade,CraigLaBoda,ChrisDwyer,andAlvinR.Lebeck.2018.Architectingastochastic
+- Process page 25726
+- computing unitwithmolecularopticaldevices.InProceedingsof the2018ACM/IEEE45thAnnualInternationalSym-
+- posiumonComputerArchitecture (ISCA'18).IEEE, LosAngeles, CA,301–314.D0I:https://doi.org/10.1109/ISCA.2018.
+- Process page 26 / 26
+- 00034
+- [60]XiangyuZhang,Ramin Bashizade,YichengWang,SayanMukherjee,andAlvinR.Lebeck.2021.Statisticalrobustness
+- Process page 23 /26
+- 66
+- ofmarkovchainmontecarloaccelerators.InProceedingsof the26thACM InternationalConferenceonArchitectural
+- Support for Programming Languages and Operating Systems (Virtual, USA) (ASPLOS'21). Association for Computing
+- Process page 23 / 26
+- Machinery,NewYork,NY,USA,959~974.D0I:https://doi.org/10.1145/3445814.3446697
+- Split references
+- Received27July2024;revised8March2025;accepted11April2025
+- Prolyss page 24 / 26
+- Process page 24 / 26
+- 60PDFReferences
+- Process page 25 /26
+- Process page 25 / 26
+- Match PDF & API References
+- Parse 60 of 60 PDF References
+- 就可以获得它的全部参考献了
+- 16
+- Process page 26/26
+- 46.3
+- Process page 26 / 26
+- Q搜索
+- 英女
+- 21:23
+- 腾朗
+- 2025/10/23
+
+## 05:24  `f_0109.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往工具
+- 帮助
+- 逾我的文库
+- BigLittleMCA:A Spatiall ×
+- BigLittleMCA:A Spatiall×
+- 23/26
+- AAT
+- BigLittleMCA: A Spatially-Optimal Tiled Hardware Accelerator
+- for MCMC Image Processing |ACM Transactions on
+- 7 Conclusion
+- Architecture and Code Optimization
+- In this article, we propose mixed-resolution sampling for CV applications with smoothness priors.
+- 0笔记/共0子
+- Our approach reduces the computational resources of inference while increasing accuracy by 18%,
+- 13.8%, and 6.3%forstereo matching,optical flow,and BSS tasks, respectively.
+- 6660篇参考文献
+- We design a BigLittleMCA accelerator that supports more labels than prior work per random
+- variable and enables real-time 720pHDinference.We investigate how the topology configuration
+- Q搜索参考文献
+- of the architecture affects memory usage, find significant inefficiencies in prior designs, and reduce
+- the on-chip memory usage by 46.8%.We synthesize an ASIC BigLittleMCA design for720p real-
+- ] MaiAbavisn Hamid RezaVazOenVisha
+- time inference using 256 labels perrandomvariable and showourdesign reduces theareafootprint
+- and power consumption by 47.8%and 48.5%relative to prior work.
+- [3] Jesse Adams, Matthias Morzfeld, Kevin Joyce, Marylesa.
+- •[4]Alphabet.2023.EdgeTPU.Retrievedfrom...
+- References
+- [1]2013.big.LITTLETechnology:TheFuture ofMobile.Retrieved from https://armkeil.blob.core.windows.net/developer/
+- •[5] Jonathan Bachrach, Huy Vo, Brian Richards, Yunsup Lee...
+- Files/pdf/white-paper/big-little-technology-the-future-of-mobile.pdf
+- [6] SimBaker, Stefan Roth, Daniel Scharstein, Michael J. Blac.
+- 66
+- [2]Mahdi Abavisani, Hamid Reza Vaezi Joze, and Vishal M. Patel.2019. Improving the performance of unimodal dynamic
+- hand-gesture recognition with multimodal training.InProceedingsofthe2019 IEEE/CVF Conference onComputerVision
+- •[7] Subho S. Baneriee, Zbigniew T.Kalbarczyk,and Ravishanka...
+- andPattermRecognltion (CVPR'19).1165-1174.D0I:https//doi.org/10.1109/CVPR.2019.00126
+- •[8] Stephen T. Barnard.1989. Stochastic stereo matching over.
+- [3]JesseAdams,MatthiasMorzfeld,KevinJoyce,MarylesaHoward,andAaronLuttman.2021.Ablockingschemefor
+- dimension-robustGibbssamplinginlarge-scaleimagedeblurring.InverseProblemsinScienceandEngineering29,12
+- [9] Alina Jade Barnett, Fides Regina Schwartz, Chaofan Tao...
+- (2021),1789–1810.D0I:https://doi.org/10.1080/17415977.2021.1880398
+- •[10]Ramin Bashizade,XiangyuZhang,SayanMukherjee,and...
+- [4]Alphabet.2023.EdgeTPU.Retrieved from https://cloud.google.com/edge-tpu
+- [5]Jonathan Bachrach,HuyVo,BrianRichards,Yunsup Lee,AndrewWaterman, RimasAvizienis, JohnWawrzynek,and
+- •[11]Yuji Chai,GlennG.Ko,Wei-Te Mark Ting,Luke Bailey,Davi.
+- KrsteAsanovic.2012.Chisel:Constructinghardwareinascalaembedded language.InProceedingsof the49thAnnual
+- [12]Yu-Hsin Chen, Tien-JuYang, Joel Emer,and Vivienne Sze..
+- DesignAutomationConference(SanFrancisco,California)(DAC12).AssociationforComputingMachinery,NewYork,
+- NY, USA, 1216–1225.D0I:https://doi.org/10.1145/2228360.2228584
+- •[13] Ting-Wu Chin, Ruizhou Ding, and Diana Marculescu.2019..
+- [6]SimonBaker,StefanRoth,DanielScharstein,Michael J.Black,J.P.Lewis, andRichard Szeliski.2007.Adatabaseand
+- evaluationmethodologyforoptical flow.InProceedingsof the2o07IEEE1IthInternationalConferenceonComputer
+- •[14] Eunah Choi,Sangyoon Lee,and Hyunki Hong.2017..
+- Vision.1-8.D0I:https://doi.org/10.1109/ICCV.2007.4408903
+- [15] Gregory F.Cooper.1990.The computational complexity o.
+- [7]SubhoS.Banerjee,ZbigniewT.Kalbarczyk,and RavishankarK.Iyer.2019.AcMC2:Acceleratingmarkovchainmonte
+- carloalgorithms for probabilistic models.InProceedings of the24thInternationalConference onArchitectural Support
+- •[16] Intel Corporation. 2022. Intel@ MovidiusTM MyriadTM X...
+- forProgrammingLanguagesandOperatingSystems (Providence,RL,USA)(ASPLOS'19).Association forComputing
+- [17]Jifeng Dai,Haozhi Qi,YuwenXiong.Yi Li,Guodong Zhang.
+- Machinery,NewYork,NY,USA,515-528.D0I:https://doiLorg/10.1145/3297858.3304019
+- [8] StephenT.Barnard.1989.Stochastic stereoatin-wgr
+- [18] Javier Felip, NileshAhuja, and Omesh Tickoo.2019.Tree..
+- [19] Yihan Fu, Daijing Shi, Anjunyi Fan, Wenshuo Yue, Yuchao.
+- 56.7
+- 2021.Acase-based interpretable deep learning model forclassification of mass lesions indigital mammography.Na-
+- [20] AndrewGelman and Donald B.Rubin.1992.Inference fro..
+- tureMachineIntelligence3,12(2021),1061–1070.D0I:https://doi.org/10.1038/s42256-021-00423-x
+- [21] Ross Girshick.2015. Fast R-CNN. DOI:https://doi.org
+- F1nt Damin Raehivada Xianmm Zhana Saran Mulhariaa and Ahin D I ahack 2oo1 Accalaratina marko
+- random fald
+- Q搜索
+- 21:24
+- 睛朗
+- 2025/10/23
+
+## 05:28  `f_0110.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往工具
+- 帮助
+- 我的文库
+- BigLitleMCA:A Spatiall×
+- BigLittleMCA:A Spatiall×
+- 23/26
+- AAT□
+- BigLittleMCA: A Spatially-Optimal Tiled Hardware Accelerator
+- for MCMC Image Processing | ACM Transactions on
+- 7 Conclusion
+- Architecture and Code Optimization
+- In this article, we propose mixed-resolution sampling for CV applications with smoothness priors.
+- 0条笔记/共0子
+- Our approach reduces the computational resources ofinference while increasing accuracy by 18%,
+- 13.8%, and 6.3%for stereo matching, optical flow, and BSS tasks, respectively.
+- 6660篇叁考文
+- 小涛@6801835422
+- We design a BigLittleMCA accelerator that supports more labels than prior work per random
+- variable and enables real-time 720p HD inference. Weinvestigate how the topology configuration
+- of the architecture affects memory usage,fi nd significant ineffi ciencies in prior designs, and reduce
+- [1]2013. big.LITTLE Technology:The Future of Mobile. Retriev.
+- theon-chipmemory usage by 46.8%.We synthesizeanASICBigLittleMCAdesignfor720preal-
+- time inference using256 labels perrandomvariable and showourdesign reduces theareafootprint
+- [2] Mahdi Abavisani, Hamid Reza Vaezi Joze, and Vishal M.
+- and power consumption by 47.8%and 48.5%relative to prior work.
+- •[3] Jesse Adams, Matthias Morzfeld, Kevin Joyce, Marylesa..
+- References
+- •[4]Alphabet.2023. EdgeTPU.Retrieved from..
+- •[5] Jonathan Bachrach, Huy Vo, Brian Richards, Yunsup Lee..
+- [1]2013. big.LITTLETechnology: The Future ofMobile.Retrieved from https://armkeiL.blob.core.windows.net/developer/
+- •[6] Simon Baker,Stefan Roth, Daniel Scharstein, Michael J.Blac..
+- 66
+- A case-based interpretable deep learning model for classification of mass lesions in digital mammography
+- •[7]Subho S.Banerjee,ZbigniewT.Kalbarczyk,and Ravishanka...
+- A. Barnett/F. Schwartz/Chaofan Tao/Chaofan Chen/Yinhao Ren/J.Lo/C. Rudin
+- [8] Stephen T. Barnard. 1989. Stochastic stereo matching over..
+- NatureMachine Intelligence·2021.IF23.9SCIQ1中科院工程技术1区
+- Interpretability in machine learning models is important in high-stakes decisions such as whether to order a biopsy based on a
+- •[9]AlinaJade Barnett, FidesRegina Schwartz,Chaofan Tao...
+- mammographic exam. Mammography poses important challenges that are not present in other computer vision tasks: datasets are
+- •[10]Ramin Bashizade, Xiangyu Zhang,Sayan Mukherjee,and..
+- small, confounding information is present and it can be difficult even for a radiologist to decide between watchful waiting and biopsy
+- •[11]Yuji Chai, Glenn G.Ko, Wei-Te Mark Ting, Luke Bailey, Davi..
+- based on a mammogram alone. In this work we present a framework for interpretable machine learning-based mammography. In
+- addition to predicting whether a lesion is malignant or benign, our work aims to follow the reasoning processes of radiologists in
+- •[12]Yu-Hsin Chen, Tien-JuYang, Joel Emer,and Vivienne Sze...
+- detecting clinically relevant semantic features ofeach image, such as the characteristics of the mass margins.The framework includes a
+- •[13] Ting-Wu Chin, Ruizhou Ding, and Diana Marculescu.2019..
+- novel interpretable neural network alqorithm that uses case-based reasoninq for mammoqraphy. Our algorithm can incorporate a
+- •[14] Eunah Choi,Sangyoon Lee,and Hyunki Hong.2017..
+- combination of data with whole image labelling and data with pixel-wise annotations, leading to better accuracy and interpretability
+- even with a small number of images.Our interpretable models are able to highlight the classification-relevant parts of the image,
+- [15] Gregory F.Cooper.1990.Thecomputational complexity o...
+- whereas other methods highlight healthy tissue and confounding information. Our models are decision aidsrather than decision
+- [16] Intel Corporation. 2022. Intel@ MovidiusTM MyriadTM X..
+- makers-and aimfor better overall human-machine collaboration. We do not observe a loss in mass margin classification accuracy over
+- •[17] Jifeng Dai, Hao
+- Google Scholar
+- a black box neural network trained on the same data.The black-box nature of neural networks is a concernfor high-stakes medical
+- applications in which decisions must be based
+- onmedicallyrelevantfeaturesTheauthors develop aninterpreta
+- [18] Javier Felip, Nil
+- Google Scholar needs to verify
+- 也可以点击摘要右下角的导入
+- based framework that aims to follow the rease
+- the human-machine identity
+- •[19] Yihan Fu, Daijin
+- mammography.
+- click here to continue
+- Cited 152 times
+- [20] Andrew Gelmat
+- Ctrl+滚轮：调整字体大小
+- Impouit to Zotero
+- [21] Ross Girshick. 2015. Fast R-CNN. DOI:https://doi.org
+- Q搜索
+- 21:24
+- 睛朗
+- 2025/10/23
+
+## 05:36  `f_0111.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具帮助
+- 分类1
+- BigLittleMCA:A spatiall×BigLittleMCA:ASpatiall×
+- Q回
+- Q所有字段和标签
+- Eyeriss v2: A Flexible Accelerator for
+- 小涛
+- ev5801835422
+- Emerging Deep Neural Networkson Mobile
+- 13
+- 我的文库
+- 标题
+- 创建者
+- 在线查看
+- 分类1
+- Acase-based
+- for classification of mass lesions in digital mammography
+- Barnett等
+- 信息
+- 自我的出版物
+- 自Eyeriss V2:A
+- 血在文献库中显示
+- ep Neural Networks on Mobile Devices
+- Chen等
+- 标题翻译
+- 重复条目
+- >The effect of
+- 添加笔记
+- NO and tolueneonCeO2-TiO2 catalyst insights from expHu等
+- 评级
+- 未分类条目
+- >Trienzyme-lik
+- 添加附件
+- )r ferroptosis and mild photothermal therapy via gas/starvDu等
+- 简记
+- 回收站
+- 条目类型期刊文章
+- 查找全文
+- 标题
+- Eyeriss v2:A FlexibleAccelerator
+- for Emerging Deep Neural
+- 添加到分类
+- Networks on Mobile Devices
+- 从分类中移除条目.
+- 作者Chen, Yu-Hsin
+- 创建条目副本
+- 作者Yang,Tien-Ju
+- 作者 Emer, Joel
+- 66
+- 除条目.
+- 作者 Sze,Vivienne
+- 导出条目..
+- 刊名
+- IEEE Journal on Emerging and
+- Selected Topics in Circuits and
+- 三用所选条目创建参考文献表..
+- Systems
+- 生成条目报告..
+- IF3.8 SCIQ2 中科院工程技术3区
+- 卷次9
+- AI生成标签
+- 期号2
+- AI生成简记
+- 页码292-308
+- 更新
+- 日期2019-06
+- 从easyScholar更新期刊信息
+- 系列
+- 系列标题
+- 更新条目元数据
+- 1= tg
+- Google Scholar
+- 翻译标题
+- Gooqle Scholar needs to verify
+- 如果导后没有PDF
+- the human-machine identity
+- 翻译摘要
+- click here to continue
+- Read Status
+- 筛选嵌套标签
+- ISSN 2156-3365
+- ZotCard
+- 结标點 Fveriscv2
+- Q搜索
+- 21:27
+- 睛朗
+- 卡片管理器
+- 2025/10/23
+
+## 05:38  `f_0112.jpg`
+
+- 文件编辑
+- 查看工具帮助
+- 分类1
+- BigLittleMCA:A spatially ×BigLittleMCA:A Spatiall ×
+- 小涛
+- Q回
+- Q所有字段和标签
+- EyeissV2A FexibleAceleratorfoy
+- 我的文库
+- 13
+- 标题
+- 创建者
+- Devices
+- 分类1
+- A case-based interpretable deep learning model for classification of mass lesions in digital mammography
+- Barnett等
+- 信息
+- 我的出版物
+- Eyeriss v2:A Flexible Accelerator for Emerging Deep Neural Networks on Mobile Devices
+- Chen等
+- 标题翻译
+- 重复条目
+- >The effect of KCl on the simultaneous removal of NO and toluene on CeO2-TiO2catalyst: insights from expiHu等
+- 评级
+- 未分类条目
+- >Trienzyme-like activities nanoreactor boosts tumor ferroptosis and mild photothermal therapy via gas/starv Du等
+- 简记
+- 回收站
+- 条目类型期刊文章
+- 查找全文
+- 标题Eyeriss v2:AFlexible Accelerator
+- 正在处理
+- for Emerging Deep Neural
+- Networks on Mobile Devices
+- 取消
+- 作者Chen,Yu-Hsin
+- 条目
+- 全文
+- 作者Yang, Tien-Ju
+- 作者 Emer, Joel
+- 66
+- Eyerissv2:AFlexibleAcceleratorf..
+- 作者 Sze,Vivienne
+- 刊名IEEE Journal on Emerging and
+- Selected Topics in Circuits and
+- Systems
+- IF3.8 SCIQ2 中科院工程技术3区
+- 卷次9
+- 期号2
+- 页码292-308
+- 日期2019-06
+- 系列
+- 系列标题
+- t=tg
+- Google Scholar
+- Google Scholar needs to verify
+- 我们就可以刚刚前面安装的SCIPDF
+- the human-machine identity
+- click here to continue
+- 0.0
+- ISSN 2156-3365
+- 筛选嵌套标签
+- 铝标點 Fveriss v2
+- Q搜索
+- 21:27
+- 睛朗
+- 2025/10/23
+
+## 05:42  `f_0113.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 分类1
+- BigLitleMCA:A spatially×BigLitleMCA:A Spatiall×
+- 小涛
+- @68018354226
+- Q回
+- Q所有字段和标签
+- Eyeriss v2: A Flexible Accelerator for
+- Emerging Deep Neural Networks on Mobile
+- 我的文库
+- 标题
+- 创建者
+- Devices
+- 分类1
+- A case-based interpretable deep learning model for classification of mass lesions in digital mammographyBarnett等
+- 信息
+- 自我的出版物
+- 自Eyerissv2:A Flexible Accelerator for Emerging Deep Neural Networks on Mobile Devices
+- Chen等
+- 标题翻译
+- 重复条目
+- >The effect of KCl on the simultaneous removal of NO and toluene on CeO2-TiO2 catalyst insights from expHu等
+- 评级
+- 未分类条目
+- >Trienzyme-likeactivities nanoreactor boosts tumor feroptosis and mild photothermal therapyvia gas/starvDu等
+- 简记
+- 回收站
+- 条目类型期刊文章
+- 标题
+- Eyeriss v2:A FlexibleAccelerator
+- for Emerging Deep Neural
+- Networks on Mobile Devices
+- 作者Chen,Yu-Hsin
+- 作者Yang,Tien-Ju
+- 作者Emer, Joel
+- 66
+- 作者 Sze,Vivienne
+- 刊名
+- IEEE Journal on Emerging and
+- Selected Topics in Circuits and
+- Systems
+- IF3.8 SCIQ2 中科院工程技术3区
+- 卷次9
+- 期号2
+- 页码292-308
+- 日期2019-06
+- 系列
+- 系列标题
+- t= t铝
+- Google Scholar
+- Google Scholar needs to verify
+- the human-machine identity
+- 0.0
+- click here to continue
+- 0.6
+- ISSN 2156-3365
+- 筛选嵌套标签
+- 结标 Fveri<sv2
+- Q搜索
+- 21:27
+- 睛朗
+- 2025/10/23
+
+## 05:44  `f_0114.jpg`
+
+- 文件编辑
+- 查看 前往 工具 帮助
+- 分类1
+- BigLittleMCA:A spatially×BigLittleMCA:A Spatiall×Eyerissv2:A FlexibleAc×
+- Eyerissv2:A Ftexible Acceleratoy fonEmerging DeepNeural
+- 信息
+- 标题翻译
+- 简记
+- 条目类型期刊文章
+- 标题Eyerissv2:AFlexibleAcceleratorforEmerging
+- Deep Neural Networks on Mobile Devices
+- 作者
+- Chen,Yu-Hsin
+- 作者
+- Yang,Tien-Ju
+- 作者Emer, Joel
+- 作者Sze,Vivienne
+- 66
+- 刊名
+- IEEE Journal on Emerging and Selected Topics in
+- Circuits and Systems
+- IF3.8SC1Q2中科院工程技术3区
+- 卷次9
+- 明号2
+- 页码292-308
+- 日期2019-06
+- 系列
+- 系列标题
+- 系列描述
+- 刊名简称
+- 语言
+- DOI 10.1109/E7
+- Google Scholar
+- Issn
+- 2156-3365
+- Google Scholar needs to verify
+- 这样就可以看到它的参考文献了
+- the human-machine identity
+- 短标题
+- Eyerissv2
+- click here to continue
+- 0.0
+- 网址
+- https:/fieee
+- /8686088
+- 问8+间2025/10/2321-26·38
+- Q搜索
+- 21:27
+- 睛朗
+- 2025/10/23
+
+## 05:46  `f_0115.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往
+- 工具
+- 帮助
+- 分类1
+- BigLittleMCA:A spatially ×BigLittleMCA:A Spatiall×
+- Eyeriss v2:A Flexible Ac×
+- 1/21
+- AA□T
+- 共2个版本Q
+- Eyeriss v2: A Flexible Accelerator for Emerging Deep Neural
+- Networks on Mobile Devices
+- 小涛
+- @68018354226
+- 标题译
+- 评级
+- Eyeriss v2: A Flexible Accelerator for Emerging
+- 简记
+- 条目类型期刊文章
+- Deep Neural Networks on Mobile Devices
+- 标题
+- Eyeriss v2: A Flexible Accelerator for Emerging
+- Deep Neural Networks on Mobile Devices
+- 作者
+- Chen,Yu-Hsin
+- Yu-Hsin Chen, Student Member, IEEE, Tien-Ju Yang, StudentMember, IEEE, Joel Emer, Fellow, IEEE, and
+- 作者
+- Yang,Tien-Ju
+- Vivienne Sze, Senior MemberIEEE
+- 作者
+- Emer,Joel
+- 作者
+- Sze, Vivienne
+- 66
+- 刊名
+- IEEE Journal on Emerging and Selected Topics in
+- Circuits and Systems
+- Abstract—Arecenttrend in deep neural network(DNN)
+- Charned
+- IF3.8SCIQ2中科院工程技术3区
+- development is to extend thereachofdeep learning applications
+- Groups
+- to platforms that are more resouree and energy constrained,e.g.
+- 卷次9
+- 10z
+- mobile devices. These endeavors aim to reduce theDNN model
+- 明号2
+- sizeandimprovethehardware processingefficiency，and have
+- resulted inDNNs thataremuchmorecompactintheirstructures
+- 页码292-308
+- and/or have high data sparsity.These compact or sparse models
+- 日期
+- 2019-06
+- are different from the traditional large ones in that there is
+- muchmorevariationintheirlayer shapes and sizes,and often
+- 系列
+- require specialized hardware to exploit sparsityforperformance
+- Convolutional
+- Depth-Wise
+- Point-Wise
+- Layer
+- 系列标题
+- improvement.Therefore,manyDNNacceleratorsdesignedfor
+- largeDNNsdonot performwellonthesemodels.Inthiswork,
+- 系列描述
+- wepresentEyerissv2,aDNNacceleratorarchitecturedesigned
+- 刊名简称
+- forrunning compactand sparseDNNs.To dealwith thewidely
+- 5×5
+- 2×(3×3)
+- varying layer shapes and sizes,itintroduces a highly flexible
+- 5×5
+- 5×1
+- 语言
+- on-chipnetwork,called hierarchical mesh,thatcan adapt to the
+- 1×5
+- doI
+- 10.1109/JE1
+- Google Scholar
+- different amounts of data reuse and bandwidth requirements
+- ISSN
+- 2156-3365
+- Google Scholar needs to verify
+- the human-machine identity
+- 标题
+- Eyeriss v2
+- sparse data directly in the compressed domain for Doei
+- click here to continue
+- and activations, andthereforeisable toimproveboth processing
+- 网址
+- https://ieee
+- /8686088
+- speed andenergyefficiencywith sparse models. Overall, with
+- Fig1.Variousfilterdecompositionapproaches[<内网地址，已脱敏>]
+- 间8十间2025/10/2321·26·38
+- Q搜索
+- 英女
+- 21:27
+- 睛朗
+- 2025/10/23
+
+## 05:50  `f_0116.jpg`
+
+- 插件安装
+- 68018354226
+- Awesome GPT
+- Zotero 接入 Al
+- 接下来我们可以在Zotero中接AI
+
+## 05:54  `f_0117.jpg`
+
+- 插件安装
+- 54226
+- Awesome GPT
+- Zotero 接入AI
+- 之后你读文献
+
+## 06:02  `f_0118.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- Zotero设置
+- 唱作者关系图
+- 三历史甘特图
+- 88号>
+- 我的文库
+- 13
+- 标题
+- Q搜索
+- 分类1
+- 常规
+- 排序
+- >3DGNLM:Efficient
+- 常规
+- 我的出版物
+- ><阅读历史记录
+- Y过
+- 同步
+- 重复条目
+- Acase-based inter
+- 外观和语言
+- 未分类条目
+- >A new class of carb
+- 自动亮色暗色
+- 导出
+- 配色方案：
+- 21:10
+- 21:15
+- 21:20
+- 21.25
+- 回收站
+- ><>Addon Item
+- 语言：
+- 自动(中文(简体)
+- >Attack and Defense
+- 引调
+- BigLittleMCA:Aspi
+- 条目窗格题头：
+- 标题
+- >Engineering the int
+- 高级
+- 文件处理
+- >Eyeriss v2:AFlexibl
+- >gECC:AGPU-base(
+- 翻译
+- 保存条目时自动附加相关的PDF文档及其他文件
+- >The effect of KCl ot
+- 自动检索PDF和电子书的元数据
+- >Trienzyme-like acti
+- 绿青蛙
+- 小涛
+- 068018354226
+- Welcome to Better
+- Better Notes
+- 文件重命名
+- Chartero
+- Zotero根据父条目的元数据（标题、作者等）自动重命名下载的文件。您也可以选择自动重命名从
+- 本地添加的文件。
+- GPT
+- 自动重命名从本地添加的文件
+- 重命名这些类型的文件：
+- PDF下载
+- PDF
+- 电子书
+- □图片
+- 音频
+- 视频
+- 重命名链接的文件
+- 找到GPT然后我们去硅基流动页
+- 00
+- 筛选嵌套标签
+- 此视图中有13个条目
+- Q搜索
+- 22:09
+- 睛朗
+- 2025/10/23
+
+## 06:06  `f_0119.jpg`
+
+- 硅基流动-搜索
+- https://cn.bing.com/search?qs=SC&pq=guijilud8&sk=CSYN1&sc=13-98pglt=438&q=硅基流动&cvid=81eedad7c2b242258d32444f23b55f1e&gs_Icrp=EgRIZGdIKgYIARAAGEAyBggAEEUY.☆3|=录
+- 深入了解硅基流动
+- 硅基流动（SiiconFlow）是一个基于云的人工智能平台，提供高效的算力支
+- 持，特别适用于大规模Al任务。它与华为云合作推出了DeepSeek系列模型
+- Q流动硅基官网
+- 采用先进的生成式人工智能算法，显著提升了处理能力和响应速度。此外，
+- 硅基流动还提供统一登录系统，支持多种云服务。该平台为开发者提供了简
+- Q硅基流动免费
+- 单的API，便于部署和运行优化的多模态模型。
+- cloud.siliconflow.cn+3
+- Q硅基流动官网
+- Q硅基流动api
+- cloud.siliconffow.cn
+- f清沫网
+- SiliconFlow-硅基流动统一登
+- 硅基流动官网-SiliconFlow统
+- 一登录网页入口
+- 查看全部
+- Q硅基流动deepseek
+- 硅基流动邀请码
+- siliconflow.cn
+- https://cloud.slliconflow.cn
+- Q硅基流动是什么
+- SiliconFlow-硅基流动统s-登录
+- 硅基流动用户系统，统寿006808354226
+- 硅基智能
+- 图像生成·视频生成·语音合成
+- 创建文本对话请求
+- 创建图片生成请求
+- Creates a model response for the given ...
+- 通过双方联合创新，在硅基流动自研推理...
+- 创建重排序请求
+- Corresponding Model Name. To better.
+- 或者其他提供AI接口的站
+- 10.9
+- 63.0
+- 仅显示来自cloud.siliconflow.cn的搜索结果
+- ninnmn nat
+- Q 搜索
+- 22:09
+- 晒朗
+- 2025/10/23
+
+## 06:07  `f_0120.jpg`
+
+- Q硅基流动-搜案
+- 硅基流动统—登录
+- https://account.siliconfow.cn/zh/login?redirect=https%3A%2F%2Fcloud.siliconflow.cn%2F%3F
+- 登录
+- CNV
+- 硅基流动
+- 欢迎登录SiliconFlow
+- 加速AGI 普惠人类
+- +86√
+- 您的手机号
+- 短信验证码
+- 获取验证码
+- 基于优秀的开源模型，提供高性价比的GenAl云服务
+- 文本对话·图像生成·视频生成·语音合成
+- 邀请码（仅支持手机注册，选填）
+- 我同意用户协议和隐私政策
+- 注册/登录
+- SiliconCloud.一周年回馈
+- 30天内保持登录
+- 小涛@68018354226
+- 企业认证印享500元
+- 微信登录
+- 邮箱登录
+- 立即参与→
+- 或者其他提供AI接口的站
+- 52
+- 曲新用户手机注册即得2000万Tokens
+- 77.5
+- Q搜索
+- 22:09
+- 睛朗
+- 2025/10/23
+
+## 06:10  `f_0121.jpg`
+
+- 硅基流动-搜索
+- SiliconCloud
+- https://cloud.siliconflow.cn/me/account/ak
+- 登录
+- 硅基流动
+- API密钥
+- 周年回馈：企业/学生认证后，即可领取专属赠金！
+- 毕模型微调
+- 新建API密钥
+- 批量推理
+- 体验中心
+- API密钥是您访问SiliconFlow接口的凭证，具有该账户的完整权限，请您妥善保管。
+- 口文本对话
+- 密钥（点击复制）
+- 描述
+- 创建时间
+- 操作
+- 图像生成
+- 视频生成
+- 语音合成
+- 暂无数据
+- 账户营理
+- 实名认证
+- 等级包
+- 日余额充值
+- 涛@68018354226
+- 目费用账单
+- 四文档中心
+- 如阿里的通义也可以
+- 0.0
+- ②工单反馈
+- 0.0
+- 商务合作
+- Q搜索
+- 中女
+- 22:10
+- 睛朗
+- 2025/10/23
+
+## 06:14  `f_0122.jpg`
+
+- Q硅基流动-搜索
+- SiliconCloud
+- https://cloud.siliconflow.cn/me/account/ak
+- 登录
+- 硅基流动
+- API密钥
+- 周年回情：企业/学生认证后，可疆取专风金！
+- 新建API密钥
+- 模型广场
+- 新建密钥
+- API密钥是您访问SiliconFlow接口的凭证，
+- 苹模型微调
+- 密钥描述
+- 请输入描述信息
+- 批量推理
+- 密钥（点击复制）
+- 操作
+- 关于密钥用途等的补充说明
+- 休验中心
+- 取消
+- 新建密钥
+- 口文本对话
+- 图像生成
+- 暂无数据
+- 视频生成
+- 语音合成
+- 账户管理
+- 实名认证
+- API密钥
+- 文小涛@68018354226
+- 然后找到API密钥
+- 工单反馈
+- 商务合作
+- Q搜索
+- 22:10
+- 睛朗
+- 2025/10/23
+
+## 06:18  `f_0123.jpg`
+
+- α硅基流动-搜索
+- SiliconCloud
+- https://cloud.siliconffow.cn/me/account/ak
+- 登录
+- 硅基流动
+- API密钥
+- 周年回情：企业/学生认证后，即可领取专属金！
+- 模型
+- 新建API密钥
+- 模型广场
+- 毕模型微调
+- API密钥是您访问SiliconFlow接口的凭证，具有该账户的完整权限，请您妥善保管。
+- 批量推理
+- 密钥（点击复制）
+- 描述
+- 创建时间
+- 操作
+- 复制成功
+- 体验中心
+- zotero
+- 2025-10-23 22:10:53
+- 删除编辑
+- 口文本对话
+- 图像生成
+- 视频生成
+- 语音合成
+- 账户管理
+- 2实名认证
+- API密钥
+- 四文档中心
+- ①工涛
+- 然后复制这个密钥
+- 0.0
+- @68018354226
+- 00
+- 商务合作
+- Q搜索
+- 中女
+- 22:10
+- 睛朗
+- 2025/10/23
+
+## 06:20  `f_0124.jpg`
+
+- 硅基流动-搜索
+- siliconCloud
+- https://cloud.siliconflow.cn/me/account/ak
+- 登录
+- 硅基流动
+- API密钥
+- Zotero设置
+- 周年回情：企业/学生认证后，即可领取专属金！
+- 常规
+- Q搜索
+- 模型
+- 新建API密钥
+- GPT
+- 模型广场
+- 乙同步
+- API密钥是您访问Sil
+- Genernal
+- 苹模型微调
+- 导出
+- 批量推理
+- Base API
+- https://dashscope.aliyuncs.com/com
+- tongyiv
+- 密钥（点击复
+- 操作
+- API Key
+- Click to display
+- 体验中心
+- sk-j**
+- 2高级
+- Model deepseek-ai/DeepSeek-R1
+- deepseek-r..
+- 删除编辑
+- 口文本对话
+- Temperature
+- Max Tokens
+- 4096
+- 图像生成
+- 翻译
+- Related Number
+- 20
+- 视频生成
+- Chat Number
+- 绿青蛙
+- Extra Params
+- Edit
+- 语音合成
+- Better Notes
+- System Prompt Edit
+- 账户管理
+- Chartero
+- Using custom embeddings
+- 8实名认证
+- GPT
+- Click test to start
+- API密钥
+- Test
+- Help
+- PDF下载
+- 文档中心小涛@68018354226saveconio
+- Switch to Confia
+- Delete Config
+- 到Zotero的GPT插件儿中
+- 0.0
+- 工单反馈
+- 0.0
+- 商务合作
+- Q搜索
+- 英水
+- 22:11
+- 睛朗
+- 2025/10/23
+
+## 06:22  `f_0125.jpg`
+
+- Q硅基流动-搜索
+- SiliconCloud
+- https://cloud.siliconfflow.cn/me/account/ak
+- 登录
+- 硅基流动
+- API密钥
+- Zotero设置
+- 周年回馈：企业/学生认证后，即可领取专属金！
+- 常规
+- Q搜索
+- 模型
+- 新建API密钥
+- GpT
+- 模型广场
+- C同步
+- API密钥是您访问Sil
+- Genernal
+- 柒模型微调
+- 导出
+- 批量推理
+- Base API
+- https://dashscope.aliyuncs.com/come
+- tongyi
+- 密钥（点击复
+- 操作
+- API Key
+- Click to display
+- deepseek
+- 体验中心
+- sk-j****
+- 2高级
+- Model
+- deepseek-ai/DeepSeek-R1
+- deepse
+- siliconflow
+- 删除编辑
+- 口文本对话
+- Temperature
+- volcengine
+- Max Tokens
+- 4096
+- grok
+- 图像生成
+- 翻译
+- Related Number
+- 20
+- gemini
+- 视频生成
+- 绿青蛙
+- Chat Number
+- azure
+- 语音合成
+- Extra ParamsEdit
+- kimi
+- Better Notes
+- System Prompt Edit
+- tongyi
+- 账户管理
+- Chartero
+- Using custom embeddings
+- baidu
+- 2实名认证
+- Click test to start
+- bigmodel
+- GPT
+- API密钥
+- openai
+- 小涛@68018354226
+- Help
+- chatanywhere
+- api2d
+- 四文档中心
+- Save Config
+- switch tc
+- (siliconflow)这个网址
+- ete Confia
+- 然后选择硅基流动
+- 0.3
+- 工单反馈
+- 0.0
+- 商务合作
+- Q搜索
+- 22:11
+- 睛朗
+- 2025/10/23
+
+## 06:23  `f_0126.jpg`
+
+- Q硅基流动-搜索
+- ×SiiconCloud
+- 创建对话请求（Anthropic）-Si×
+- https://docs.siliconffow.cn/cn/api-reference/chat-completions/messages
+- 登录
+- 硅基流动
+- 简体中文
+- Zotero设置
+- 常规
+- Q搜索
+- 用户指南
+- 场景示例
+- API手册
+- 常见问题
+- Gpt
+- 乙同步
+- 文本系列
+- Genernal
+- CURL
+- POST
+- 创建对话请求（OpenAl）
+- Base API
+- https://api.siliconflow.cn
+- siliconflow
+- 创建对话请求
+- APIKey
+- Click to display
+- .siliconflow.cn/v1/messages\
+- POST
+- (Anthropic)
+- ization:Bearer <token>'\
+- 2高级
+- model
+- deepseek-ai/DeepSeek-R1
+- deepseek-r..
+- -Type:application/json'\
+- POST
+- 创建嵌入请求
+- Temperature
+- POST
+- 创建重排序请求
+- Max Tokens
+- 4096
+- k-ai/DeepSeek-V3.1",
+- 翻译
+- Related Number
+- 20
+- 图像系列
+- 绿青蛙
+- Chat Number
+- Extra ParamsEdit
+- ni+inn
+- POST
+- 创建图片生成请求
+- Better Notes
+- System Prompt Edit
+- 429
+- 503504
+- 语音系列
+- Chartero
+- using custom embeddings
+- POST
+- 上传参考音频
+- 小涛
+- 680183
+- 26
+- POST
+- 创建文本转语音请求
+- Tes
+- Help
+- PDF下载
+- GET
+- 参考音频列表获取
+- 删除参考音频
+- Save Confia
+- Switch to Config
+- Delete Confia
+- 1g>"
+- POST
+- model
+- required
+- "input":{),
+- 35
+- enumestring>
+- 创建语音转文本请求
+- "name":"<string>",
+- 2.0
+- POST
+- Corresponding Model Name. To better enhance service quality, we wil make periodic
+- "type":"tool_use"
+- changes to the models provided by this service,including but not limited to model
+- Q搜索
+- 英女
+- 22:12
+- 腾朗
+- 2025/10/23
+
+## 06:28  `f_0127.jpg`
+
+- Q硅基流动-搜索
+- ×SiliconCloud
+- 创建对话请求（Anthropic）-Sil×
+- https://docs.siliconflow.cn/cn/api-reference/chat-completions/messages
+- 登录
+- 硅基流动
+- 简体中文
+- Zotero设置
+- Q搜索
+- 常规
+- 用户指南
+- 场景示例
+- API手册
+- 常见问题
+- GpT
+- 同步
+- 文本系列
+- Genernal
+- 导出
+- CURL
+- POST
+- 创建对话请求（OpenAl）
+- Base API
+- https://api.siliconflow.cn
+- siliconffowv
+- 创建对话请求
+- API Key
+- Click to display
+- POST
+- i.siliconflow.cn/v1/messages\
+- (Anthropic)
+- ization:Bearer<token>'\
+- 2高级
+- Model deepseek-ai/DeepSeek-R1
+- deepseek-r..
+- -Type:application/json'\
+- POST
+- 创建嵌入请求
+- Temperature
+- 9pt-4.1-mini
+- POST
+- 创建重排序请求
+- Max Tokens
+- 4096
+- k-ai/DeepSeek-V3.1".
+- 翻译
+- Related Number
+- 20
+- 9pt-4.1-nano
+- Chat Number
+- deepseek-v3
+- 图像系列
+- 绿青蛙
+- deepseek-r1
+- 小涛@68018354226
+- Extra ParamsEdit
+- POST
+- 创建图片生成请求
+- deepseek-r1 (volcengine)
+- 429
+- 503504
+- deepseek-v3 (volcengine)
+- 语音系列
+- Chartero
+- Using custom embeddings
+- deepseek-v3.1 (volcengine)
+- POST
+- 上传参考音频
+- GPT
+- Click test to start
+- .deepseek-r1 (siliconflow)
+- POST
+- 创建文本转语音请求
+- Test
+- deepseek-v3 (siliconflow)
+- lelp
+- at"
+- PDF下载
+- 参考音频列表获取
+- deepseek-r1 (siliconflow pro)
+- GET
+- POST
+- 删除参考音频
+- Save Config
+- deepseek-v3 (siliconflow pro)
+- nfia
+- 1g>
+- 注意括号里选择硅基流动
+- (siticonflow)
+- POST
+- 创建语音转文本请求
+- <string>",
+- Corresponding Model Name. To better enhance service quality, we will m
+- deepseek-v3 (baidu)
+- "tool_use"
+- changes to the models provided by this service,including but not limited
+- gemini-2.0-flash (gemini)
+- Q搜索
+- gemini-2.5-flash (gemini)
+- 22:12
+- 腾朗
+- 2025/10/23
+
+## 06:32  `f_0128.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- Zotero 设置
+- 作者关系图
+- 三历史甘特图
+- 88号
+- 我的文库
+- 13
+- 标题
+- Q搜索
+- 分类1
+- 常规
+- 拉完面根以呈示表头
+- 1排序
+- >3DGNLM:Efficient
+- 我的出版物
+- Full API
+- ipi.siliconflow.cn/v1/chat/completions
+- ><>阅读历史记录
+- 乙同步
+- 重复条目
+- API Key
+- Click to display
+- Acase-based inter
+- 未分类条目
+- >A new class of carb
+- 导出
+- Model
+- deepseek-ai/DeepSeek-V3.1
+- 21:10
+- 21:15
+- 21:20
+- 2125
+- 回收站
+- ><>Addon Item
+- Temperature
+- Attack and Defense
+- Max Tokens
+- 4096
+- >BigLittleMCA:A spi
+- Related Number
+- 20
+- >Engineering the int
+- 2高级
+- Chat Number
+- >Eyeriss v2:A Flexibl
+- Extra Params
+- Edit
+- >gECC:AGPU-base
+- 翻译
+- 小涛@68018354226
+- >The effect of KCl or
+- >Trienzyme-like acti
+- 绿青蛙
+- Using custom embeddings
+- Welcome to Better
+- Full APIipi.siiconflow.cn/v1/chat/completions
+- Better Notes
+- Key
+- Click to display
+- Chartero
+- Model
+- text-embedding-ada-002
+- text-embed..v
+- GPT
+- Batch Size
+- 50
+- POSThttps://api.siliconflow.cn/v1/chat/completions
+- PDF下载
+- Test
+- Help
+- 网址同样选择硅基流动（siliconflow）的
+- 0.3
+- 0.0
+- 筛选嵌套标签
+- 此视图中有13个条目
+- Q搜索
+- 22:13
+- 腾朗
+- 2025/10/23
+
+## 06:38  `f_0129.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 工具
+- 帮助
+- 我的文库
+- Zotero设置
+- 作者关系图
+- 三历史甘特图
+- 88号
+- 我的文库
+- 13
+- 标题
+- Q搜索
+- 常规
+- 拉充国极以些示表务
+- 1排序
+- 分类1
+- >3DGNLM:Efficient
+- 我的出版物
+- Temperature
+- ><>阅读历史记录
+- 乙同步
+- 重复条目
+- Max Tokens
+- 4096
+- A case-based inter
+- 未分类条目
+- Related Number
+- 20
+- >A new class of carb
+- 导出
+- Chat Number
+- 21:10
+- 21:15
+- 21:20
+- 2125
+- 回收站
+- ><>Addon Item
+- 小涛
+- @68018354226
+- Attack and Defense
+- Extra Params
+- Edit
+- >BigLittleMCA: A spi
+- System Prompt Edit
+- 2高级
+- >Engineering the int
+- Using custom embeddings
+- >Eyeriss v2:A Flexibl
+- >gECC:A GPU-base
+- FullAPIps://api.siliconflow.cn/v1/embeddings
+- ssiliconfflowv
+- 翻译
+- >The effect of KCl ot
+- key
+- Click to display
+- >Trienzyme-like acti
+- 绿青蛙
+- ModelBAAl/bge-m3
+- BAAl/bge-.
+- Welcome to Better
+- Better Notes
+- Batch size
+- 50
+- POSThttps://api.siliconflow.cn/v1/chat/completions
+- Chartero
+- POST https://api.siliconffow.cn/v1/embeddings
+- Normal, used 3.648s
+- GPT
+- Test
+- Help
+- PDF下载
+- 1= tg
+- Save Config
+- Switch to Config
+- Delete Config
+- 如果显示用的时间
+- 10
+- 623
+- 筛选嵌套标签
+- 此视图中有13个条目
+- Q 搜索
+- 22:17
+- 睛朗
+- 2025/10/23
+
+## 06:42  `f_0130.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往工具
+- 帮助
+- 我的文库
+- 3D GNLM:Efficient 3D×
+- 1/22
+- AAT
+- 共1个版本Q
+- 3D GNLM: Efficient 3D non-local means kernel with nested
+- reuse strategies for embedded GPUs
+- uodatar
+- Reuse Strategies for Embedded GPUs
+- 信息
+- XIANG LI, Nanjing University, Nanjing, China
+- 小涛@68018354226
+- 标题翻译
+- QIONG CHANG, School of Computing, Institute of Science Tokyo, Meguro, Japan
+- YUN LI, Nanjing University, Nanjing, China
+- JUN MIYAZAKI, Schoolof Computing, Instituteof Science Tokyo,Meguro, Janon
+- 条目类型期刊文章
+- 标题3DGNLM:Efficient3Dnon-localmeans kernel with
+- nested reuse strategiesforembedded GPUs
+- The 3D Non-Local Means (NLM) algorithm has become a crucial prepro
+- ug technique for 3D image
+- 作者Li, Xiang
+- 作者 Chang, Qiong
+- to be highly efficient in high-damand tnobe writhin ind.trinl annlinntinne emnh ae modinnt imaminr and ra.
+- íni'hadl
+- mote sensing. The 3DNLM
+- average of all voxels within
+- i,Jun
+- 66
+- pairs of 3D template winde
+- AskPDF Full Text
+- AskPDF
+- UploadFile
+- Translate
+- Improve writingClipboard
+- nsactions On Architecture and Code
+- bedded GPUs with limited
+- ation
+- an efficient GPUparallel kea.
+- SC1Q2中科院工程技术4区
+- grates three nested reuse strategies to handle redundant computations in three dimensions: for columns, we
+- 卷次22
+- leverage thefast dataexchange mechanism to reuse column computation results via on-chipregisters;for
+- 期号3
+- rows, weuse a sliding window strategy, utilizingGPUglobal memory as anintermediary to store and reuse
+- similarity valuesbetween filtered rows; and forchannels, weintroduce a zigzag scanning strategy that en-
+- 页码1-22
+- ables simultaneous computation across multiple channels and employs on-chip registers to facilitate channel
+- 日期2025-09-30
+- computation reuse. Experimental results demonstrate that our kernel achieves an average speedup of7.7x on
+- 系列
+- the embedded Jetson AGX Xavier platform across a range of 3D image datasets compared to existing methods,
+- 系列标题
+- showcasing exceptional performance.
+- 系列描述
+- 刊名简称AcmTrans.Archit.CodeOptim.
+- 语言 en
+- This article extends our previous conference paper,"Efficient Parallel Implementation of Non-Local Means Algorithm
+- DOI 10.1145/3744909
+- onGPU[43]”acceptedatthe17thWorkshoponGeneralPurposeProcessingUsingGPU(GPGPU2025).Wemakethe
+- updates with a low duplication rate of 19%.We consir thworl
+- ISSN
+- 1544-3566,1544-3973
+- 14
+- 短标题
+- 3dGnlm
+- 0.0
+- volumetric datasets byredesigning the reuse strategyto audres
+- 网址https://dl.acm.org/doi/10.1145/3744909
+- ahybridexecutionmodethatdynamicallyalternatesbetweenfastdataexchangeandrecomputationforlargetemplate
+- 访问时间2025/10/2310:50:25
+- windows,mitigating threadunderutilizationcaused byexcessivereliance onfastdataexchange.(3)Weproposeazigzag
+- Q搜索
+- 22:18
+- 睛朗
+- 2025/10/23
+
+## 06:44  `f_0131.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往
+- 工具
+- 帮助
+- 逾我的文库
+- 3D GNLM:Efficient 3D×
+- 1/22
+- AAT
+- 共1个版本
+- 3D GNLM: Efficient 3D non-local means kernel with nested
+- reuse strategies for embedded GPUs
+- XIANG LI, Nanjing University, Nanjing, China
+- 小涛@68018354226
+- QIONG CHANG, School of Computing, Institute of Science Tokyo, Meguro, Japan
+- YUN LI, Nanjing University, Nanjing, China
+- 评级
+- JUN MIYAZAKI, School ofComputing, Institute ofScience Tokyo,Meguro, Janan
+- 简记
+- 条目类型期刊文章
+- The 3D Non-Local Means (NLM) algorithm has become a crucial prepr
+- siug technique for 3D image
+- 标题3DGNLM:Efficient3Dnon-localmeans kernel with
+- datasets due to its effectiveness in denoising while preserving fine details. This method has been proven
+- nested reuse strategies for embedded GPUs
+- to be highly efficient in high-dernand tasks within industrial applications such as medical imaging and re-
+- 作者Li, Xiang
+- mote sensing.The 3DNLM algorithm computes the filtered vatue for each voxel by caleulating the weighted
+- 作者 Chang, Qiong
+- average ofall voxels within-an
+- pairs of 3D template winde
+- 你好
+- bedded GPUs with limited
+- i,Jun
+- 66
+- an efficientGPU parallel ke
+- 你好！我是AwesomeGPT，一个为Zotero插件服务的AI助手。如果你有关于文献管理、Zotero使用或其他学术相关的问题，请随
+- nsactions On Architecture and Code
+- grates three nested reuse st
+- ation
+- 时告诉我!
+- SCIQ2 中科院工程技术4区
+- leverage the fast data exch
+- rows, we use a sliding winc
+- AskPDF Full Text
+- AskPDF
+- UploadFile
+- Translate
+- Improve writingClipboard
+- similarity values between f
+- ables simultaneous comput
+- computation reuse. Experimental results demonstrate that our kernel achieves an average speedup of 7.7x on
+- the embedded Jetson AGX Xavier platform across a range of 3D image datasets compared to existing methods,
+- 日期2025-09-30
+- showcasing exceptional performance.
+- 系列
+- 系列标题
+- 系列描述
+- This article extends our previous conference paper,"Efficient Parallel Implementation ofNon-Local Means Algorithm
+- 刊名简称AcmTrans.Archit.Code Optim.
+- onGPU [43]”acceptedatthe17thWorkshoponGeneralPurposeProcessingUsingGPU(GPGPU2025).Wemakethe
+- 语言 en
+- updates withalowduplication rateof19%.Weconsider thisworkanimprovededition oftheconference paper with
+- DOI10.1145/3744909
+- newcontributionslistedasfollows:(1)Weextendthe method from2DNL.Mto3DNILM,enabling efficient processingof
+- volumetric datasets by redesigning the reuse strategy to address redundancy in three srmiieons. (2) roduce
+- ISSN
+- 1544-3566, 1544-3973
+- 0.0
+- 短标题3DGNLM
+- 00
+- windows, mitigating thread underutilization caused by excessive reliance on fast datasngewe propose a zigzag
+- 网址https:/dl.acm.org/doi/10.1145/3744909
+- scanning strategytofacilitatesimmultaneausconputationacrossmultiplechannels.This approach leveragesregister-based
+- 访问时间2025/10/2310:50:25
+- reuseandintegeatescolhumnand rowreuse strategiestofurtherenhancecomputationaleffhciency.(4)Weconductamore
+- Q搜索
+- 22:18
+- 睛朗
+- 2025/10/23
+
+## 06:48  `f_0132.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往工具
+- 帮助
+- Title:3D GNLM: Efficient 3D non-local means kemel with nested reuse strateqies
+- for embedded GPUs
+- 3DGNLM: Efficient 3D×
+- (fieldMode:0,firstName"Qiong."lastNamgCharlgeatoFpeDe.
+- Author:[fieldMode:0,"firstName:"Xiang."lastName:"UicreatorTypelD*:8}
+- 逾我的文库
+- 1/22
+- AAT
+- [fieldMode:0,"firstName"Jun."lastNameyazaatopeb
+- Abstract: The 3D Non-Local Means (NLM) algorithm has become a crucial
+- -local means kernel with nested
+- preprocessing technique for 3D image datasets due to its effectiveness in
+- Ided GPUs
+- updiboe
+- Reuse Strategies for Embedded GPUs
+- denoising while preserving fine details. This method has been proven to be highly
+- efficient in high-demand tasks within industrial applications such as medical
+- imaging and remote sensing. The 3D NLM algorithm computes the filtered value
+- XIANG LI, Nanjing University, Nanjing, China
+- for each voxel by calculating the weighted average ofall voxels within a 3D search
+- QIONG CHANG, School of Computing, Institute of Science Tokyo, Meguro, Japan
+- window, where the weights are determined by the similarity between pairs of 3D
+- template windows. Therefore, the computational burden becomes significant,
+- YUN LI, Nanjing University, Nanjing, China
+- especially in embedded GPUs with limited computational power and memory
+- resources.Toaddress this issue, we propose an efficient GPU parallel kernel to
+- JUN MIYAZAKI, School of Computing. Institute of Science Tokyo, eguro, Janan
+- minimize redundant computations and memory accesses. The kernel integrates
+- three nested reuse strategies to handle redundant computations in three
+- nt 3D non-local means kernel with
+- dimensions:for columns, we leverage the fast dataexchanqe mechanismto reuse
+- column computation results via on-chip registers; for rows, we use a sliding
+- tegiesforembedded GPUs
+- The 3D Non-Local Means (NLM) algorithm has become a crucial prepi
+- mg techn
+- window strategy, utilizing GPU global memory as an intermediary to store and
+- datasets due to its effectiveness in denoising while preserving fine details. His metho
+- reuse similarity values between filtered rows; and for channels,we introduce a
+- to be highly efficient in hig
+- zigzag scanning strategy that enables simultaneous computation across multiple
+- channels and employs on-chip registers to facilitate channel computation reuse.
+- mote sensing. The 3D NLM
+- 帮我理解这篇文章
+- Experimental results demonstrate that our kernel achieves an average speedup of
+- average of all voxels within
+- 7.7x on the embedded Jetson AGX Xavier platform across a range of 3D image
+- datasets compared to existing methods, showcasing exceptional performance.
+- 66
+- pairs of 3D template winde
+- 这篇文章提出了一种针对嵌入式GPU优化的3D非局部均值（3DNL
+- Year:2025
+- sOn Architecture and Code
+- bedded GPUs with limited
+- ation
+- an efficient GPU parallel ke
+- SC1Q2中科院工程技术4区
+- grates three nested reuse st
+- leverage the fastdata exch
+- AskPDF Full Text
+- AskPDF
+- UploadFile
+- TranslateImprove writingClipboard
+- rows, we use a sliding winc
+- similarity values between fite
+- a zigzag scanning strategy unat en-
+- ables simultaneous computati
+- Tokyo，Meguro，Japan三维非局部均值（3D
+- n-chip registers to facilitate channel
+- 日期2025-09-30
+- computationreuse.Experimen
+- Non-LocalMeans，NLM）算法因其在去噪的同
+- Lieves an average speedup of 7.7x on
+- 系列
+- theembedded Jetson AGXXav
+- 时保留了细节信息，成为三维图像数据集的重要
+- 预处理技术，该方法已被证明在医学成像和涯感
+- asets compared to existing methods,
+- 系列标题
+- showcasing exceptional perfoi
+- 等工业应用中的高要求任务中具有很高的效率。
+- 系列描述
+- 3DNLM算法通过计算所有体素的加权平均值来
+- 计算每个体素的滤波值。
+- 刊名简称AcmTrans.Archit.CodeOptim.
+- 语言en
+- Thisarticle extends our previouseonrerence paper, mmeren raramer mprementationofNon-Local MeansAlgorithm
+- Items
+- DOI 10.1145/37
+- onGPU[43]”acceptedatthe17thWorkshop onGeneralPurposeProcessingUsingGPU(GPGPU2025).Wemake the
+- 1544-3566,
+- Generating input content.
+- updates witha lowduplication rate of19%.We consider this work animprovededition of the conference paper with
+- ISSN
+- 短标题
+- 3D GnLm
+- Word Count:2318
+- newcontributions listedas follows:(1)Weextend the method from2DNLM to3DNLM,enablingefficientprocessing of
+- volumetric datasets by redesigning the reuse strategy to address redundancy in three spatial dimensions. (2) We introduce
+- Answering..
+- 网址
+- https://dl.a
+- ahybridexecutionmodethatdynamicallyalternatesbetweenfastdataexchangeandrecomputationforlargetemplate
+- windows,mitigating threadunderutilizationcausedbyexcessiverelianceonfastdataexchange.(3)Weproposeazigzag
+- 访问时间2025/10/2310:50:25
+- Q搜索
+- 22:18
+- 睛朗
+- 2025/10/23
+
+## 06:50  `f_0133.jpg`
+
+- 文件
+- 编辑
+- 查看
+- 前往 工具 帮助
+- 逾我的文库
+- 3DGNLM:Efficient3D×
+- 1/22
+- AAT
+- 共1个版本
+- 3D GNLM: Efficient 3D non-local means kernel with nested
+- reuse strategies for embedded GPUs
+- 信息
+- 标髓翻译
+- 评级
+- Ersity，ChinaJUN宫崎，Schoolof
+- 简记
+- Computing, Institute of Science
+- Tokyo，Meguro，Japan三维非局部均值（3D
+- 条目类型期刊文章
+- Non-LocalMeans，NLM）算法因其在去噪的同
+- 标题3DGNLM:Efficient3Dnon-local means kernel with
+- 3DGNLM:Effic:~
+- 时保留了班节信息成为二维阅数握集的重要
+- reuse strategies for embedded GPUs
+- Reuse Strategie
+- 帮我理解这篇文章
+- Qiong
+- 作者提出了三级嵌套的重用策略：
+- XIANG LI, Nanjing Unive
+- QIONG CHANG, Scho
+- 。列方向：利用片上寄存器（register）实现列计算结果的快速交换和重用
+- i,Jun
+- 66
+- YUN LI,Nanjing Universi
+- 。行方向：采用滑动窗口策略，使用GPU全局内存作为中介存储行间相似度值
+- nsactions On Architecture and Code
+- ation
+- JUN MIYAZAKI,School
+- 。通道方向：引入zigzag扫描策略实现多通道并行计算，并通过寄存器实现通道计算结果重用[1]
+- SC1Q2 中科院工程技术4区
+- 3.实验效果：
+- The 3D Non-Local Means
+- datasets due to its effectiv
+- 。在JetsonAGXXavier嵌入式平台上测试表明：
+- to be highly efficient in hi
+- 。相比现有方法平均获得7.7倍的加速比[1]
+- 1-30
+- mote sensing. The 3D NLM
+- average of all voxels within
+- 。适用于各类3D影像数据集，显示出优异的性能表现[1]
+- pairs of 3D template winde
+- bedded GPUs with limited
+- 4.技术意义：
+- an efficient GPU parallel ke
+- 该方法显著降低了3DNLM算法在资源受限设备上的计算开销，使该算法能更高效地应用于移动医疗设备、无人机遥感等嵌入
+- grates three nested reuse st
+- ns.
+- Items
+- 式场景[1].
+- leverage the fast data exch
+- Generating input content.
+- rows, we use a sliding wine
+- 这篇文章发表于2025年ACMTransactionson Architecture andCodeOptimization期刊，作者来自中日联合研究团队[1]。
+- /37.
+- 66.
+- Word Count: 2318
+- similarity values between f
+- Answering…
+- ables simultaneous comput
+- computationreuse.Experin
+- il.a
+- Done
+- AskPDF FullText
+- AskPDF
+- UploadFile
+- Translate
+- Improve writing
+- Clipboard
+- the embedded Jetson AGX )
+- V23 10:50:25
+- showcasing exceptional pei
+- a搜索
+- 22:18
+- 晴朗
+- 2025/10/23
+
+## 06:52  `f_0134.jpg`
+
+- 感谢关注
+- 后续会继续更新
+- 一些有用的东西

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 媒体原件与帧图（体积大、含原始画面，不入库；素材的文字产物 .md 入库）
+*.mp4
+*.m4s
+*.m4a
+*.ts
+*.webm
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+!抖音收藏夹知识库/简报/*.png
+*.woff2
+!plugin/kb-cockpit/assets/*.woff2
+
+# 日志与一次性探针
+*.log
+日志*.txt
+temp/_*
+
+# 本机与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 凭证（永远不要提交）
+.env
+.env.*
+*.pem
+cookies.txt

@@ -1,0 +1,10 @@
+{
+  "aweme_id": "7714327794708188457",
+  "folder": "科技",
+  "title": "AI 做的页面一眼假？24 个命令改 Agent 生成的定价卡又是 Inter、紫到蓝渐变、卡片套卡片、彩底上的灰字。能用，但一眼假；想改只会说「Make it pop」。 \npbakaus/impeccable 不是组件库，是「给 AI 看的设计规范」：24 个能说给 Agent 的命令（bolder / quieter / critique / audit / polish…）+ 62 条不调 LLM、不要 key 的检测规则。 \n照抄：\nnpx impeccable install\n/impeccable critique the pricing cards\n把 pricing cards 换成你的组件名，就是第一条命令。 \n三种跑法：Agent hook 在「做完了」之前回传 findings；CI 跑 npx impeccable detect src/ --sarif；Chrome 扩展叠在页面上。audit 按 P0–P3 分级，init / document 写 PRODUCT.md 与 DESIGN.md。 \n120,017 stars、7,214 forks；npm 近 7 天 308,448 次下载。npm 下载含 CI 与重复安装，不等于独立用户。 \n用 AI 写前端的独立开发者、要统一 Agent 输出质量的团队、维护设计系统的工程师最用得上。边界：2025-11-16 创建、今日非发版；JSX/TSX 只跑模式规则；遥测默认开；Apache-2.0。 \n#AI工具 #前端开发 #开源项目 #设计系统 #程序员",
+  "url": "https://www.douyin.com/video/7714327794708188457",
+  "duration": 15.019,
+  "kind": "video",
+  "frames": 2,
+  "talk": false
+}

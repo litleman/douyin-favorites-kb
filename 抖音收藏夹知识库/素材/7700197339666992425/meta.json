@@ -1,0 +1,10 @@
+{
+  "aweme_id": "7700197339666992425",
+  "folder": "科技",
+  "title": "AI 编程助手续命神器，CLI省TOKEN就靠它 AI 写代码写着写着就变笨、失忆？很可能是上下文被工具输出塞满了。开源项目 context-mode 在 GitHub 上已经有 3 万多星，原理很简单：\n✅ 沙箱隔离：工具的原始输出不进上下文，315KB 压到 5.4KB，省掉约 98%\n✅ 会话记忆：改过的文件、任务、报错和你的决定都存进 SQLite，对话压缩后只检索相关的内容，接着上次继续干\n✅ 用代码思考：让 AI 写脚本处理数据，一个脚本顶十次工具调用\n✅ 支持 17 个平台：Claude Code、Codex、Cursor、Gemini CLI、Copilot 等\n🔗 GitHub：mksglu/context-mode\n👉 关注阳哥，持续分享好用的开源工具\n#开源项目  #GitHub  #AI编程  #上下文工程   #程序员日常",
+  "url": "https://www.douyin.com/video/7700197339666992425",
+  "duration": 45.611,
+  "kind": "video",
+  "frames": 15,
+  "talk": true
+}

@@ -1,0 +1,1221 @@
+# 画面逐帧 · inter英特尔的CPU必开的设置，开启最大CPU性能 防止你的CPU偷懒，跟着教程开启CPU最大性能。
+
+- 原链接：https://www.douyin.com/video/7631382428816379171
+- 有效画面：30 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- 设备管理器
+- 文件（F）
+- 操作（A）
+- 查看M
+- 帮助（H)
+- 处理器
+- sntel(R) Core(TM) i9-14900KF
+- Intel(R)Core(TM)i9-14900KF
+- Intel(R)Core(TM) i9-14900KF
+- Intel(R)Core(TM)i9-14900KF
+- □Intel(R) Core(TM) i9-14900KF
+- Intel(R) Core(TM)i9-14900KF
+- Intel(R)Core(TM)i9-14900KF
+- Intel(R)Core(TM）i9-14900KF
+- Intel(R)Core(TM)i9-14900KF
+- Intel(R)CoreTMi9-14900KF
+
+## 00:04  `f_0002.jpg`
+
+- 电源选项
+- 高级设置
+- 选择你要自定义的电源计划，然后选择你希望计算机管理
+- 的电源设置，
+- 卓越性能[活动]
+- 睡眠
+- USB设置
+- PCI Express
+- 日处理器电源管理
+- 最小处理器状态
+- 异类线程调度策略
+- 设置：所有处理器
+- 系统散热方式
+- 异类短运行线程调度策略
+- 设置：所有处理器
+- 田最大处理器状态
+- 还原计划默认值（R)
+- 确定
+- 取消
+- 应用（A
+- 那么这两个设置你一定要打开
+
+## 00:06  `f_0003.jpg`
+
+- er-performance-tuning
+- ①重要
+- 必须运powercfg-setactive命令才能启新设置。无需重新启动服务器。
+- 若要为当前所选计划以外的电源计划设置此值，可以使用别名（例如SCHEMEMAX（电源节省器）、SCHEMEMIN（高性
+- 能）和SCHEME_BALANCED（均衡）代替SCHEME_CURRENT。将前面显示的poWercfg-Setactive命令中的"scheme
+- current”替换为启用该电源计划所需的别名。
+- 例如，若要在PowerSaver计划中调整提升模式，并使PowerSaver是当前计划，请运以下命令：
+- syntax
+- 复制
+- Powercfg -setacvalueindex scheme_max sub_processor PERFBOOSTMODE 1
+- Powercfg -setactive scheme_max
+- 处理器性能提高和降低阈值和策略
+- 此参数优化仅适用于非HWP系统。
+- 处理器性能状态增加或减少的速度由多个参数控制。以下四个参数具有最明显的影响：
+- 处理器性能增加阈值定义处理器性能状态将增加的利用率值。较大的值会降低性能状态的提高速度，以响应活动增
+- ●处理器性能降低阈值定义处理器性能状态将降低的利用率值。较大的值会增加空闲期间性能状态的降低率。
+- 处理器性能提高策略和处理器性能降低策略确定在发生更改时应设置哪些性能状态。“单一“策略意味着它选择下一
+- 个状态。“箭”表示最或最功率性能状态。“理想“尝试在电源和性能之间找到平衡。
+- 例如，如果你的服务器需要超低延迟，同时仍希望在空闲期间从低功耗中获益，你可以针对负载的任何增加来加快性能状
+- 态的提，在负载下降时减慢该状态的降低。以下命令将增加策略设置为”箭”，以加快状态增加，并将减少策略设置为
+- ”单”。增加和减少阈值分别设置为10和8。
+- syntax
+- 0复制
+- Powercfg.exe -setacvalueindex scheme_current sub_processor PERFINCPOL 2
+- Powercfg.exe -setacvalueindex scheme current sub processor PERFDEcPOL 1
+- Powercfg.exe -setacvalueindex scheme_current sub_processor PERFINCTHRESHOLD 10
+- Powercfg.exe -setacvalueindex scheme_current sub_processor PERFDECTHRESHOLD 8
+- Powercfg.exe /setactive scheme_current
+- 处理器性能核心休眠最大和最小核心数
+- 微软官方也有发文说过
+- 核心停车是WindowsServer200
+- 序协同工作，以动态调整可
+- 用于运线程的核数。PPM引擎为将要计划的线程选择最小核数。
+- 休眠的核心通常没有计划任何线程，并且当它们不处理中断、DPC或其他严格关联的工作时，它们将进入非常低功耗的状
+- 态。其余核心负责工作负荷的其余部分。核心停车可能会在降低使用期间提高能效。
+
+## 00:10  `f_0004.jpg`
+
+- 以响应电脑活动增加
+
+## 00:12  `f_0005.jpg`
+
+- 搜索应设置和文档
+- 已固定
+- 全部>
+- Microsoft Edge
+- Microsoft 365
+- Outlook
+- Microsoft Store
+- 照片
+- 设量
+- Copilot
+- 微软电脑管家
+- Solitaire8
+- 国图
+- 计算器
+- 时神
+- 记事本
+- Casual Games
+- 新园工具
+- 文件资源管理器
+- 推荐的项目
+- 更多>
+- 起管工具
+- 4228.mp4
+- 最近添加
+- 20分钟前
+- 首先点击开始菜单
+- 421Amp4
+- 4小时前
+- 4月21日Amov
+- 数程封面.psd
+- 4小时前
+- Admin
+
+## 00:14  `f_0006.jpg`
+
+- 注册表编辑器
+- 全部
+- 应用
+- 文档
+- 网页
+- 设置
+- 文件夹
+- 照片
+- 最佳匹配
+- 注册表编辑器
+- 系统
+- 搜索网页
+- 注册表编辑器
+- 系统
+- Q注册表编辑器-查租更多搜索结果
+- Q注册表编辑器怎么打开
+- 打开
+- Q注册表编辑器win11
+- 以管理员身份运行
+- 打开文件位置
+- Q注册表编辑器怎么打开win10
+- 固定到开始屏幕
+- Q注册表编辑器下载
+- 国定到任务栏
+- 在上方搜索注册表编辑器
+
+## 00:16  `f_0007.jpg`
+
+- 注册表编蜡器
+- 文件(编辑(E）查看（V）收藏尖(A）助（H)
+- 计算机
+- 名称
+- 类型
+- HKEY CLASSESROOT
+- HKEY CURRENTUSER
+- HKEY_LOCALMACHINE
+- HKEY_USERS
+- HKEY_CURRENT_CONAIG
+
+## 00:18  `f_0008.jpg`
+
+- 2024
+- 注册表编粮器
+- 文件（
+- 编锅（日）
+- 查看（V
+- 收藏尖（A）
+- 帮助(H）
+- 计算机LAHKEYLOCALMACHINE
+- 计算机
+- 名称
+- HKEY_CLASSES_ROOT
+- HKEY CURRENT USER
+- Se
+- HKEY_LOCAL MACHINE
+- BCD00000000
+- DRIVERS
+- HARDWARE
+- SAM
+- SECURITY
+- SOFTWARE
+- SYSTEM
+- HKEY USERS
+- HKEY CURRENT CONFIG
+- 打开注册表第三个选项locoment键
+
+## 00:20  `f_0009.jpg`
+
+- 2024
+- 注册表编损器
+- 文件
+- 查看（V
+- 收藏尖（A）
+- 帮助（H）
+- 计真HKEY_LOCALMACHINEISYSTEM
+- 计算机
+- 名称
+- HKEY_CLASSES_ROOT
+- HKEY CURRENT USER
+- HKEY_LOCAL_MACHINE
+- BCD00000000
+- DRIVERS
+- HARDWARE
+- SAM
+- SECURITY
+- SUNRE
+- SYSTEM
+- ControlSet001
+- CurrentControlSet
+- DriverDatabase
+- HardwareConfig
+- Input
+- Keyboard Layout
+- Maps
+- MountedDevices
+- ResourceManager
+- ResourcePolicyStore
+- RNG
+- Select
+- Setup
+- Software
+- State
+- Waas
+- WPA
+- HKEY USERS
+- HKE
+- 然后点击system打开
+
+## 00:26  `f_0010.jpg`
+
+- 2024
+- 注册表编损器
+- 文件（
+- 编辑（E)
+- 查吞（M
+- 收藏尖（A）
+- 帮助（H）
+- 计算tLHKEY_LOCAL_MACHINESYSTEMCurrentControlSetControl
+- 计算机
+- 名称
+- HKEY_CLASSESROOT
+- HKEY CURRENT USER
+- Bo
+- HKEY_LOCAL_MACHINE
+- BCD00000000
+- Di
+- DRIVERS
+- HARDWARE
+- SAM
+- SECURITY
+- SOFTWARE
+- SYSTEM
+- ActivationBroker
+- ControlSet001
+- SueaSertrolset
+- Control
+- CRUP
+- ab
+- Hardware Profiles
+- Policies
+- Services
+- ServiceState
+- DriverDatabase
+- HardwareConfig
+- Input
+- Keyboard Layout
+- Maps
+- MountedDevices
+- ResourceManager
+- ResourcePolicyStore
+- RNG
+- Select
+- 再点击下方第一个Ctrl点击打开
+- State
+- Waas
+- WPA
+- HKEY USERS
+- HKEY CURRENTCONFIG
+
+## 00:28  `f_0011.jpg`
+
+- 刮作工具1
+- 2024
+- 家药
+- 注册表编损器
+- 文件（
+- 编锅（E)
+- 查看（V收藏尖(A）帮助（H)
+- 计算lHKEY_LOCAL_MACHINESYSTEMCurrentControISetControl
+- Control
+- 名称
+- （7746D80F-97E0-4E26-9543-26B41FC22F79)
+- 默认)
+- AccessibiitySettings
+- BootDrive
+- ACPI
+- ab
+- CurrentUs
+- AppID
+- DirtyShutc
+- AppReadiness
+- EarlyStart
+- Arbiters
+- ab
+- Firmwaret
+- Audio
+- LastBoots
+- AutoAttachVirtualDisks
+- LastBoots
+- BackupRestore
+- Preshutdc
+- BGFX
+- SvcHostS
+- BitLocker
+- SystemBo
+- BitlockerStatus
+- SystemBo
+- Bluetooth
+- cfgAdIl
+- SystemSta
+- CI
+- aWaitToKill
+- Class
+- Classpnp
+- CloudDomainJoin
+- CMF
+- CoDevicelnstallers
+- COM Name Arbiter
+- CommonGlobUserSetings
+- Compatibiity
+- ComputerName
+- Contentlndex
+- CrashControl
+- Cnyptography
+- DeviceClasses
+- DeviceContainerPropertyUpdateEvents
+- DeviceContainers
+- DeviceGuard
+- DeviceOverrides
+- 再点击下方第一个Ctrl点击打开
+- Diagnostics
+- DmaSecurity
+- EarlyLaunch
+- Els
+- Errata
+- FeatureManagement
+- FileSystem
+- FileSystemUtilities
+- FontAssoc
+- GraphicsDrivers
+- GroupOrderList
+
+## 00:30  `f_0012.jpg`
+
+- 刮作工具1
+- 2024
+- 注册表编铝器
+- 文件（
+- 编辑（E)
+- 查看V
+- 收藏尖（A）
+- 帮助（H）
+- 计算LHKEY_LOCAL_MACHINEISYSTEMCurrentControISetControl
+- LeapSecondlnformation
+- 名称
+- Lsa
+- （默认)
+- LsaExtensionConfig
+- BootDrive
+- Lsalnformation
+- ab
+- CurrentUs
+- ManufacturingMode
+- DirtyShutc
+- MediaCategories
+- ab
+- EarlyStart
+- Medialnterfaces
+- ab
+- Firmwarel
+- MediaProperties
+- LastBoots
+- MediaResources
+- LastBoots
+- MSDTC
+- Preshutdc
+- MUI
+- SvcHostS
+- NetDiagFx
+- NetDrivers
+- SystemBo
+- NetProvision
+- SystemBo
+- NetTrace
+- SystemSta
+- Network
+- aWaitToKill
+- NetworkProvider
+- NetworkSetup2
+- NetworkUxManager
+- NIs
+- NMR
+- Nodelnterfaces
+- Notifications
+- Nsi
+- NUMA
+- OSExtensionDatabase
+- PCRPF
+- Pluton
+- Pouser
+- PriorityControl
+- ProductOptions
+- 找到p开头的power选项
+- RetailDemo
+- RtlFunctionality
+- SafeBoot
+- SAM
+- ScEvents
+- SCMConfig
+- ScsiPort
+- SecureBoot
+- SecurePipeServers
+- SecurityProviders
+- ServiceAggregatedEvents
+
+## 00:34  `f_0013.jpg`
+
+- 计tHKEY_LOCAL_MACHINESYSTEMCurrentControlSetControlPower
+- Medialnterfaces
+- 名称
+- MediaProperties
+- (默认)
+- MediaResources
+- Class1InitialU
+- MSDTC
+- CustomizeDu
+- MUI
+- EnergyEstima
+- NetDiagFx
+- EventProcesse
+- NetDrivers
+- HiberFileSizeF
+- NetProvision
+- HibernateEna
+- NetTrace
+- LidReliabilitys
+- Network
+- MfBufferingT
+- NetworkProvider
+- PerfCalculatek
+- NetworkSetup2
+- SourceSetting
+- NetworkUxManager
+- Nls
+- TimerRebase
+- NMR
+- Nodelnterfaces
+- Notifications
+- Nsi
+- NUMA
+- OSExtensionDatabase
+- PCRPF
+- Pluton
+- PnP
+- Power
+- EnergyEstimation
+- E88
+- ModemSleep
+- PDC
+- mmmide
+- PowerSettings
+- SecurityDescriptors
+- Sync
+- User
+- Print
+- PriorityControl
+- ProductOptions
+- RadioManagement
+- Remote Assistance
+- RetailDemo
+- RtlFunctionality
+- SafeBoot
+- 找到下方的power settings选项
+- SCMConfig
+- ScsiPort
+- SecureBoot
+- SecurePipeServers
+- SecurityProviders
+- ServiceAggregatedEvents
+- ServiceGroupOrder
+- ServiceProvider
+- Session Manager
+- SNMP
+- SQMSenviceList
+
+## 00:37  `f_0014.jpg`
+
+- OSExtensionDatabase
+- PCRPF
+- Pluton
+- PnP
+- Power
+- EnergyEstimation
+- ModernSleep
+- PDC
+- PowerRequestOverride
+- PowerSettings
+- 0012ee47-9041-4b5d-9b77-535fba8b1442
+- 02F815B5-A5CF-4C84-BF20-649D1F75D3D8
+- 0d7dbae2-4294-402a-ba8e-26777e8488cd
+- Oe796bdb-100d-47d6-a2d5-f7d2daa51f51
+- 19cbb8fa-5279-450e-9fac-8a3d5fedd0c1
+- 238c9fa8-0aad-41ed-83f4-97be242c8f20
+- 245d8541-3943-4422-b025-13a784f679b7
+- 2a737441-1930-4402-8d77-b2bebba308a3
+- 2e601130-5351-4d9d-8e04-252966bad054
+- 48672f38-7a9a-4bb2-8bf8-3d85be19de4e
+- 4f9e89-eebd-4455-a8de-9e59040e7347
+- 4faab71a-92e5-4726-b531-224559672d19
+- 501a4d13-42af-4429-9fd1-a8218c268e20
+- 54533251-82be-4824-96c1-47b60b740d00
+- 5fb4938d-1ee8-4b0f-9a3c-5036b0ab995c
+- 68afb2d9-ee95-47a8-8f50-4115088073b1
+- 7516b95f-f776-4464-8c53-06167f40cc99
+- 8619b916-e004-4dd8-9b66-dae86f806698
+- 9596FB26-9850-41fd-AC3E-F7C3C00AFD4B
+- de830923-a562-41af-a086-e3a2c6bad2da
+- e73a048d-bf27-4f12-9731-8b2076e8891f
+- f15576e8-98b7-4186-b944-eafa664402d9
+- Profile
+- SecurityDescriptors
+- Sync
+- User
+- Print
+- PriorityControl
+- ProductOptions
+- 在下方找到54533开头的文件夹
+- RetailDemo
+- DC
+- WOM
+
+## 00:41  `f_0015.jpg`
+
+- 36687f9e-e3a5-4dbf-b1dc-15eb381c686
+- 3b04d4fd-1cc7-4f23-ab1c-d1337819c4bl
+- 4009efa7-e72d-4cba-9edf-91084ea8cbc:
+- 40fbefc7-2e9d-4d25-a185-0cfd8574bac6
+- 40fbefc7-2e9d-4d25-a185-0cfd8574bac7
+- 43f278bc-0f8a-46d0-8b31-9a23e615d71
+- 447235c7-6a8d-4cc0-8e24-9eaf70b96e2l
+- 447235c7-6a8d-4cc0-8e24-9eaf70b96e2r
+- 45bcc044-d885-43e2-8605-ee0ec6e96b5
+- 465e1f50-b610-473a-ab58-00d1077dc41
+- 4b70f900-cdd9-4e66-aa26-ae8417f98173
+- 4b70f900-cdd9-4e66-aa26-ae8417f9817
+- 4b70f900-cdd9-4e66-aa26-ae8417f9817:
+- 4b92d758-5a24-4851-a470-815d78aee1
+- 4bdaf4e9-d103-46d7-a5f0-6280121616e
+- 4d2b0152-7d5c-498b-88e2-34345392a2
+- 4e4450b3-6179-4e91-b8f1-5bb9938f81a
+- 53824d46-87bd-4739-aa1b-aa793fac36c
+- 5ba7419a-295c-4b02-841b-66799388d6
+- 5d76a2ca-e8c0-402f-a133-2158492d58a
+- 603fe9ce-8d01-4b48-a968-1d706c28fd5
+- 60fbe21b-efd9-49f2-b066-8674d8e9f423
+- 616cdaa5-695e-4545-97ad-97dc2d1bdd
+- 619b7505-003b-4e82-b7a6-4dd29c3009
+- 64fcee6b-5b1f-45a4-a76a-19b2c36ee290
+- 6788488b-1b90-4d11-8fa7-973e470dff4;
+- 69439b22-221b-4830-bd34-f7bcece2458
+- 6c2993b0-8f48-481f-bcc6-00dd2742aa0t
+- 6ece9e1f-b6dd-42bf-b1b7-5a512b10c09
+- 6ff13aeb-7897-4356-9999-dd9930af065f
+- 71021b41-c749-4d21-be74-a00f335d582
+- 75b0ae3f-bce0-45a7-8c89-c9611c25e10C
+- 点击箭头打开
+- -c9611c25e101
+- Y-8c89-c9611c25e102
+- 7b224883-b3cc-4d79-819f-8374152cbe7
+
+## 00:44  `f_0016.jpg`
+
+- 0073879-D02-8018300500190040
+- Description
+- 4f971e89-eebd-4455-a8de-9e59040e7347
+- ab
+- FriendlyName
+- 4faab71a-92e5-4726-b531-224559672d19
+- 501a4d13-42af-4429-9fd1-a8218c268e20
+- 54533251-82be-4824-96c1-47b60b740d00
+- 06cadf0e-64ed-448a-8927-ce7bf90eb35
+- 0cc5b647-c1df-4637-891a-dec35c31858:
+- 0cc5b647-c1df-4637-891a-dec35c318584
+- 12a0ab44-fe28-4fa9-b3bd-4b64f44960at
+- 12a0ab44-fe28-4fa9-b3bd-4b64f44960a
+- 12fd031f-53d2-4bf4-ac6d-c699fc9538c7
+- 1a98ad09-af22-42ca-8e61-f0a5802c270a
+- 1facfc65-a930-4bc5-9f38-504ec097bbc0
+- 2430ab6f-a520-44a2-9601-f7f23b5134b1
+- 2ddd5a84-5a71-437e-912a-db0b8c7887
+- 36687f9e-e3a5-4dbf-b1dc-15eb381c686
+- 36687f9e-e3a5-4dbf-b1dc-15eb381c686-
+- 36687f9e-e3a5-4dbf-b1dc-15eb381c686
+- 3b04d4fd-1cc7-4f23-ab1c-d1337819c4bl
+- 4009efa7-e72d-4cba-9edf-91084ea8cbc:
+- 40fbefc7-2e9d-4d25-a185-0cfd8574bac6
+- 40fbefc7-2e9d-4d25-a185-0cfd8574bac7
+- 43f278bc-0f8a-46d0-8b31-9a23e615d71
+- 447235c7-6a8d-4cc0-8e24-9eaf70b96e2l
+- 447235c7-6a8d-4cc0-8e24-9eaf70b96e2t
+- 45bcc044-d885-43e2-8605-ee0ec6e96b5
+- 465e1f50-b610-473a-ab58-00d1077dc41
+- 4b70f900-cdd9-4e66-aa26-ae8417f9817:
+- 4b70f900-cdd9-4e66-aa26-ae8417f9817
+- 4b70f900-cdd9-4e66-aa26-ae8417f9817!
+- 4b92d758-5a24-4851-a470-815d78aee1
+- 4bdaf4e9-d103-46d7-a5f0-6280121616e
+- 4d2b0152-7d5c-498b-88e2-34345392a2
+- 4e4450b3-6179-4e91-b8f1-5bb9938f81a
+- 53824d46-87bd-4739-aa1b-aa793fac36c
+- 5ba7419a-295c-4b02-841b-66799388d6
+- 5d76a2ca-e8c0-402f-a133-2158492d58a
+- 603fe9ce-8d01-4b48-a968-1d706c28fd5
+- 60fbe21b-efd9-49f2-b066-8674d8e9f423
+- 我们先往下翻
+- 7dc2d1bdd
+- 619b7505-003b-4e82-b7a6-4dd29c3009
+- 64fcee6b-5b1f-45a4-a76a-19b2c36ee290
+- 6788488b-1b90-4d11-8fa7-973e470dff4i
+- 69439b22-221b-4830-bd34-f7bcece2458
+- 6c2993b0-8f48-481f-bcc6-00dd2742aa0e
+- 6ece9e1f-b6dd-42bf-b1b7-5a512b10c09
+- c413--1700742560000410020-10654
+
+## 00:46  `f_0017.jpg`
+
+- 5000397d-9606-483d-98c9-692a6060c1L
+- ab
+- Description
+- b000397d-9b0b-483d-98c9-692a6060cfc
+- ab
+- FriendlyName
+- b0deaf6b-59c0-4523-8a45-ca7f40244114
+- b28a6829-c5f7-444e-8f61-10e24e85c532
+- b669a5e9-7b1d-4132-baaa-49190abcfet
+- bae08b81-2d5e-4688-ad6a-1324335665.
+- bc5038f7-23e0-4960-96da-33abaf5935er
+- bc5038f7-23e0-4960-96da-33abaf5935et
+- bc5038f7-23e0-4960-96da-33abaf5935ee
+- be337238-0d82-4146-a960-4f3749d470c
+- bf903d33-9d24-49d3-a468-e65e032504e
+- c4581c31-89ab-4597-8e2b-9c9cab440e6
+- c7be0679-2817-4d69-9d02-519a537ed0
+- cfeda3d0-7697-4566-a922-a9086cd49df
+- d8edeb9b-95cf-4f95-a73c-b061973693cl
+- d8edeb9b-95cf-4f95-a73c-b061973693c!
+- d92998c2-6a48-49ca-85d4-8cceec294571
+- dfd10d17-d5eb-45dd-877a-9a34ddd15c
+- e0007330-f589-42ed-a401-5ddb10e785c
+- ea062031-0e34-4ff1-9b6d-eb105933402:
+- ea062031-0e34-4ff1-9b6d-eb105933402
+- f735a673-2066-4f80-a0c5-ddee0cf1bf5d
+- f8861c27-95e7-475c-865b-13c0cb3f9d6k
+- f8861c27-95e7-475c-865b-13c0cb3f9d6c
+- fddc842b-8364-4edc-94cf-c17f60de1c80
+- 5fb4938d-1ee8-4b0f-9a3c-5036b0ab995c
+- 68afb2d9-ee95-47a8-8f50-4115088073b1
+- 7516b95f-f776-4464-8c53-06167f40cc99
+- 8619b916-e004-4dd8-9b66-dae86f806698
+- 9596FB26-9850-41fd-AC3E-F7C3C00AFD4B
+- de830923-a562-41af-a086-e3a2c6bad2da
+- e73a048d-bf27-4f12-9731-8b2076e8891f
+- f15576e8-98b7-4186-b944-eafa664402d9
+- Profile
+- SecurityDescriptors
+- Sync
+- User
+- Print
+- PriorityControl
+- ProductOptions
+- RadioManagement
+- Remote Assistance
+- RetailDemo
+- 找到b开头的BaE08
+- SAM
+- ScEvents
+- SCMConfig
+- SesiPort
+- SecureBoot
+- SocurePipeServers
+- SecurityProviders
+- SeniceAggregatedEvents
+
+## 00:48  `f_0018.jpg`
+
+- TEbHKEY_LOCAL_MACHiNEIsYSTEMCurrentControlSetlControlPowerPowerSettings
+- 8baa4a8a-14c6-4451-8e8b-14bdbd1975
+- 名称
+- 93b8b6dc-0698-4d1c-9ee4-0644e900c85
+- (默认)
+- 943c8cb6-6f93-4227-ad87-e9a3feec08d1
+- Attributes
+- 94d3a615-a899-4ac5-ae2b-e4d8f634367
+- ab
+- Description
+- 97cfac41-2217-47eb-992d-618b1977c90
+- ab
+- FriendlyNam
+- 984cf492-3bed-4488-a8f9-4286c97bf5aa
+- 984cf492-3bed-4488-a8f9-4286c97bf5ab
+- 9943e905-9a30-4ec1-9b99-44dd3b76f7a
+- b000397d-9b0b-483d-98c9-692a6060cft
+- b000397d-9b0b-483d-98c9-692a6060cfc
+- b0deaf6b-59c0-4523-8a45-ca7f40244114
+- b28a6829-c5f7-444e-8f61-10e24e85c532
+- 32-baaa-49190abcfek
+- bae08b81-2d5e-4
+- 88-ad6a-13243356654b
+- -500-96da-33abaf5935e
+- bc5038f7-23e0-4960-96da-33abaf5935er
+- be337238-0d82-4146-a960-4f3749d470c
+- bf903d33-9d24-49d3-a468-e65e032504e
+- c4581c31-89ab-4597-8e2b-9c9cab440e6
+- c7be0679-2817-4d69-9d02-519a537ed0
+- cfeda3d0-7697-4566-a922-a9086cd49df:
+- d8edeb9b-95cf-4f95-a73c-b061973693cl
+- d8edeb9b-95cf-4f95-a73c-b061973693c!
+- d92998c2-6a48-49ca-85d4-8cceec294571
+- dfd10d17-d5eb-45dd-877a-9a34ddd15c
+- e0007330-f589-42ed-a401-5ddb10e785c
+- ea062031-0e34-4ff1-9b6d-eb105933402
+- f735a673-2066-4f80-a0c5-ddee0cf1bf5d
+- f8861c27-95e7-475c-865b-13c0cb3f9d6b
+- f8861c27-95e7-475c-865b-13c0cb3f9d6c
+- fddc842b-8364-4edc-94cf-c17f60de1c80
+- 5fb4938d-1ee8-4b0f-9a3c-5036b0ab995c
+- 68afb2d9-ee95-47a8-8f50-4115088073b1
+- 7516b95f-f776-4464-8c53-06167f40cc99
+- 8619b916-e004-4dd8-9b66-dae86f806698
+- 9596FB26-9850-41fd-AC3E-F7C3C00AFD4B
+- de830923-a562-41af-a086-e3a2c6bad2da
+- e73a048d-bf27-4f12-9731-8b2076e8891f
+- f15576e8-98b7-4186-b944-eafa664402d9
+- Profile
+- SecurityDescriptors
+- Sync
+- User
+- Print
+- PriorityControl
+- ProductOptions
+- RadioManagement
+- Remote Assistance
+
+## 00:52  `f_0019.jpg`
+
+- (E)查吞(V)收藏尖(A)助(H)
+- LOCAL_MACHINESYSTEMCurrentControlSet|ControlPower/PowerSettings\54533251-82be-4824-96c1-47b60b740d00bae08b
+- 8baa4a8a-14c6-4451-8e8b-14bdbd1975
+- 名称
+- 类型
+- 数据
+- 93b8b6dc-0698-4d1c-9ee4-0644e900c85
+- REG_SZ
+- （数值未设盟）
+- 943c8cb6-6f93-4227-ad87-e9a3feec08d1
+- Attributes
+- REG_DWORD
+- 0x00000001（1）
+- 94d3a615-a899-4ac5-ae2b-e4d8f634367
+- REG EXPAND_SZ
+- @%SystemRoot%lsysten
+- 97cfac41-2217-47eb-992d-618b1977c90
+- ab
+- FriendlyName
+- REG EXPANDSZ
+- @%SystemRoot%\systen
+- 984cf492-3bed-4488-a8f9-4286c97bf5aa
+- 984cf492-3bed-4488-a8f9-4286c97bf5ab
+- 9943e905-9a30-4ec1-9b99-44dd3b76f7a
+- b000397d-9b0b-483d-98c9-692a6060cfk
+- b000397d-9b0b-483d-98c9-692a6060cfc
+- b0deaf6b-59c0-4523-8a45-ca7f40244114
+- b28a6829-c5f7-444e-8f61-10e24e85c532
+- b669a5e9-7b1d-4132-baaa-49190abcfek
+- bae08b81-2d5e-4688-ad6a-1324335665.
+- bc5038f7-23e0-4960-96da-33abaf5935er
+- bc5038f7-23d4960-96da-33abaf5935ed
+- bc5038f7-23e0-4960-96da-33abaf5935et
+- be337238-0d82-4146-a960-4f3749d470c
+- bf903d33-9d24-49d3-a468-e65e032504e
+- c4581c31-89ab-4597-8e2b-9c9cab440e6
+- c7be0679-2817-4d69-9d02-519a537ed0c
+- cfeda3d0-7697-4566-a922-a9086cd49df
+- d8edeb9b-95cf-4f95-a73c-b061973693cl
+- dBedeb9b-95cf-4f95-a73c-b061973693c9
+- d92998c2-6a48-49ca-85d4-8cceec294571
+- dfd10d17-d5eb-45dd-877a-9a34ddd15c
+- e0007330-f589-42ed-a401-5ddb10e785c
+- ea062031-0e34-4ff1-9b6d-eb105933402:
+- ea062031-0e34-4ff1-9b6d-eb105933402
+- f735a673-2066-4f80-a0c5-ddee0cf1bf5d
+- f8861c27-95e7-475c-865b-13c0cb3f9d6h
+- f8861c27-95e7-475c-865b-13c0cb3f9d6c
+- fddc842b-8364-4edc-94cf-c17f60de1c80
+- 5fb4938d-1ee8-4b0f-9a3c-5036b0ab995c
+- 68afb2d9-ee95-47a8-8f50-4115088073b1
+- 7516b95f-f776-4464-8c53-06167f40cc99
+- 8619b916-e004-4dd8-9b66-dae86f806698
+- 9596FB26-9850-41fd-AC3E-F7C3C00AFD4B
+- de830923-a562-41af-a086-e3a2c6bad2da
+- e73a048d-bf27-4f12-9731-8b2076e8891f
+- f15576e8-98b7-4186-b944-eafa664402d9
+- Profile
+- SecurityDescriptors
+- Sync
+- User
+- Print
+- 把a开头的这个文件双击打开
+- PriorityControl
+- ProductOptions
+- RadioManagement
+- Remote Assistance
+- RetailDemo
+- RtlFunctionality
+- SafeBoot
+- SAM
+- ScEvents
+- CCAAC--C
+
+## 00:54  `f_0020.jpg`
+
+- HUB
+- 注册表编据器
+- 文件（
+- 编辑(E)查晋(V收藏杂(A）帮助(H)
+- 计机HKEY_LOCALMACHINE\SYSTEMCurrentControlSetControlPower\PowerSettings\54533251-82be-4824-96c1-47b60b
+- 8baa4a8a-14c6-4451-8e8b-14bdbd1975
+- 名称
+- 类型
+- 数据
+- （默认）
+- REG_SZ
+- 政值未设
+- 编DWORD（32位）值
+- Attributes
+- REG DWORD
+- 0x000000
+- 数值名称（N）：
+- Description
+- REG_EXPAND_SZ
+- @%Syste
+- FriendlyName
+- Attributes
+- REG EXPAND_SZ
+- @%5yste
+- 数值数病V：
+- 十六进制（H）
+- 十进制（D）
+- 确定
+- 取消
+- bc5038f7-23e0-4960-96da-33abaf5935et
+- bc5038f7-23e0-4960-96da-33abaf5935er
+- be337238-0d82-4146-a960-4f3749d470c
+- bf903d33-9d24-49d3-a468-e65e032504e
+- c4581c31-89ab-4597-8e2b-9c9cab440e6
+- c7be0679-2817-4d69-9d02-519a537ed0
+- cfeda3d0-7697-4566-a922-a9086cd49dfi
+- d8edeb9b-95cf-4f95-a73c-b061973693cl
+- d8edeb9b-95cf-4f95-a73c-b061973693c!
+- d92998c2-6a48-49ca-85d4-8cceec294571
+- dfd10d17-d5eb-45dd-877a-9a34ddd15c
+- e0007330-f589-42ed-a401-5ddb10e785c
+- ea062031-0e34-4ff1-9b6d-eb105933402:
+- ea062031-0e34-4ff1-9b6d-eb105933402
+- f735a673-2066-4f80-a0c5-ddee0cf1bf5d
+- f8861c27-95e7-475c-865b-13c0cb3f9d6k
+- f8861c27-95e7-475c-865b-13c0cb3f9d6c
+- fddc842b-8364-4edc-94cf-c17f60de1c80
+- 5fb4938d-1ee8-4b0f-9a3c-5036b0ab995c
+- 68afb2d9-ee95-47a8-8f50-4115088073b1
+- 7516b95f-f776-4464-8c53-06167f40cc99
+- 8619b916-e004-4dd8-9b66-dae86f806698
+- 9596FB26-9850-41fd-AC3E-F7C3C00AFD4B
+- de830923-a562-41af-a086-e3a2c6bad2da
+- e73a048d-bf27-4f12-9731-8b2076e8891f
+- f15576e8-98b7-4186-b944-eafa664402d9
+- Profile
+- SecurityDescriptors
+- Sync
+- User
+- 这里面默认的数值是一或2
+- ProductOptions
+- RadioManagement
+- Remote Assistance
+- RetailDemo
+- RtlFunctionality
+- SateBoot
+- SAM
+- ScEvents
+
+## 00:56  `f_0021.jpg`
+
+- 024
+- HOB
+- 注册表编相器
+- 文件（
+- 编辑(E)查器（V收藏尖(A）帮助(H)
+- 计机LHKEY_LOCAL_MACHINE\SYSTEMCurrentControlSetControlPower\PowerSettings\54533251-82be-4824-96c1-47b60b
+- 8baa4a8a-14c6-4451-8e8b-14bdbd1975
+- 名称
+- 类型
+- 数据
+- 93b8b6dc-0698-4d1c-9ee4-0644e900c85
+- (默认)
+- REG_SZ
+- 数值未设
+- 943c8cb6-6f93-4227-ad87-e9a3feec08d1
+- Attributes
+- REG DWORD
+- 0x000000
+- 94d3a615-a899-4ac5-ae2b-e4d8f634367
+- Description
+- REG_EXPAND_SZ
+- @%Syste
+- 97cfac41-2217-47eb-992d-618b1977c90
+- FriendlyName
+- REG_EXPAND_SZ
+- @%Syste
+- 984cf492-3bed-4488-a8f9-4286c97bf5aa
+- 984cf492-3bed-4488-a8f9-4286c97bf5ab
+- 9943e905-9a30-4ec1-9b99-44dd3b76f7a
+- b000397d-9b0b-483d-98c9-692a6060cft
+- b000397d-9b0b-483d-98c9-692a6060cfc
+- bOdeaf6b-59c0-4523-8a45-ca7f40244114
+- b28a6829-c5f7-444e-8f61-10e24e85c532
+- b669a5e9-7b1d-4132-baaa-49190abcfet
+- bae08b81-2d5e-4688-ad6a-1324335665.
+- bc5038f7-23e0-4960-96da-33abaf5935er
+- bc5038f7-23e0-4960-96da-33abaf5935el
+- bc5038f7-23e0-4960-96da-33abaf5935er
+- be337238-0d82-4146-a960-4f3749d470c
+- bf903d33-9d24-49d3-a468-e65e0325046
+- c4581c31-89ab-4597-8e2b-9c9cab440e6
+- c7be0679-2817-4d69-9d02-519a537ed0r
+- cfeda3d0-7697-4566-a922-a9086cd49df
+- d8edeb9b-95cf-4f95-a73c-b061973693cl
+- d8edeb9b-95cf-4f95-a73c-b061973693c!
+- d92998c2-6a48-49ca-85d4-8cceec294571
+- dfd10d17-d5eb-45dd-877a-9a34ddd15c
+- e0007330-f589-42ed-a401-5ddb10e785c
+- ea062031-0e34-4ff1-9b6d-eb105933402:
+- ea062031-0e34-4ff1-9b6d-eb105933402
+- f735a673-2066-4f80-a0c5-ddee0cf1bf5d
+- f8861c27-95e7-475c-865b-13c0cb3f9d6k
+- f8861c27-95e7-475c-865b-13c0cb3f9d6c
+- fddc842b-8364-4edc-94cf-c17f60de1c80
+- 5fb4938d-1ee8-4b0f-9a3c-5036b0ab995c
+- 68afb2d9-ee95-47a8-8f50-4115088073b1
+- 7516b95f-f776-4464-8c53-06167f40cc99
+- 8619b916-e004-4dd8-9b66-dae86f806698
+- 9596FB26-9850-41fd-AC3E-F7C3C00AFD4B
+- de830923-a562-41af-a086-e3a2c6bad2da
+- e73a048d-bf27-4f12-9731-8b2076e8891f
+- f15576e8-98b7-4186-b944-eafa664402d9
+- Profile
+- SecurityDescriptors
+- Sync
+- User
+- 点击确定
+- Print
+- PriorityControl
+- ProductOptions
+- RadioManagement
+- Remote Assistance
+- RetailDemo
+- RtiFunctionality
+- SafeBoot
+- SAM
+- ScEvents
+
+## 01:19  `f_0022.jpg`
+
+- MM
+
+## 01:20  `f_0023.jpg`
+
+- 医示应甩，设置和文档
+- 已固定
+- 全部
+- Microsoft Edge
+- Microsoft 365
+- Outlook
+- Microsoft Store
+- 照片
+- Copilot
+- 招软电脑告家
+- 接下来回到桌面
+- 时钟
+- 记事本
+- 截图工具
+- 文件资设管理器
+- 推荐的项目
+
+## 01:24  `f_0024.jpg`
+
+- 全部
+- 应用
+- 文档
+- 网页
+- 设置
+- 文件夹
+- 照片
+- 最佳匹配
+- 控制面板
+- 系统
+- 应用2
+- 控制面板
+- 系统
+- 设置
+- 搜索网页9+
+- 打开
+- Q控制面板-查看更多搜索结果
+- Q控制面板怎么打开
+- 最近
+- Q控制面板主页
+- 电源选项
+- 设备管理器
+- Q控制面板怎么放在桌面
+- 程序和功能
+- Q控制面板在哪里打开
+- 点击把右上角的类別
+
+## 01:26  `f_0025.jpg`
+
+- 控制面板
+- 索控制面板
+- 调整计算机的设置
+- 查看方式
+- 美别C
+- 系统和安全
+- 用户帐户
+- 大图标
+- 直看你的计算机状态
+- 更改帐户类型
+- 小图标
+- 通过文件历史记录保存你的文件备份副本
+- 备份和还原(Windows7)
+- 外观和个性化
+- 网络和Internet
+- 查看网络状态和任务
+- 时钟和区域
+- 硬件和声音
+- 更改日期，时间或教字格式
+- 查看设备和打印机
+- 轻松使用
+- 添加设备
+- 使用Windows建议的设晋
+- 程序
+- 优化视觉显示
+- 卸载程序
+- 点击把右上角的类别
+- MM
+
+## 01:28  `f_0026.jpg`
+
+- 制面板项
+- 控制面板所有控制面板项
+- 搜索控制面板
+- 算机的设置
+- 查看方式：
+- cker驱动器加密
+- Internet选项
+- RemoteApp和桌面连接
+- Windows Defend
+- ows工具
+- 安全和维护
+- 备份和还原(Windows7)
+- 程序和功能
+- 空间
+- 电话和调制解调器
+- 电源选项
+- 工作文件夹
+- 默认程
+- 凭据管理器
+- 使用设登中心
+- 区域
+- 任务栏和导航
+- 日期和时间
+- 理器
+- 设备和打印机
+- 声音
+- 鼠标
+- 选项
+- ③同步中心
+- 型网络和共享中心
+- 文件历史记录
+- 资源管理器选项
+- 系统
+- 颜色管理
+- 疑淮解答
+- 自动播放
+- A字体
+
+## 01:30  `f_0027.jpg`
+
+- 控制面板所有控制面板项电源选项
+- 搜索控制面板
+- 板主页
+- 选择或自定义电源计划
+- 源按铅的功能
+- 电源计划是用于管理计算机如何使用电源的一套硬件和系统设置（(如显示器亮度、睡眠等)。告诉我有关电源计
+- 划的详细信息
+- 源计划
+- 闭显示器的时间
+- 首选计划
+- 算机睡眠时间
+- 平衡(推荐)
+- 更改计划设置
+- 利用可用的硬件自动平衡功耗与性能。
+- 卓越性能
+- 更改计划设置
+- 在较高端电脑上提供卓越性能。
+- 隐藏附加计划
+- 节能
+- 更改计划设置
+- 尽可能降低计算机性能以节能
+- 高性能
+- 更改计划设置
+- 有利于提高性能，但会增加功耗。
+- 然后在中间找到电源选项
+
+## 01:34  `f_0028.jpg`
+
+- 划设置
+- 控制面板所有控制面板项电源选项编银计划设置
+- 搜索控制面板
+- 更改计划的设置：卓越性能
+- 选择希望计算机使用的睡眠设置和显示设置。
+- 关闭显示器
+- 从不
+- 使计算机进入睡眠状态：
+- 从不
+- 更改高级电源设盟（C）
+- 还原此计划的默认设置（R）
+- 保存修改
+- 取消
+- 点击下方的更改电源高级设置
+
+## 01:36  `f_0029.jpg`
+
+- 划设置
+- 控制面板所有控制面板项申源选项编细计划设置
+- 搜索控制面板
+- 电源选项
+- 更改计划的设置：
+- 高级设置
+- 选择希望计算机使用的
+- 选择你要自定义的电源计划，然后选择你希望计算机管理
+- 的电源设置。
+- 关闭显示器
+- 卓越性能[活动
+- 使计算机进入睡锅
+- 硬盘
+- 日在此时间后关闭硬盘
+- 更改高级电源设置（C）
+- 设置（分钟)：
+- Internet Explorer
+- 还原此计划的默认设置
+- 卓面背县设置
+- 无线造配器设置
+- 睡眠
+- 取消
+- 田USB设置
+- PCI Express
+- 处理器电源管理
+- 田最示
+- 还原计划默认值(R)
+- 确定
+- 取消
+- 应用(A）
+- 点击下方的更改电源高级设置
+- MA
+
+## 01:38  `f_0030.jpg`
+
+- 所有控制面板项申源洗项，编蜡计划设管
+- 电源选项
+- 划的设置：
+- 高级设置
+- 计算机使用的
+- 选择你要自定义的电源计划，然后选择你希望计算机管理
+- 的电源设置。
+- 显示器：
+- 卓越性能[活动]
+- 算机进入睡眠
+- 硬盘
+- 在此时间后关闭硬盘
+- 电源设置（C）
+- 设置（分钟)：
+- Internet Explorer
+- 划的默认设置
+- 卓面背县设置
+- 无线活配器设置
+- 睡民
+- 取消
+- USB设置
+- PCI Express
+- 处理器电源管理
+- 田录示
+- 还原计划默认值（R)
+- 确定
+- 取消
+- 应用（A）
+- 往下滑找到

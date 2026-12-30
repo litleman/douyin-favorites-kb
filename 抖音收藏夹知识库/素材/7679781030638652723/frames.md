@@ -1,0 +1,1218 @@
+# 画面逐帧 · 离谱！电脑卡顿居然是因为这4 个监控开关？
+
+- 原链接：https://www.douyin.com/video/7679781030638652723
+- 有效画面：28 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- 电脑居然有
+- 4个监控开关
+- 见适Windows监X
+- /leammicrosoft.com/zh-cn/azure/defender-for:cyorga..
+- W人
+- 吉隆附近雪山及生手崩
+- 验证你的身
+- 配置
+- Windows 终端监控
+- 本文内容
+- 受支持的协议
+- 先决条件
+- 本文介绍如何配置Windows终结点监控(WEM)，以
+- 配置所需的防火墙规则
+- Defenderfor loT能够有选择地主动探测Windows系统
+- 配置WM域扫描
+- 在传感器主机上配置WEM扫
+- WEM可以提供有关Windows设备的更重点和更准确的信
+- 相关内容
+- ServicePack级别。在开始之前，确保满足所有先决条件，
+- 的OT传感器和主动监控设备。
+- 页面是季
+- 受支持的协议
+- 目前，对于使用Defenderfor loT的Windows终结点监控，仅支持WMi
+- 协议；WMI是Microsoft用于管理Windows系统的标准脚本语言。
+- ag
+
+## 00:02  `f_0002.jpg`
+
+- 性>MicrosoftDefender for loT>
+- icrosoftAzureGlobal Edition技术文档网站。如果需要访问由世
+- re中国技术文档网站，请访问https://docs.azure.cn。
+- ndows 终端监控
+- indows终结点监控(WEM)，以使Microsoft
+- Defender for loT能够有
+- Vindows设备的更重点和更准确的信息，例如ServicePack级别。
+- 决条件，包括配置好的OT传感器和主动监控设备。
+- 小议
+- nderfor loT的Windows终结点监控，仅支持WMI协议；WMIl是M
+- 统的标准脚本语言。
+- 喜欢监控用戸吗
+- 之前，必须具备：
+- 升激活软件的OT网络传感器。
+- 份访间OT网络传感器。有
+- 有关详细信息，请参阅
+- 户和角色
+- 使用De
+
+## 00:04  `f_0003.jpg`
+
+- 瑞监控
+- 而且一个监控还不够
+
+## 00:06  `f_0004.jpg`
+
+- A/DC
+- dows监
+- b地址
+- 吉隆口岸救援任务被迫暂缓
+- 一中
+- nite
+- 立即注册
+- 培训与实验室vi
+- 问答主题
+- chitecturev Migration Develop 了解Azure  Troubleshooting Resources
+- 可能由机器或AI翻译。
+- Leam>Azure>安全性>MicrosoftDefender for loT>
+- 本文内
+- osoft
+- 你当前正在访问Microsoft Azure Global Edition技术文档网站。如果需要访问由世纪互联运
+- 受支装
+- 营的MicrosoftAzure中国技术文档网站，请访问https://docs.azure.cn。
+- 先决条修
+- 配置所票
+- 配置 Windows 终端监控
+- 配量WM
+- 在传感器
+- 相关内容
+- 本文介绍如何配置Windows终结点监控(WEM)，以使Microsoft Defenderfor loT能够有选择地
+- 主动探测Windows 系统。
+- 批贡面是否
+- WEM可以提供有关Windows设备的更重点和更准确的信息，例如 Service Pack级别。在开始之
+- 前，确保满足所有先决条件，包括配置好的OT传感器和主动监控设备。
+- 服务名称
+- 在官网是这样介绍的
+- Diagnostic Policy
+- 诊断策略服务（总指挥），检测系统、网络、硬件故
+- Service
+- DPS
+- 障，启动疑难解答，训度另外3个诊断子服务、
+- Diagnostic
+- Bxeeution Service
+- DiagExec
+- 执行具体故障检测动作，运行诊断扫描脚本。
+- Diagnostic Service
+- WdiServicelloat
+- 以本地服务权限运行诊断任务
+- Q搜索
+
+## 00:07  `f_0005.jpg`
+
+- Diagnostic Policy
+- 连入门
+- DPS
+- Service
+- 0监控
+- Diagnostic
+- DiagExec
+- Execution Service
+- 作指南
+- 设备可视化
+- Diagnostic Service
+- 管理警报
+- WdiServiceHost
+- Host
+- 监视网络数据
+- 增强安全态势
+- Diagnostic System
+- 与合作伙伴服务集成
+- WdiSystemHost
+- Host
+- 维护Defenderfor loT系统
+- >管理计费计划
+- 为什么它会突然占用CPU、内存
+- MAzue门户管理传感器
+- 1.触发扫描.
+- 创建和管理用户
+- ：当系统察觉到网络异常、
+- 维护OT本地部署资源
+- 套诊断扫描，后台疯狂读取日志文件，瞬间拉高
+- 增强设备数据和检测
+- 2.数据库BUG: c:\windows\syste
+- 配置主动监控
+- 成诊断服务死循环读取这个超大文件，长期高占用
+- 规划和先决条件
+- 3.后台上报诊断数据
+- 配置Windows终端监
+- 扫描完
+- 和处理器资源。
+- 配置反向DNS查找
+- 从最新版本更新OT监控
+- 教件
+- 一亘你的电脑或者网络卡顿
+- 备份和还原
+- 的传出流量。
+- 24的所有TCP端口配
+- >OT传感器维护
+- 配置WMI
+
+## 00:10  `f_0006.jpg`
+
+- 名称
+- 系统内部名
+- 官方核心功能
+- ic Policy
+- 诊断策略服务（总指挥），检测系统、网络、硬件
+- DPS
+- 障，启动疑难解答，调度另外3个诊断子服务。
+- DiagExec
+- 执行具体故障检测动作，运行诊断扫描脚本。
+- n Service
+- ic Service
+- WdiServiceHost
+- 以本地服务权限运行诊断任务
+- tic Systen
+- WdiSystemHost
+- 以系统最高权限运行深度诊断任务
+- 它会突然占用CPU、内存性能
+- 诊断扫描，后台疯狂读取日志文件，瞬间拉高CPU占用。
+- 据库损坏膨胀，会造
+- 诊断服务死循环读取这个超大文件，长期高占用CPU。
+- 后台上报诊断数据：扫描完成后打包日志，上传微：
+- ，上传期间
+- 用带室和处理器资源。
+- P端口135和高于1024的所有
+- 记录上传给微软
+- 从传恩
+- WMI域扫描
+
+## 00:12  `f_0007.jpg`
+
+- Diagnostic Policy
+- 诊断策略服务（总指挥），检
+- DPS
+- Service
+- 障，启动疑难解答，调度另外
+- Diagnostic
+- DiagExec
+- 执行具体故障检测动作，运行
+- Execution Service
+- Diagnostic Service
+- WdiServiceHost
+- 以本地服务权限运行诊断
+- Host
+- Diagnostic System
+- WdiSystemHost
+- 以系统最高权限运行深度诊断
+- Host
+- 为什么它会突然占用CPU、内存性能
+- .触发扫描.
+- ：当系统察
+- 常、磁盘报错、程序崩溃、驱动警告时
+- 套诊断扫描，后台疯狂读取日志文
+- CPU占用。
+- 2.数据库 BUG.
+- :C:\windc
+- RU\SRUDB.dat诊断日志数
+- 成诊断服务死循环读取这个超大文件，长
+- 3.后台上报诊断数据：$
+- 软诊断反馈
+- 占用带宽和处理器资源。
+- 使用UDP端口135
+- 从而持续占用了CPU
+- 的传出流量。
+- 配置WMI 域扫描
+
+## 00:14  `f_0008.jpg`
+
+- 医名
+- 你好，理查德，
+- 谢谢你的回复。
+- 我们试着禁用诊断登录进程监控，看看是否有帮助。这
+- 请按照以下步骤操作：
+- 1.点击开始，进入管理工具以进行进程监控。
+- 2.选择数据收集器套装。
+- 3.展开”启动事件跟踪会
+- 4.右键点击DiagLog，选
+- 请参见下方图片：
+- Perfarmance Monitor
+- Fle
+- Action
+- View
+- Window
+- Hep
+- DPerformance
+- Monitoring Tools
+- Performance Monitor
+- Data Collector Sets
+- User Defned
+- System
+- System Diagnostics
+- System Performance
+- Event Trace Sessions
+- Startup Event Trace
+- Reports
+- 他只负责上传数据
+
+## 00:16  `f_0009.jpg`
+
+- 理查德，
+- 的回复。
+- 着禁用诊断登录进程监控，看看是否有帮助。这帮助了我们的一些社区成员
+- 照以下步骤操作：
+- 点击开始，进入管理工具以进行进程监控。
+- 选择数据收集器套装。
+- 展开”启动事件跟踪会话”。
+- 右键点击DiagLog，选择属性。
+- 见下方图片：
+- erfornance Manitor
+- Fe
+- Action
+- View
+- Window
+- Hep
+- Performance
+- Name
+- Status
+- Monitoring Tools
+- AITEventLog
+- Disabled
+- Performance Monitor
+- Audio
+- Disabled
+- Data Collector Sets
+- Craular Kermel Context Logger
+- Disabled
+- User Defined
+- DiagLog
+- Disabled
+- System
+- EventLog-Apphicaton
+- System Diagnostcs
+- Disabled
+- EventLog-Seaurnity
+- System Performance
+- Disabied
+- EventLog-System
+- Event Trace Sessions
+- Disabled
+- Mioosoft-Wndows-Set
+- Startup Event Trace Sessions
+- Reports
+- NBSMBLOGGER
+- NtfsLog
+- PEAuthLog
+- RAC_PS
+- RdrLog
+- SQMLogger
+- TOPIPLOGGER
+- UEPM
+- WdContextLog
+- WFP-Psec Trace
+- 不给你解決任何问题
+- 搜卖
+
+## 00:18  `f_0010.jpg`
+
+- 方法来彻底解除你的CPU占用
+
+## 00:20  `f_0011.jpg`
+
+- 搜索
+- 首先点击开始菜单
+
+## 00:21  `f_0012.jpg`
+
+- 服务
+- 全部
+- 应用
+- 文档
+- Web
+- 设置
+- 最佳匹配
+- 服务
+- 系统
+- 应用
+- 卸载小米服务拓展工具组件
+- 修复小米互联互通服务
+- 上方输入服务
+- 组件服务
+- 设置
+- 代理服务器设置
+
+## 00:22  `f_0013.jpg`
+
+- 服务
+- 全部
+- 应用
+- 文档
+- Web
+- 最佳匹配
+- 服务
+- 系统
+- 应用
+- 卸载小米服务拓展工具组件
+- 然后点击这个服务
+- 修复小米互联互通服务
+- 组件服务
+
+## 00:24  `f_0014.jpg`
+
+- 操作(A)
+- 查看(M)
+- 帮助(H)
+- 务（本地）
+- 名称
+- 描述
+- AVCTP服务
+- 这是音频视频控制
+- AweSunService
+- AweSun support
+- Background Intelligent Transfer Service
+- 使用空闲网络带宽
+- Background Tasks Infrastructure Service
+- 控制哪些后台任务
+- BaiduNetdiskUtility
+- 百度网盘核心程序
+- Base Filtering Engine
+- 基本筛选引擎（BFE）
+- BcastDVRUserService_10c647
+- 此用户服务用于游
+- BitLocker Drive Encryption Service
+- BDESVC承载BitL
+- Block Level Backup Engine Service
+- Windows备份使用
+- BluetoothUserService_10c647
+- 蓝牙用户服务支持车
+- Bonjour服务
+- 让硬件设备和软件服
+- BranchCache
+- 此服务缓存来自本地
+- CaptureService_10c647
+- 为调用WindowsGr
+- cbdhsvc_10c647
+- 此用户服务用于剪贴
+- CDPUserSvc_10c647
+- 此用户服务用于连接
+- Certificate Propagation
+- 将用户证书和根证书
+- Client License Service (ClipsvC)
+- 为Microsoft Store提
+- CloudBackupRestoreSvc_10c647
+- 监视系统以了解应用
+- CNG Key Isolation
+- CNG密钥隔商服务宿
+- COM+ Event System
+- 支持系统事件通知服
+- COM+System Application
+- 简理基于组件对象模
+- Connected User Experiences and Telemetry
+- Connected User Expe
+- ConsentUxUserSvc_10c647
+- 允许系统请求用户同意
+- CoreMessaging
+- Manages comrnunica
+- Credential Manager
+- 为用户、应用程序和安
+- CredentialEnrollmentManagerUserSvc_10c647
+- 凭据注册管理器
+- Cryptographic Services
+- 提供三种管理服务：编
+- Data Sharing Service
+- 提供应用程序之间的数
+- DCOMServe
+- 我们直往下滑
+- DCOMLAUNCH服务
+- DeliveryOpti
+- 执行内容传递优化任务
+- Device Association Service
+- 在系统与有线或无线设
+- Device Install Service
+- 使计算机在极少或没有
+- Device Setup Manager
+- 支持检测、下载和安装
+- DeviceAssociationBrokerSvc_10c647
+- Enables apps to pair de
+- DevicePickerUserSvc_10c647
+- 此用户服务用于管理M
+- DevicesFiowUsecSvc 10c647
+- 允许ConnectUX和电
+- DevQueny Background Discovery Broker
+- 使应用能够发现具有后合
+- 扩展入标准
+
+## 00:26  `f_0015.jpg`
+
+- CredentialEnrollmentManagerUserSvc_10c647
+- Cryptographic Services
+- Data Sharing Service
+- DCOM Server Process Launcher
+- Delivery Optimization
+- Device Association Service
+- Device Install Service
+- Device Setup Manager
+- DeviceAssociationBrokerSvc_10c647
+- DevicePickerUserSvc_10c647
+- DevicesFlowUserSvc_10c647
+- DevQuery Background Discovery Broker
+- DHCP Client
+- Diagnostic Execution Service
+- Diagnostic Policy Service
+- Diagnostic
+- rvice Host
+- Diagnostic System Host
+- DialogBlockingService
+- Distributed Link Tracking Client
+- Distributed Transaction Coordinator
+- DNS Client
+- Dolby DAX API Service
+- Douyin Elevation Service (DouyinElevationService)
+- Downloaded Maps Manager
+- Encrypting File System (EFS)
+- 我们先选中第一个右键
+- Authentication Protocol
+- Fax
+- File History Service
+- Fortemedia APO Control Service
+- 扩展人
+- 标准
+
+## 00:27  `f_0016.jpg`
+
+- DE
+- 服务（本地）
+- 名称
+- CNG Key Isolation
+- 服务控制
+- Windows正在尝试停止本地计算机上的下列服务.
+- Diagnostic Policy Service
+- 关闭(C)
+- Device Association Service
+- Device Install Service
+- Device Setup Manager
+- DeviceAssociationBrokerSvc_10c647
+- DevicePickerUserSvc_10c647
+- DevicesFlowUserSvc_10c647
+- DevQuery Background Discovery Broker
+- DHCP Client
+- Diagnostic Execution Service
+- Diae
+- 先把它停止掉
+- Dia
+- ICService Host
+- Diagnostic System Host
+- DialogBlockingService
+- Distributed Link Tracking Client
+- Distributed Transaction Coordinator
+- DNS Client
+
+## 00:28  `f_0017.jpg`
+
+- diag
+- 证你的身份
+- 看(V) 帮助(H)
+- 名称
+- CNG Key Isolation
+- COM+Event System
+- 描述
+- COM+System Application
+- CNG密钥隔离服务宿主在LSA进租
+- Connected User Experiences and Telemetry
+- 支持系统事件通知服务(SENS)，
+- ConsentUxUserSvc_10c647
+- 管理基于组件对象模型（COM+）的维
+- CoreMessaging
+- Connected User Experiences and Te
+- Credential Manager
+- 允许系统请求用户同意允许应用访问号
+- CredentialEnrollmentManagerUserSvc_10c647
+- Manages communication between sy
+- Cryptographic Services
+- 为用户、应用程序和安全服务包提供凭
+- Data Sharing Service
+- 凭据注册管理器
+- DCOM Server Process Launcher
+- 提供三种管理服务：编录数据库服务，用
+- Delivery Optimization
+- 提供应用程序之间的数据代理。
+- Device Association Service
+- DCOMLAUNCH服务可启动COM和DC
+- Device Install Service
+- 执行内容传递优化任务
+- Device Setup Manager
+- 在系统与有线或无线设备之间启用配对。
+- DeviceAssociationBrokerSvc10c647
+- 使计算机在极少或没有用户输入的情况下能
+- DevicePickerUserSvc_10c647
+- 支持检测、下载和安装与设备相关的软件。
+- DevicesFlowUserSvc_10c647
+- Enables apps to pair devices
+- DevQuery Background Discovery Broker
+- 此用户服务用于管理Miracast、DLNA和拨号
+- DHCP Client
+- 允许ConnectUX和电脑设置连接WLAN显示
+- Diagnostic Execution Service
+- 使应用能够发现具有后台任务的设备
+- Diagnostic Policy Service
+- 为此计算机注册井更新IP地址和DNS记录。
+- Diagnostic Sevice Host
+- Executes diagnostic actions for troubles
+- Diagnostic System Host
+- 诊断策略服务启用了Windows维
+- DialogBlockingService
+- 诊断服务主机被诊断策略服务
+- Distrbuted Uink Tracking Client
+- Distibuted Transaction-Coordinatoy
+- DNS Client
+- 对话框阻止服务
+- Dalby DAX APISe
+- 这时候CPU的占用
+- 机内或某个网络中的计1
+- Douyin Elevation
+- 巍库，消惠队列、文体
+- licievati
+- 务(cnscache发送
+- is sed by Dolby Datapst
+
+## 00:30  `f_0018.jpg`
+
+- diag
+- 57%
+- 449
+- CDL
+- 描述
+- CNG密钥隔离服务宿主在LSA进
+- 则所要求，该服务为
+- 支持系统事件通知服务(SENS)，此
+- 管理基于组件对象模型（COM+）的组
+- 牛对象模型（COM）
+- ndTelemetry
+- Connected User Experiences and Tele
+- 如果停止该服务
+- 允许系统请求用户同意允许应用访问敏感
+- 功能支持应
+- Manages communication between systen
+- 的位置
+- 为用户、应用程序和安全服务包提供凭据的安
+- serSvc_10c647
+- 凭据注册管理器
+- 提供三种管理服务：编录数据库服务，用于确认
+- 提供应用程序之间的数据代理。
+- DCOMLAUNCH服务可启动COM和DCOM服务
+- 执行内容传递优化任务
+- 在系统与有线或无线设备之间启用配对。
+- 使计算机在极少或没有用户输入的情况下能
+- 支持检测、下载和安装与设备相关的软件
+- C647
+- Enables apps to pair devices
+- 此用户服
+- 会降下来一点
+- 允许Co
+- yBraker
+- 使应用能够发现具有后台任务的设备
+- 为此计算机注并更新IP地址和DNS记
+- Executes diagnostic actions for troublesho
+- 诊断策照服务启用了Windows组件的问题检
+- 诊新服务主机被诊新策略服务用来承载需委在
+- 诊新系统主机被诊新策路服务用来承载厕要在
+- 对话框雅止服务
+- 维护基个计算机内或基个网络中的计机的N
+- NS客户磁服务（dn）友
+
+## 00:32  `f_0019.jpg`
+
+- 米型
+- PID
+- 服务
+- 文件(F）
+- 操作(A)
+- 查看(V)
+- 帮助(H)
+- 服务（本地）
+- 名称
+- 描述
+- Credential Manager
+- 为用户、应
+- CredentialEnrollmentManagerUserSvc_10c647
+- 凭据注册管
+- Cryptographic Services
+- 提供三种管
+- Data Sharing Service
+- 提供应用程
+- DCOM Server Process Launcher
+- DCOMLAUI
+- Delivery Optimization
+- 执行内容传道
+- Device Association Service
+- 在系统与有线
+- Device Install Service
+- 使计算机在极
+- Device Setup Manager
+- 支持检测、下
+- DeviceAssociationBrokerSvc 10c647
+- Enables apps
+- DevicePickerUserSvc 10c647
+- 此用户服务用
+- DevicesFlowUserSvc 10c647
+- 允许Connect
+- DevQuery Background Discovery Broker
+- 使应用能够发理
+- DHCP Client
+- 为此计算机注册
+- Diagnostic Execution Service
+- Executes diagn
+- Diagnostic Policy Se
+- Vice
+- 诊断策略服务启
+- Diagnostic Service Host
+- 诊断服务主机被
+- Diagnostic System Host
+- 诊断系统主机被
+- DialogBlockingService
+- 对话框阻止服务
+- Distributed Link Tracking Client
+- 维护某个计算机
+- Distributed Transaction Coordinator
+- 协调跨多个数据
+- DNS Client
+- DNS客户端服务
+- Dolby DAX API Service
+- DolbyDAXAPIS
+- Douyin Elevation Service (DouyinElevationService)
+- Downloaded Maps Manager
+- 供应用程序访问已
+- Encrypting File System (EFS)
+- 提供用于在NTES
+- Enterprise App Management Service
+- 启用企业应用程序
+- Extensible Authentication Protocol
+- 可扩展的身份验证
+- 我们继续选中它右键
+- 利用计算机或网络
+- 格用户文件复制到
+- 搜索
+
+## 00:34  `f_0020.jpg`
+
+- 描述
+- anager
+- 为用户、应用程序和安全服务包提供凭据的安
+- rollmentManagerUserSvc_10c647
+- 凭据注册管理器
+- c Services
+- 提供三种管理服务：编录数据库服务，用于确认
+- Service
+- 提供应用程序之间的数据代理。
+- erProcess Launcher
+- Diagnostic Policy Service的属性（本地计算机)
+- timization
+- ciation Service
+- 常规
+- 登录
+- 恢复
+- 依存关系
+- Il Service
+- p Manager
+- 服务名称：
+- DPS
+- ciationBrokerSvc_10c647
+- 显示名称：
+- Diagnostic Policy Service
+- erUserSvc_10c647
+- vUserSvc_10c647
+- 描述：
+- 诊断策略服务启用了Windows组件的问题检测
+- Background Discovery Bro
+- 解答和解决方案。如果该服务被停止，诊断将不
+- 可执行文件的路径：
+- Execution Service
+- C:\WINDOWS\System32\svchost.exe-kLocalServiceNoNetwork
+- Policy Service
+- Service Host
+- 启动类型(E)：
+- 自动
+- System Host
+- cingService
+- Link Tracking Client
+- Transaction Coordinator
+- 服务状态：
+- 已停止
+- APIService
+- 启动(S)
+- 停止(T)
+- 暂停(P）
+- 恢复
+- vation Service (DouyinEleV
+- 当从此处启动服务时，你可指定所适用的启动参数。
+- ed Maps Manager
+- File System (EFS)
+- App Management Service
+- 启动参数（M)：
+- Authentication Protocol
+- 我们可以看到它也
+- Service
+
+## 00:36  `f_0021.jpg`
+
+- 描述
+- 为用户、应用程序和安全服务包提供凭据的安全
+- ManagerUserSvc_10c647
+- 凭据注册管理器
+- 提供三种管理服务：编录数据库服务，用于确认V
+- 提供应用程序之间的数据代理。
+- Launcher
+- DiagnosticPolicyService的属性(本地计算机)
+- rvice
+- 常规
+- 登录
+- 恢复
+- 依存关系
+- 服务名称:
+- er
+- DPS
+- kerSvc_10c647
+- 显示名称:
+- Diagnostic Policy Service
+- 10c647
+- 描述：
+- 诊断策略服务启用了Windows组件的问题检测、
+- 解答和解决方案。如果该服务被停止，诊断将不
+- d Discovery Bro
+- 可执行文件的路径：
+- Service
+- C:\WINDOWS\System32\svchost.exe -kLocalServiceNoNetwork-
+- vice
+- ost
+- 启动类型(E)：
+- 自动
+- ost
+- 自动(延迟启动)
+- 自动
+- ce
+- 手动
+- king Client
+- 禁用
+- jon Coordinator
+- 服务状态：
+- 已停业
+- 启动(S)
+- 停止(T)
+- 暂停（P）
+- 恢复
+- ice
+- rvice (DouyinElev
+- 当从此处启动服务时，你可指定所适用的启动参数。
+- Manager
+- em(EFS)
+- agement Service
+- 启动参数（M)：
+- 我们把它禁止掉
+- cation Protocol
+
+## 00:38  `f_0022.jpg`
+
+- DID
+- 描述
+- 为用户、应用程序和安全服务包提供凭据的安全存储和格
+- gerUserSvc_10c647
+- 凭据注册管理器
+- 提供三种管理服务：编录数据库服务，用于确认Window
+- 提供应用程序之间的数据代理。
+- incher
+- DiagnosticPolicy Service的属性（本地计算机）
+- 常规
+- 登录
+- 恢复
+- 依存关系
+- 选择服务失败时计算机的反应。
+- 帮助我设置恢复操作。
+- Svc_10c647
+- 647
+- 第一次失败(F)：
+- 重新启服务
+- 647
+- 第二次失败(S)：
+- 重新启动服务
+- iscovery Bro
+- 后续失败(U):
+- 无操作
+- vice
+- 在此时间之后重置失败计数(O）：
+- 在此时间之后重新启动服务（V）：
+- 分钟
+- □启用发生错误便停止的操作。
+- 重新启动计算机选项（R）..
+- gClient
+- Coordinator
+- 运行程序
+- 程序（P)：
+- 浏览(B)..
+- e(DouyinElev
+- ager
+- (EFS)
+- 然后把重新后动改成无操作
+- ment Service
+- an Protocol
+
+## 00:40  `f_0023.jpg`
+
+- 描述
+- 为用户、应用程序和安全服务包提供凭据的安全存储和检索。
+- erSvc_10c647
+- 凭据注册管理器
+- 提供三种管理服务：编录数据库服务，用于确认Windows文件的
+- 提供应用程序之间的数据代理。
+- DiagnosticPolicyService的属性(本地计算机）
+- 常规
+- 登录
+- 恢复
+- 依存关系
+- 选择服务失败时计算机的反应。帮助我设置恢复操作。
+- 647
+- 第一次失败(F）：
+- 无操作
+- 第二次失败(S)：
+- 无操作
+- y Bro
+- 后续失败(U)：
+- 无操作
+- 在此时间之后重置失败计数（O）：
+- 分钟
+- 在此时间之后重新启动服务（V）：
+- 重新启动计算机选项（R）..
+- □启用发生错误便停止的操作。
+- nator
+- 运行程序
+- 程序（P）：
+- 浏览(B).
+- yinElev
+- 命令行参数（C）：
+- Service
+- 将失败计数
+- 天数设为九九九
+- tocol
+
+## 00:41  `f_0024.jpg`
+
+- CDLL
+- DiagnosticPolicy Service的属性（本地计算机）
+- 常规
+- 登录
+- 恢复
+- 依存关系
+- 选择服务失败时计算机的反应。帮助我设置恢复操作。
+- entManagerUserSvc_10
+- vices
+- 第一次失败(F)：
+- 无操作
+- ce
+- cess Launcher
+- 第二次失败(S)：
+- 无操作
+- ation
+- 后续失败(U)：
+- n Service
+- 无操作
+- vice
+- 在此时间之后重置失败计数(O）：
+- 999
+- nager
+- nBrokerSvc_10c647
+- 在此时间之后重新启动服务（）：
+- 分钟
+- rSvc_10c647
+- Svc_10c647
+- □启用发生错误便停止的操作。
+- 重新启动计算机选项(R)...
+- round Discovery Broker
+- 运行程序
+- tion Service
+- 程序(P):
+- Service
+- 浏览(B)....
+- ce Host
+- m Host
+- 命令行参数（C）：
+- ervice
+- 将失败计数附加到命令行结尾（/fail=%1%)(E)
+- Tracking Client
+- saction Coordinator
+- service
+- 取消
+- 应用（A）
+- nService (DouyinElevationService)
+- aps Manager
+- 供应用程序访问已下载地图的Windows服务。此服务由访问已下截地
+- System (EFS)
+- 提供用于在NTFS文件系统卷上存储加密文件的核心文件加密技术。
+- 然后点击确定
+- Management Service
+- entication Protocol
+- 务在以下情况下提供网络身份验证：802
+- 利用计算机或网络上的可用传真资源发送和接收传真。
+- vice
+- 格用户文件复刮到备份位营
+
+## 00:42  `f_0025.jpg`
+
+- 服务
+- 文件（F）
+- 操作(A)
+- 查看(V）
+- 帮助（H)
+- 服务（本地）
+- 名称
+- 描述
+- Connected User Experiences and Telemetry
+- Connected User Experien
+- ConsentUxUserSvc_10c647
+- 允许系统请求用户同意允
+- CoreMessaging
+- Manages communication
+- Credential Manager
+- 为用户、应用程序和安全服
+- CredentialEnrollmentManagerUserSvc_10c647
+- 凭据注册管理器
+- Cryptographic Services
+- 提供三种管理服务：编录数据
+- Data Sharing Service
+- 提供应用程序之间的数据代理
+- DCOM Server Process Launcher
+- DCOMLAUNCH服务可启动
+- Delivery Optimization
+- 执行内容传递优化任务
+- Device Association Service
+- 在系统与有线或无线设备之间
+- Device Install Service
+- 使计算机在极少或没有用户输
+- Device Setup Manager
+- 支持检测、下载和安装与设备
+- DeviceAssociationBrokerSvc_10c647
+- Enables apps to pair devices
+- DevicePickerUserSvc_10c647
+- 此用户服务用于管理Miracast、
+- DevicesFlowUserSvc_10c647
+- 允许ConnectUX和电脑设置连
+- DevQuery Background Discovery Broker
+- DHCP Client
+- 使应用能够发现具有后台任务的
+- Diagnostic Execution Service
+- 为此计算机注册并更新IP地址和
+- Executes diagnostic actions for t
+- Diagnostic Policy Service
+- 诊断策略服务启用了Windows组
+- Diagnostic Seni
+- Diagnostic Syste
+- 启动(S)
+- 诊断服务主机被诊断策略服务用来
+- DialogBlockingS
+- 诊断系统主机被诊断策略服务用来
+- Distributed Link
+- 蓝停(U）
+- 对话框阻止服务
+- Distributed Trans
+- 恢复(M)
+- 维护某个计算机内或某个网络中的
+- DNS Client
+- 新启动(E)
+- 协调跨多个数据库、消息队列、文件
+- Dolby DAX APIS
+- DNS客户端服务（dnscache）发送域
+- Douyin Elevation
+- 所有任务（K）
+- Dolby DAX API Service is used by D
+- Downloaded Ma
+- ice)
+- 刷F(F)
+- Encrypting File S
+- 供应用程序访问已下载地图的Windo
+- 属性（R）
+- Enterprise App N
+- 提供用于在NTFS文件系统卷上存储
+- Extensible Authe
+- 朝助(H)
+- 启用企业应用程序管理。
+- Fax
+- 可扩展的身份验证协议（EAP)服务在以
+- File History Service
+- 利用计算机或网络上的可用传真资源发
+- Fortemedia APO Control Service
+- 将用户文件复制到备份位置以防意外表
+- Function Discovery Provider Host
+- Fortemedia APO Control Service
+- Function Discovery Resource Publication
+- FDPHOST服务承载功能发现（FD)网络发
+- Garnelnpur Service
+- 发布该计算机以及连接到该计算机的资
+- Enables keyboards mice,gamepaes an
+- 人标准
+- 这还沒完
+
+## 00:44  `f_0026.jpg`
+
+- 文件（F）
+- 操作(A)
+- 查看(V）
+- 帮助（H）
+- 服务（本地）
+- 名称
+- 描述
+- Connected User Experiences and Telemetry
+- Connected User Experienc
+- ConsentUxUserSvc10c647
+- 允许系统请求用户同意允许
+- CoreMessaging
+- Manages communication b
+- Credential Manager
+- 为用户、应用程序和安全服务
+- CredentialEnrollmentManagerUserSvc_10c647
+- 凭据注册管理器
+- Cryptographic Services
+- 提供三种管理服务：编录数据
+- Data Sharing Service
+- 提供应用程序之间的数据代理
+- DCOM Server Process Launcher
+- DCOMLAUNCH服务可启动
+- Delivery Optimization
+- 执行内容传递优化任务
+- Device Association Service
+- 在系统与有线或无线设备之间
+- Device Install Service
+- 使计算机在极少或没有用户输
+- Device Setup Manager
+- 支持检测、下载和安装与设备相
+- DeviceAssociationBrokerSvc_10c647
+- Enables apps to pair devices
+- DevicePickerUserSvc_10c647
+- 此用户服务用于管理Miracast、
+- DevicesFlowUserSvc10c647
+- 允许ConnectUX和电脑设置连技
+- DevQuery Background Discovery Broker
+- 使应用能够发现具有后台任务的
+- DHCP Client
+- 为此计算机注册并更新IP地址和
+- Diagnostic Execution Service
+- Executes diagnostic actions for tr
+- Diagnostic Policy Service
+- 诊断策略服务启用了Windows组
+- Diagnostic Service Host
+- 诊断服务主机被诊断策略服务用来
+- Diagnostic System Host
+- 诊断系统主机被诊断策略服务用来
+- DialogBlockingService
+- 对话框阻止服务
+- Distributed Link Tracking Client
+- Distributed Transaction Coordinator
+- 维护某个计算机内或某个网络中的计
+- DNS Client
+- 协调跨多个数据库、消息队列、文件
+- Dolby DAX API Serice
+- DNS客户端服务（dnscache)发送域
+- Douyin Elevation Service (DouyinElevationService)
+- Dolby DAX API Service is used by D
+- Downloaded Maps Manager
+- Encrypting File Sysm(EFS)
+- 供应用程序访问已下载地图的Windo
+- Enterprise App Management Service
+- 提供用于在NTFS文件系统卷上存储
+- Extensible Authentication Protocol
+- 启用企业应用程序管理。
+- Fax
+- 可扩展的身份验证协议（EAP)服务在以
+- File History Service
+- 利用计算机或网络上的可用传真资源发
+- Fortemedia APO Control Service
+- 将用户文件复制到备份位置以防意外丢
+- Function Discovery Provider Host
+- Fortemedia APO Control Senice
+- Function Discovery Resource Publication
+- FDPHOST服务承载功能发现（FD）网络发
+- QGamelnput Service
+- 发布该计算机以及连接到该计算机的资源
+- Enables keyboards, mice, gamepads, an
+- 剩下的这三个也是监控服务
+
+## 00:46  `f_0027.jpg`
+
+- 服务（本地）
+- 名称
+- 描述
+- Connected User Experiences and Telemetry
+- Connected User Experie
+- ConsentUxUserSvc_10c647
+- 允许系统请求用户同意允
+- CoreMessaging
+- Manages communication
+- Credential Manager
+- 为用户、应用程序和安全
+- CredentialEnrollmentManagerUserSvc_10c647
+- 凭据注册管理器
+- Cryptographic Services
+- 提供三种管理服务：编录数
+- Data Sharing Service
+- 提供应用程序之间的数据代
+- DCOM Server Process Launcher
+- DCOMLAUNCH服务可启
+- Delivery Optimization
+- 执行内容传递优化任务
+- Device Association Service
+- 在系统与有线或无线设备之
+- Device Install Service
+- 使计算机在极少或没有用户
+- Device Setup Manager
+- 支持检测、下载和安装与设
+- DeviceAssociationBrokerSvc_10c647
+- Enables apps to pair devices
+- DevicePickerUserSvc_10c647
+- DevicesFlowUserSvc_10c647
+- 此用户服务用于管理Miracas
+- DevQuery Background Discovery Broker
+- 允许ConnectUX和电脑设置
+- DHCP Client
+- 使应用能够发现具有后台任务
+- Diagnostic Execution Service
+- 为此计算机注册并更新IP地址
+- Diagnostic Policy Service
+- Executes diagnostic actions fo
+- Diagnostic Service Host
+- 诊断策略服务启用了Windows
+- Diagnostic System Host
+- 诊断服务主机被诊断策略服务用
+- DialogBlockingService
+- 诊断系统主机被诊断策略服务用
+- Distibuted Link Tracking Client
+- 对话框阻止服务
+- Distributed Transaction Coordinator
+- 维护某个计算机内或某个网络中
+- DNS Client
+- 协调跨多个数据库、消息队列、
+- Dolby DAX API Service
+- DNS客户端服务（dnscache)发送
+- Dolby DAX API Service is used by
+- diag
+- 进程
+- 名称
+- 类型
+- 1Sysdiag Helper
+- PID
+- 后台
+- 12244
+
+## 00:48  `f_0028.jpg`
+
+- or troubleshooting support
+- vs组件的问题检测、疑难解答和解决方案。如果该服务被停止..
+- 用来承载需要在本地服务上下文中运行的诊断。如果停止该服..
+- 各用来承载需要在本地系统上下文中运行的诊断。如果停止该服..
+- 各中的计算机的NTFS文件之间的链接。
+- 正在运行
+- 列、文件系统等资源管理器的事务。如果停止此服务，这些事务.
+- ）发送域名系统（DNS）查询、缓存查询结果，并在网络上注册计..
+- 正在运行
+- sed by Dolby DAX applications to control Dolby Atmos compo.
+- 正在运行
+- 41%
+- CPU
+- 内存
+- 状态
+- 0.1%
+- 0Mb
+- CPU的占用已经正常了

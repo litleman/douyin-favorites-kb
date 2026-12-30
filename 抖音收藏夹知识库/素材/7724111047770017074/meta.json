@@ -1,0 +1,10 @@
+{
+  "aweme_id": "7724111047770017074",
+  "folder": "未分夹",
+  "title": "SayHand开源后首次正式更新 仓库地址: https://github.com/Lenfaa/SayHand  受模型自身特性限制，deepseek在完成中高难度/模糊指令的任务下速度和完成率依然不是太高。\n经过这次更新的性能优化，使用gpt terra模型的价格消耗保守估计降低了30%，Deepseek为了进一步优化速度和点击准确率采用并发，价格可能增加一点但是依然只是terra的1/12\n大家如果使用Deepseek偏多，希望可以给我更多反馈。 本来是想分享很多技术细节和思路，但是一聊就是半个多小时，只能让AI帮我压缩稿子，所以可能听起来不是很自然，抱歉\n#Skydive #GPT #DeepSeek #AI #AI助手",
+  "url": "https://www.douyin.com/video/7724111047770017074",
+  "duration": 873.835,
+  "kind": "video",
+  "frames": 261,
+  "talk": true
+}

@@ -1,0 +1,3700 @@
+# 画面逐帧 · 保姆级别系统优化教程，一个视频全部学会！
+
+- 原链接：https://www.douyin.com/video/7596982008132160808
+- 有效画面：63 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- 新建文本文档
+- 成电脑
+- 文件
+- 编相
+- 查看
+- 系统优化
+- 1.卸载WIr
+- Windows Security
+- ELVSE
+- 可禁用服务
+- Virus & threat protection
+- AMD Exte
+- AMD Pro
+- Protection for your device against threats.
+- Have a question?
+- Home
+- Get help
+- 以上两项位
+- Virus & threat protection
+- Current threats
+- 8Account protection
+- No current threats
+- Who's protecting me?
+- Diagnosti
+- Finewall 8 nerwork protection
+- Last scan: Not avallable
+- Manage providers
+- VindowsSecurity
+- 系统优化教程
+- vacy settings
+- privacy settings
+- s11专业版device
+- AMD异类
+- co Virus & threat protection updates
+- INTEL异
+- Security irteligence lis up to date
+- Last update Not available
+- 硬盘关闭
+- Protection updates
+- 3.N卡控制
+- Ransomware protection
+- No action needed.
+- Manege ransomware protection
+- Settings
+- 行28.11565个学
+- 160%
+- Wndoes (CEL)
+- UTT-8
+- Q搜索
+- 英0
+- 811
+- 2025/12/2B
+
+## 00:02  `f_0002.jpg`
+
+- 新建文本文档tt
+- 文件 编查看
+- 系统优化
+- ELVSE
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packages Seivice
+- 以上两项仅AMDCPU才有
+- adge
+- DiagnosticPolicyService系统自带诊断检测服务帮不到忙还占用后台资源
+- PrintSpooler打印机服务没打印机可以禁用
+- ProgramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎片整理（WIN10/WIN11自启）/关闭防火墙自带杀软
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略→CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠-
+- 3.N卡控制面板设置
+- hello各位兄弟大家好
+- 62.1 565个字符
+- 160%
+- Windowes (CRLF)
+- Q搜索
+- 2025/12/20
+- 8:06
+
+## 00:46  `f_0003.jpg`
+
+- 计算机管理
+- 文件()操作(A)重看()帮助0)
+- 计算机量理(本地)
+- 名称
+- 操作
+- 系统工具
+- 任务计划程序
+- 当系统工具
+- 计算机管理（本地）
+- 事件查看器
+- 存健
+- 更多提作
+- 统自带计划→减少后台占用（句柄）
+- 共享文件夹
+- 服务和应用程序
+- 本地用户和组
+- 性能
+- 设备管理器
+- 磁皮管理
+- 服务和应用程序
+- 务帮不到忙还占用后台资源
+- 生检测服务基本上帮倒忙
+- 间久了容易卡顿
+- S搜索可以禁用
+- WIN11自启）/关闭防火墙自带杀软
+- ∠.修改电源T划-高性能/早越能分可-便用PUWVERSETTING修改策略→CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠-
+- 3.N卡控制面板设置
+- 就可以跟着博野哥啊
+- 行29.列1565个字箱
+- 160%
+- Windows (CRL)
+- UT-8
+- Q度索
+- 2025/12/20
+- 8:07
+
+## 00:48  `f_0004.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- ES
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Umn理
+- AMD Provisioning Pacl
+- 文件(操作(A) 查看() 帮地
+- 计算机管理（本动）
+- 以上两项仅AMDCPU才
+- 名称
+- 操作
+- 承统工具
+- 任务计运程序
+- 系统工具
+- 计算机售理(本地）
+- 事件查看器
+- 存储
+- 服务和应用程序
+- 更多操作
+- Diagnostic Policy Servi
+- 共季文件夹
+- PrintSpooler打印机服
+- 点设备管理器
+- 存储
+- 量管理
+- Program Compatibility
+- 服务和应用程序
+- SysMain系统自动维护服
+- WindowsSearch系统指
+- EDGE浏览器服务项修改/
+- 2.修改电源计划-高性能/
+- AMD异类线程调度策略
+- INTEL异类线程调度策略
+- 硬盘关闭时间设置0关
+- 3.N卡控制面板设置
+- 起把它设置一下
+- 行29.列1565个字箱
+- 160%
+- Windovs (CRLF)
+- UTT-8
+- Q度索
+- 2025/12/20
+- 8:07
+
+## 00:52  `f_0005.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划一减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events U计理
+- AMD Provisioning Pacl
+- 文件(F) 操作(A) 查看(V) 帮(0
+- 以上两项仅AMDCPU才
+- 计机管理（本地）
+- 服务
+- 探作
+- 系统工具
+- 任务计划程序
+- 选择一个项目来查看它的描述。
+- 名称
+- 描述
+- 状态
+- 自动类型
+- 服务
+- 事件查看器
+- AaSvc_67a59
+- Runt.
+- 手动
+- 更多操作
+- Diagnostic Policy Servi
+- 共季文件夹
+- ActiveXInstaller(AainstSV)
+- 为从
+- 手动
+- 本地用户和组
+- ADPSvC
+- 此题..
+- 手动
+- 性能
+- 设备管理
+- AMDApplication Competi.
+- Man.
+- PrintSpooler打印机服
+- 自动
+- AMD Extermel Events Uslity
+- 正在
+- 自动
+- 盘管理
+- AMD ProvisioningPackage…
+- Man...
+- 正在
+- 自动
+- Program Compatibility
+- 品服务和应用程序
+- App Readiness
+- 当用
+- 手动
+- 服务
+- Application identity
+- 确定
+- WM控件
+- 正在
+- 手动能发
+- Application Infommation
+- 使用.
+- 正在
+- 手动（能发
+- SysMain系统自动维护服
+- Application Layer Gateway-为 In.
+- 手动
+- Application Management
+- 为通
+- 手动
+- AppXDeployment Senvice.
+- 为部
+- 正在
+- 手动能发
+- WindowsSearch系统提
+- Armoury CrateDowmloadT.
+- 手动
+- Amoury Crate Service
+- Arm..
+- 正在_
+- 自动
+- AssignedAccessManager
+- Asig
+- 手动能发
+- EDGE浏览器服务项修改/
+- ASUS AURA SYNC lighting
+- 正在自动
+- ASUs Certifcate Sevice
+- 正在自动
+- ASUs ComService
+- ASU.E在自动
+- 2.修改电源计划-高性能/
+- ASUS更新服务(asus)
+- 请码
+- 自动（过8.
+- 手动
+- AMD异类线程调度策略
+- ASUS更新服务(asusm)
+- 清确..
+- INTEL异类线程调度策略
+- AsusFanControlSerice
+- 正在自动
+- 自动
+- AsusROGLSLSevice Dowm.
+- AsusUpdateCheck
+- 自动
+- 硬盘关闭时间设置0
+- AVCTP服务
+- 这题.
+- 正在
+- 手动能发
+- 扩展标准
+- 3.N卡控制面板设置
+- 服务和应用这里呢
+- 行29.列1565个字箱
+- 160%
+- Wndoves (CRL)
+- UTT-
+- Q搜索
+- 2025/12/28
+- 8:07
+
+## 00:58  `f_0006.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划一减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packages Service
+- 以上两项仅AMDCPU才有
+- F8415
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠-
+- 3.N卡控制面板设置
+- 一个一个去禁用掉啊
+- 行22.142565个字符
+- 160%
+- Wiedowes (CRL)
+- UTT-8
+- Q搜索
+- 8:07
+- 2025/12/28
+
+## 01:02  `f_0007.jpg`
+
+- 新建文本文档
+- 文件
+- 编查看
+- 系统优化
+- ESE
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划一减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events U计m理
+- AMD Provisioning Pacl
+- 文件()操作(A) 查看() 帮地
+- 计期机管理（本地)
+- AMD Extemal Events tiity的性本eit
+- 以上两项仅AMDCPU才
+- 操作
+- 承统工具
+- 任务计划程序
+- AMD Ext
+- 第观
+- 登录
+- 恢复
+- 依存关系
+- 服务
+- 本件查看器
+- 更多操作
+- Diagnostic Policy Servi
+- 共季文件夹
+- 停止北服费
+- 服务名称
+- AMD External Events Utin
+- 本地用户和组
+- AMO Extenal Evenits Uelity
+- 显示名称
+- AMD External Fvents Utiny
+- 性能
+- 更多操作
+- PrintSpooler打印机服
+- 设备管理器
+- 强达
+- 盘管理
+- Program Compatibility
+- 服务和应用程序
+- 服务
+- 可执行文件的路径
+- WM控件
+- CaWindowsSystem32\DriverStore\FileRepositoryVu0418637.inf_amd54_441
+- SysMain系统自动维护服
+- 启动类型(日：
+- 自动
+- Windows Search 系统摄
+- 服务状态
+- 正在运行
+- 岩动()
+- 停止(T)
+- 低照(R)
+- EDGE浏览器服务项修改/
+- 当从此处启动服务时，你可指定所选用的启动参数。
+- 2.修改电源计划-高性能/
+- AMD异类线程调度策略
+- INTEL异类线程调度策略
+- 取河
+- 应用(A)
+- 硬盘关闭时间设置0关
+- 扩国标准
+- 3.N卡控制面板设置
+- 是不会影响到你们电脑任何应用
+- 行22.别42565个字符
+- 160%
+- Wiedowes (CRL)
+- UTT-8
+- Q搜索
+- 英0
+- 2025/12/20
+- 8:07
+
+## 01:12  `f_0008.jpg`
+
+- 新建文本文档tat
+- 文件
+- 编直看
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packages Service
+- 以上两项仅AMDCPU才有
+- adge
+- AND Oterns Eeets thaty n.
+- 计理
+- 1111
+- 111
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠
+- 3.N卡控制面板设置
+- 所以说呢
+- 行6.列20565个字符
+- 160%
+- Windovs (CRL)
+- UTT-
+- Q度素
+- 2025/12/20
+- 8:00
+
+## 01:18  `f_0009.jpg`
+
+- 计机管理
+- 文件() 提作(A)
+- 查看(V)动(H)
+- 计算机管理（本地)
+- DESKTOP-OEUVSC
+- 操作
+- 系统工具
+- DEATA/ATAPI控制器
+- 任务计划程序
+- 安全设备
+- 设备管注器
+- 国事件查看
+- 更多操作
+- 共享文件夹
+- 磁盟动器
+- 本地用户和组
+- 存健控制器
+- 性能
+- 设备管理
+- 打印队列
+- 口(COM和LPT)
+- 计排机恒理
+- 圆件
+- 磁管理
+- 计算机
+- 文件(F) 操作(A)查看() 船(
+- 品服务和应用程序
+- 监器
+- 服务
+- 键盘
+- WM控件
+- 计算机管理（本地)
+- 系统工具
+- Q服务
+- 操作
+- 人体学的入设备
+- 任务计起程序
+- AMD External Events Utility
+- 名称
+- 描述状态自动类出
+- 服务
+- 软件设备
+- 软件组件
+- 就标和其他
+- 通用电行总
+- 通用申行总
+- 计机管理
+- 计机
+- 期键交本交档tt-Notepod
+- 网络适配器
+- 系统设备
+- 显示适配器
+- 音编处理对
+- 商入和
+- 11
+- AsusFanControlSerice
+- 正在自动
+- AsusROGLSLSevice Dowm..
+- 自动
+- AsusUpdateCheck
+- 自动
+- AVCTP服务
+- 这题.
+- 正在
+- 手动能发
+- 扩国（标准
+- Q搜索
+- 2025/12/28
+- 8:00
+
+## 01:19  `f_0010.jpg`
+
+- 计机管理
+- 文件() 提作(A)查看(V)动(4)
+- 新建文本文档址
+- 文件
+- 编查看
+- 计算机管理（本地)
+- DESKTOP-OEUVSC
+- √系统工具
+- DEATA/ATAPI控制器
+- 系统优化
+- 任务计划程序
+- 安全设备
+- >国事件查看
+- 本地用户和组
+- 共享文件夹
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 存储控制器
+- 性能
+- 打印队列
+- 可禁用服务项
+- 设备管理器
+- 口(COM和LPT)
+- 国件
+- AMD External Events U计理
+- 磁查管理
+- 计算机
+- AMD Provisioning Pacl
+- 文件(F)操作(A)查看(V)(0
+- 晶服务和应用程序
+- 监器
+- 服务
+- WM控件
+- 蓝牙
+- 以上两项仅AMDCPU才
+- 计机管理（本地）
+- 服务
+- 操作
+- 人体学输入设备
+- 系统工具
+- 任务计划程序
+- AMD External Events Utity
+- 名称
+- 自动类型
+- 服务
+- 软件组件
+- 软件设备
+- 事件查看器
+- AarSvc_67a59
+- Runt.
+- 手动
+- 更多操作
+- 4声商，续和游控
+- Diagnostic Policy Servi
+- 共季文件央
+- ActiveXinstaller(AainstSV)
+- 为从
+- 手动
+- 本地用户和组
+- ADPSvC
+- 此服..
+- 手动
+- AMO Dteral Events Utlity
+- 就际和其他计设备
+- 通用率行总线控制器
+- 性能
+- AMD Application Competi.
+- Man..
+- 自动
+- 更多操作
+- 通用率行总线设备
+- PrintSpooler打印机服
+- 设备管理器
+- 网络适配器
+- AMD Eternal Events Uisy
+- 禁用
+- 系统设备
+- 盘管理
+- AMD Provisioning Package. Man..EE
+- 自动
+- App Readiness
+- 当用
+- 手动
+- 显示活配器
+- Program Compatibility
+- 品服务和应用程序
+- 高须处理对象APO）
+- 服务
+- Application identity
+- 确定
+- WM控件
+- 正在
+- 手动能发
+- 商入和的出
+- Application infomation
+- 使用.
+- 正在
+- 手动(能发4
+- SysMain系统自动维护脏
+- Application Layer Gateway为n–
+- 手动
+- Application Management
+- 为通.
+- 手动
+- AppXDeployment Senice为部..正在
+- 手动能发.
+- WindowsSearch系统指
+- Armoury Crate DowmloadT.
+- 手动
+- Amoury Crate Service
+- Am..
+- 正在
+- 自动
+- AssignedAccessManager
+- Assig-
+- 手动能发
+- EDGE浏览器服务项修改/
+- ASUSAURA SYNC lighting
+- 正在自动
+- ASUs Certifcate Service
+- 正在自动
+- ASUs ComService
+- ASU.正在自动
+- 2.修改电源计划-高性能/
+- ASUS更新服务(asus)
+- 自动8
+- AMD异类线程调度策略
+- ASUS更新服务(asusm)
+- 清确.
+- 手动
+- INTEL异类线程调度策略
+- AsusFanControlSerice
+- 正在自动
+- AsusROGLSLSevice Dowm.
+- 自动
+- AsusUpdateCheck
+- 自动
+- 硬盘关闭时间设置0
+- AVCTP服务
+- 这量.正在
+- 手动能发
+- 扩国标准
+- 3.N卡控制面板设置
+- 在后台把它禁用掉啊
+- 6.20565个字
+- 160%
+- Windowes (CRL)
+- UTT-8
+- Q搜索
+- 2025/12/20
+- 8:00
+
+## 01:26  `f_0011.jpg`
+
+- 计机理
+- 文件()提作(A)查看(V)动(4)
+- 新建文本文档tt
+- 文件
+- 编查看
+- 计算机管理（本地)
+- DESKTOP-OEUVSC
+- √系统工具
+- DEATA/ATAPI控制器
+- 系统优化
+- 任务计划理序
+- 安全设备
+- 事件看
+- 共享文件夹
+- 磁盘器动器
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 本地用户和组
+- 存健控制器
+- 性能
+- 打印队列
+- 可禁用服务项
+- 设备管理器
+- 口(COM和LPT)
+- 国件
+- AMD External Events U计
+- 磁查管理
+- □计算机
+- 晶服务和应用程序
+- 监器
+- 服务
+- 键盘
+- WM控件
+- 蓝牙
+- 计算机管理（本地)
+- AMD Provisining Paciages Senvce 本地i
+- 以上两项仅AMDCPU才
+- 探作
+- 人体学输入设备
+- 自系统工具
+- 任务计划程序
+- AMD Pro
+- 第观
+- 恢复体存关系
+- 服务
+- 软件设备
+- 软件组件
+- 事件查看器
+- Service
+- 更多操作
+- 声商、续和游戏控制器
+- Diagnostic Policy Servi
+- 共享文件夫
+- 服务名称
+- AmdPpkgSvc
+- 本地用户和组
+- 停止此服卖
+- AMO Provisioning Package.
+- 量际和其他计设备
+- 重危动此
+- 显示名称
+- AMD Provisioning Packages Service
+- 通用率行总线控制器
+- 服务控制
+- 更多操作
+- 通用率行总线设备
+- PrintSpooler打印机服
+- 设备管理图
+- 网络适配器
+- 存储
+- 系统设备
+- 盘管理
+- 描述
+- Windows正在尝试外止本地计算机上的下列服务
+- 示适配器
+- Program Compatibility
+- 服务和应用程序
+- Manages
+- 服务
+- packages
+- 音销处理对像APO）
+- and NVM
+- AMD Provisioning Packages Sevice
+- 高续油入和编出
+- WM控件
+- SysMain系统自动维护服
+- 关闭(口
+- Windows Search系统摄
+- 动S)
+- 停止(T)
+- EDGE浏览器服务项修改/
+- 当从业处启动服务时，你可指定所造用的启动参数。
+- 2.修改电源计划-高性能/
+- 38
+- AMD异类线程调度策略
+- 自（N：
+- INTEL异类线程调度策略
+- 取河
+- 应用(A)
+- 硬盘关闭时间设置0关
+- 扩国标准
+- 3.N卡控制面板设置
+- 然后呢在后面的这几个选项的话呢
+- 6.列20565个字
+- 160%
+- Wiedoves (CRL)
+- UTT-
+- Q搜索
+- 2025/12/20
+- 8:00
+
+## 01:27  `f_0012.jpg`
+
+- 计机理
+- 文件()提作(A)查看(V)动(4)
+- 新建文本文档tt
+- 文件 编查看
+- 计算机管理（本地)
+- DESKTOP-OEJVSCJ
+- √系统工具
+- DEATA/ATAPI控制器
+- 系统优化
+- 任务计划理序
+- 安全设备
+- >国事件查看
+- 共享文件夹
+- 磁盘器动器
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 本地用户和组
+- 存健控制器
+- 性能
+- 打印队列
+- 可禁用服务项
+- 设备管理器
+- 口(COM和LPT)
+- 国件
+- AMD External Events Utility
+- 磁查管理
+- □计算机
+- AMD Provisioning Packages Service
+- 服务和应用程序
+- 监器
+- 服务
+- 键盘
+- WM控件
+- 蓝牙
+- 人体学输入设备
+- 以上两项仅AMDCPU才有
+- 软件组件
+- 软件设备
+- 声商，续和游戏控制器
+- DiagnosticPolicyService系统自带诊断检测服务帮不到忙还占用后台资源
+- 际和他计设备
+- 通用中行总线控制器
+- 通用申行总线设备
+- PrintSpooler打印机服务没打印机可以禁用
+- 网络适配器
+- 系统设备
+- 显示活配器
+- 音销处理对象APO)
+- ProqramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- 音续油入和编出
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎片整理（WIN10/WIN11自启）/关闭防火墙自带杀软
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略→CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠
+- 3.N卡控制面板设置
+- 然后呢在后面的这几个选项的话呢
+- 行10.列4565个字符
+- 160%
+- Wirdowes (CRL)
+- UTT-
+- Q搜索
+- 英0
+- 2025/12/20
+- 8:00
+
+## 01:31  `f_0013.jpg`
+
+- 计其引证理
+- 文件(F) 操作(A)查看(V) 帮(
+- 计具机管理（本地）
+- 图作
+- 系晚工具
+- 任务计划程序
+- AMD Provisioning Packages
+- 名称
+- 描述
+- 状态
+- 启动类型
+- 服务
+- 事件查看器
+- Service
+- AaSvc_67a59
+- Runt.
+- 手动
+- 更多操作
+- aeys
+- 共季文件夹
+- 启动此服务
+- ActiveXInstaler(AoinstSV)
+- 为从.
+- 本地用户和组
+- 手动
+- ADPSvC
+- 此报..
+- 手动
+- AMO Provisioning Package.
+- 性职
+- AMD Applicaton Compati.
+- Man.
+- 自动
+- 更多操作
+- 设备管理器
+- 描述
+- AMD Etemel Events Uelity
+- 禁用
+- 盘管进
+- Manages AMD provisioning
+- AMD Proviormmg Package. Man.
+- 自动
+- packages, including processor
+- 品服务和应用程序
+- and NVMe power management.
+- App Readines
+- 当用
+- 手动
+- 服务
+- Application Identity
+- 确定…
+- 正在
+- 手动能发
+- WMI控件
+- Application Infomation
+- 使用..
+- 正在
+- 手动能发
+- Application Layer Gateway
+- 为n
+- 手动
+- ApplicationManagement
+- 为通
+- 手动
+- AppXDeployment Serice
+- 为部
+- 正在
+- 手动（能发
+- Ammoury CrateDowmnloadT.
+- 手动
+- Amoury Crate Sevice
+- Am..
+- 正在
+- 自动
+- Asig-
+- AssignedAccessManager…
+- 手动能发
+- ASUIS AURA SYNC lighting
+- 正在
+- 自动
+- ASUs Certificate Sevice
+- 正在
+- 自动
+- ASUS Com Service
+- asU..
+- 正在
+- 自动
+- ASUS更新服务(asus)
+- 请磷..
+- 自动过8
+- ASUS更新服务(asusm)
+- 清确.
+- 手动
+- AsusFanControlSerice
+- 正在_
+- AsusROGLSLSerice Dowm.
+- 自动
+- AsusUpdateCheck
+- 自动
+- AVCTP服务
+- 这题..
+- 正在
+- 手动能发
+- 扩国标准
+- 样是可以禁用的
+- 计算机理
+- 计算机监理
+- Q搜索
+- 8:00
+- 2025/12/20
+
+## 01:46  `f_0014.jpg`
+
+- 计验机管理
+- 文件( 提作(A)查看(V)动(4)
+- 建文本文档
+- 文件
+- 编查看
+- 计算机管理（本地)
+- DESKTOP-OEVSC
+- 系统工具
+- DEATA/ATAPI控制器
+- 系统优化
+- 任务计划序
+- 安全设备
+- >事件查看
+- □处理
+- 共享文件夹
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 本地用户和组
+- 存健控制器
+- 性能
+- 打印队列
+- 可禁用服务项
+- 设备管理器
+- 口(COM和LPT)
+- 四件
+- AMD External Events U计理
+- 磁管理
+- 计算机
+- AMD Provisioning Pacl
+- 文件(沪)操作(A) 查看() 帮地(
+- 服务和应用程序
+- 监器
+- 服务
+- 键盘
+- WM控件
+- 计算机管理（本地）
+- Diagnastc Poliry Serice 的性本地+U
+- 以上两项仅AMDCPU才
+- 探作
+- 人体学输入设备
+- 自系统工具
+- 任务计起程序
+- Diagnost
+- 常观
+- 登录
+- 恢复
+- 体存关系
+- 服务
+- 软件设备
+- 严软件组件
+- 事件查看器
+- 更多操作
+- 司声商，频和游戏控制器
+- Diagnostic Policy Servi
+- 共季文件夹
+- 自动此根
+- 服务名称
+- DPs
+- 本地用户和组
+- Diagnostic Policy Service
+- 量标和具他计设备
+- 显示名称
+- Diagnostic Policy Service
+- 通用率行总线控制器
+- 描述
+- 更多操作
+- 通用率行总线设备
+- PrintSpooler打印机服
+- 设备管理谐
+- 存储
+- 诊断策略
+- 强述
+- 诊断策略服务启用了Windows组件的问题哈测、斑难
+- 网络适配器
+- 解答和解决方案，如果该服务被停止，诊新将不再运行
+- 系统设备
+- 盘管理
+- 的问
+- 量示适配器
+- Program Compatibility
+- 品服务和应用程序
+- 如果该服
+- 高编处理对象(APO)
+- 服务
+- 可执行文件的路径
+- WM控件
+- C.WindowsSystem32\vchostexe-kLocalSeviceNoNetwork-p
+- 高续油入和编出
+- SysMain系统自动维护服
+- 启动类型E：
+- 禁用
+- WindowsSearch系统
+- 服务状态
+- 已停止
+- 后动(S）
+- 停止(T)
+- EDGE浏览器服务项修改/
+- 当从此处启动服务时，你可指定所造用的自动参数。
+- 2.修改电源计划-高性能/
+- AMD异类线程调度策略
+- 启动参数(M：
+- INTEL异类线程调度策略
+- 取河
+- 应用(A)
+- 硬盘关闭时间设置0关
+- 扩国标准
+- 3.N卡控制面板设置
+- 你诊断不出来啊
+- 行18.列140565个字符
+- 160%
+- Windowes (CRLF
+- UTT-
+- Q搜索
+- 2025/12/20
+- 8:00
+
+## 03:11  `f_0015.jpg`
+
+- 计算机性理
+- 文件( 作(AMH
+- 期机（本地）
+- VADRSKTOP-OEIVSC
+- 京统工国
+- DEATA/ATAP控制
+- 提作
+- 任计划序
+- 家全设售
+- 更多操作
+- 共享文件头
+- 盘动器
+- 本地用户和
+- 存健控制器
+- 性能
+- 口(COM和LPT)
+- DESKTOP-OEVSCJ
+- 操作
+- 圆件
+- 计机
+- IDEATAVATAPI控制器
+- 做理
+- 服务和应用程序
+- 安全设备
+- 国务
+- WV验件
+- 事件
+- 入外学给入设备
+- 处理
+- 更多操作
+- 量软件设错
+- 共享
+- 饮件相件
+- 声商，祝和戏经利
+- 本地
+- 星标和他指计设备
+- 存健控制器
+- 通用中行总线控制名
+- 性能
+- 通用中行总线设备
+- 继口(COM和LPT)
+- 设备
+- 系统设备
+- 固件
+- 存健
+- 商须处理对象(APO)
+- 4自入和出
+- 计简机
+- 础盘
+- 监视品
+- 服务和应用程序
+- 服务
+- 0蓝牙
+- WM空件
+- 品人体学输人设备
+- 软件设备
+- 软件组件
+- 声育，视频和动戏控制器
+- 鼠标和其他指针设备
+- 通用申行总线控制器
+- 通用申行总线设备
+- 网络造配盟
+- 系统设备
+- 最示配器
+- 在服务里面是看不到的
+- 频处理对象（A
+- 音南输入和输出
+- Q搜索
+- 2025/12/20
+- 8.09
+
+## 03:12  `f_0016.jpg`
+
+- 计算机管理
+- 文件( 操作(A)直看(V)帮助(H)
+- 计算机管理（本动）
+- DESKTOP-OEVSCI
+- 系统工具
+- IDEATAVATAPI控制器
+- 提作
+- 任务计划程序
+- 安全设额
+- 设备管理器
+- 事件查看
+- 处理
+- 更多漫作
+- 本地用户和组
+- 共享文件夹
+- 磁虚题动器
+- 存储控制器
+- 性能
+- 设备管理
+- 口(COM和LPT)
+- 团件
+- 计算机
+- 益管理
+- 监视器
+- 品服务和应用程序
+- 服务
+- 蓝牙
+- WMI控件
+- 人体学输入设备
+- 软件件
+- 软件设备
+- 声盘、视和游戏控制器
+- 标和其他指针设额
+- 通用申行总线控制器
+- 通用中行总线设备
+- 网络活配器
+- 系统设
+- 量示适配器
+- 合领处理对象(APO）
+- 音续地入和输出
+- 像我们的一个Microsoft age啊
+- Q搜索
+- 810
+- 2025/12/20
+
+## 03:14  `f_0017.jpg`
+
+- 成电脑
+- 计验机营理
+- 文件() 操作(A) 查看(V)帮助0)
+- 计牌机理（本地）
+- DESKTOP-DEJVSCJ
+- 操作
+- Edgs
+- 系统工具
+- DEATA/ATAPI控制
+- 任务计划程序
+- 安全设备
+- 设备营球器
+- 事件查看器
+- □处理器
+- 更多提作
+- >共享文件夹
+- 本地用户和组
+- 口(COMDUPT)
+- 存储控制路
+- 性能
+- 设备管理器
+- 因件
+- 存储
+- 计算机
+- 键盘
+- 服务
+- 0蓝牙
+- WM腔件
+- 人体学编入设备
+- 软件设备
+- 软件组件
+- 声音、模频和游戏控制器
+- 鼠标和其他计设备
+- 通用率行总线控制
+- 通用申行总线设备
+- 网络适配器
+- Ta
+- 系统设备
+- 示适配
+- 音球处理对象（APO)
+- 音续铺入和输出
+- 像我们的一个Microsoft age啊
+- Q搜索
+- 8:10
+- 2025/12/20
+
+## 03:16  `f_0018.jpg`
+
+- www.microsoft.com
+- 新建标备页
+- hps/www.microsoft.com/edge/update/2form=MT00Zz8echannel=stable8version=143.0.3650.96
+- 你似乎未连接到Internet
+- 让我们将你重新联机！
+- ERR_INTERNET_DISCONNECTEO
+- 距啡解答
+- 想在等待时玩游戏吗？签启动游戏
+- 这里的话呢
+- Q搜索
+- 2025/12/20
+- 810
+
+## 03:22  `f_0019.jpg`
+
+- √)wwwmicrosof.com
+- ×新标页
+- edge//settings/profiles
+- 设置
+- 热门设置
+- 搜索设置
+- 清除浏览数据
+- 管理Cookie
+- 自定义主题
+- 业下载位置
+- 个人资料
+- 密码和自动填充
+- 个人资料
+- 十添加用户配置
+- 隐私、搜索和服务
+- 用户配置1
+- 外观
+- 备份浏数据，在所有设费上查看收藏内容、密码、历史记量等。Micrasat熟私严用
+- 默认浏器
+- 选择帐户
+- 启动、主页和新建选项卡页
+- 添加新账户
+- 登录
+- 语言
+- 业下载
+- 个人资料设置
+- ☆辅助功能
+- 这些浏览器设置适用于你在Edge中的配置文件
+- 系统和性能
+- 同步
+- 重置设置
+- 9Microsoft Rewards
+- 关于Microsoft Edgo
+- 导入浏览器数据
+- 8%用户配置偏好设置
+- 与其他Windows功能共享浏览数据
+- 进去之后找到系统和性能系统对吧
+- Q搜索
+- 2025/12/28
+- 8:10
+
+## 03:24  `f_0020.jpg`
+
+- √ wwmicosot.com
+- ×新建标签页
+- eedge/settings/system/imanagesystem
+- 设置
+- 系统和性能/系统
+- 控索设置
+- 启动增强
+- 启动设癌时更快吨打开MicrosotFdge。了解更多值息
+- 个人资料
+- 关闭Microsoft Edge后继续运行后台扩展和应用
+- 密码和自动填充
+- 隐私、槽索和服务
+- 在可用时使用图形加速
+- 外观
+- 增强视频
+- 默认浏器
+- 搜进设备电源后，祝化视频井提离解色、期明和对比度。
+- 启动、主页和新建选项卡页
+- 打开代理设置
+- A语言
+- 业下载
+- 觉辅助功能
+- 系统和性能
+- 重置设置
+- 关于Microsoft Edge
+- 进去之后找到系统和性能系统对吧
+- 2025/12/20
+- 8:10
+
+## 03:32  `f_0021.jpg`
+
+- wwwmicrosoft.com
+- ×新建标签页
+- eedge-//settings/system/managePerformance
+- 设置
+- 系统和性能/性能
+- 按索设置
+- 启用效率模式③
+- 个人资料
+- 使用效率模式改善电脑游戏体验
+- 你对适用于电肺游观的效丰模式满画吗？
+- 密码和自动填充
+- 在玩电超游对时减少计排机流源(CP)）用Edg
+- 隐私、搜索和服务
+- 外观
+- 使用标签页休眠功能节约资源
+- 对眠标盖页满意吗？
+- 默认浏筑器
+- 非活动选项卡博在指定时间后进入特眼状态以保存系统商源。了解更多值息
+- 启动、主页和新建选项卡页
+- 流出睡昵标签页
+- 保存内存和CPU以提离性能时，标签页得量示为读出
+- 通言
+- 业下载
+- 在指定的时间后将非活动选项卡置于睡眠状态
+- 1小时不活动
+- 辅助功能
+- 系统和性能
+- 从不让这些站点进入睡握状态
+- 添加站点
+- 这会搞站点排障在其他性能优化之外，例如要再的标签而和效事现式。
+- 重置没置
+- 启用性能检测器
+- 你对性能标测落满意吗？
+- 关于Microsoft Edge
+- 检测选项卡性能问题并推荐解决方。
+- 启用资源控制
+- 控制测器可以凭用的内存量
+- 在网上找到性能这些就不要勾了啊
+- Q度东
+- 2025/12/28
+- 810
+
+## 03:34  `f_0022.jpg`
+
+- wwwmicrosoft.com
+- ×建标签页
+- eedge/settings/syster/imanagePerformance
+- 设置
+- 系统和性能/性能
+- 控案设置
+- 启用效率模式③
+- 个人资科
+- 使用效率模式改善电脑游戏体验
+- 你对语用于电财游观的效本模式满意吗？
+- 密码和自动填充
+- 在玩电超游对时减少计算机资源(CPU）用Edge。
+- 隐私、搜索和服务
+- 外观
+- 使用标签页休眠功能节约资源
+- 对睡眠标盖页满意吗？
+- 默认浏器
+- 非活动选项卡塔在指定时间后进入特眼状态以保存系统商源，了解更多值息
+- 启动、主页和新建选项卡页
+- 从不让这些站点进入睡眼状态
+- 添加站点
+- 这会样站点持除在其增性能优化之外，倒如委开的标签和效率式
+- A通言
+- 业下载
+- 启用性能检测器
+- 辅助功能
+- 检消透项卡性站同题并推控解决方算。
+- 系统和性能
+- 重置设置
+- 启用资源控制
+- 控制测览器可以用的内存量
+- 关于Microsoft Edgo
+- Q搜索
+- 2025/12/20
+- 8:10
+
+## 03:35  `f_0023.jpg`
+
+- wwwmicrosoft.com
+- ×新际签页
+- ©edge//settings/system/maragePeformance
+- 设置
+- 系统和性能/性能
+- 律索设置
+- 启用效率模式⑦
+- 个人资科
+- 使用效率模式改电脑游戏体验
+- 你对品用于电缺游对的效手项式满意吗
+- 密码和自动填充
+- 在玩电题游对时减少社算机（CPU用Edgk。
+- 隐私、搜索和服务
+- 外双
+- 使用标签页休眠功能节约资源
+- 对睡联标排再调息吗？
+- 默认测览器
+- 非活动选项卡持在指定时与调入地制状态以保存不晚资源。了解进多值息
+- 岩动、主页和新球选项卡页
+- 从不让这些站点通入睡眠状态
+- 这会持站点持综在其他性距优化之务，制告开的样和效事模式。
+- 添加站点
+- 启用性能检测器
+- 你对性能检胜流意响？
+- ☆辅助功能
+- 检选项卡性能问并据荐解决方
+- 1系统和性能
+- 重置设置
+- 启用资源控制
+- 按制刻监可以装用的内存量
+- 扩展
+- 关于Microsott Edge
+- 可以不用勾
+- Q搜索
+- 2025/12/28
+- 8:10
+
+## 04:38  `f_0024.jpg`
+
+- 新建文本文档txt
+- 文件编查看
+- Wiedone Secaurity
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划一减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packages Service
+- 以上两项仅AMDCPU才有
+- DiagnosticPolicyService系统自带诊断检测服务帮不到忙还占用后台资源
+- PrintSpooler打印机服务没打印机可以禁用
+- ProgramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- SysMain系统自动维护服务
+- 全部
+- 假用
+- 设置文件来图片
+- WindowsSearch系统搜索柏
+- 最佳应配
+- 级安全WindosDetender 结火
+- EDGE浏览器服务项修改/硬盘
+- Windows Security
+- 2.修改电源计划-高性能/卓越档
+- 应用
+- AMD异类线程调度策略/异类
+- Windows Security
+- INTEL异类线程调度策略/异类
+- 设置
+- 硬盘关闭时间设置0关闭快道
+- Windoospefender防大墙
+- 国定任务栏
+- Windows Security
+- 应用置
+- 3.N卡控制面板设置
+- Virus & threat pretecton
+- 直接搜那个defender就可以了啊
+- 查看开发人员动器防病毒行为
+- 行28.列11565个字符
+- Reputation-based protection
+- 160%
+- Wndowes (CRL)
+- UTT-8
+- 2025/12/20
+- 8:11
+
+## 04:39  `f_0025.jpg`
+
+- 新建文本文档tt
+- Windowes Security
+- Security at a glance
+- Home
+- See what's happening with the security and health af your device
+- （句柄）
+- and take any actions needed.
+- Vinus& threat protection
+- 8Account protection
+- 0Firewall8networkprotection
+- App& browser control
+- Vinus & threat protection
+- Account protection
+- Firewall &network
+- Edge
+- Device security
+- No action needed.
+- protection
+- No action needed
+- Device performence & health
+- Family options
+- Protection history
+- App & browser control
+- Device security
+- Device performance &
+- No action needed.
+- View status and manage
+- health
+- harchware security features
+- No action needed.
+- 带杀软
+- Family options
+- Protection history
+- Manage how your family uses
+- View latest protection actions
+- their devices.
+- and recommendations.
+- 好发挥
+- 核调度）
+- 有部分客户的话
+- 行28，列11565个字符
+- 160%
+- Wndowes (CRL)
+- UTF-8
+- Q搜索
+- 2025/12/20
+- 811
+
+## 04:44  `f_0026.jpg`
+
+- 新建文本文档
+- 文件
+- 查看
+- 系统优化
+- EVSE
+- 1.卸载WIr
+- Wincows Security
+- 可禁用服
+- Virus & threat protection
+- AMD Exte
+- AMD Pro
+- Protection for your device against threats.
+- Have a question?
+- Home
+- Get help
+- 以上两项位
+- Vinus & threat protection
+- Current threats
+- No current threats.
+- Who's protecting me?
+- Diagnosti
+- Firewall & network protection
+- Last scan: Not avallable
+- Manage providers
+- PrintSpo
+- App & browser control
+- Quick scan
+- Helpimprove WindowsSecurity
+- Device security
+- Scan options
+- Give us feedback
+- Program
+- Device performance & health
+- Allowed threats
+- SysMain
+- 8 Family options
+- Protection history
+- Change your privacy settings
+- Le
+- View and change privacy settings
+- Protection history
+- Virus & threat protection settings
+- for your windows 11专业版 device.
+- Windows
+- Privacy settings
+- No action needed.
+- Privacy dashbcard
+- EDGE浏览
+- Manege settings
+- Privacy Sratement
+- 2.修改电源
+- AMD异类
+- Virus & threat protection updates
+- INTEL异
+- Security inteligence is up to date.
+- Last update: Not available
+- 硬盘关闭
+- Protection updates
+- 3.N卡控制
+- Ransomware protection
+- No action needed.
+- 最新版本他这里都都是英文的啊
+- Settings
+- 行28.列11565个字符
+- 160%
+- Wndows (CRL)
+- UTT-8
+- Q搜索
+- 8:11
+- 2025/12/20
+
+## 05:00  `f_0027.jpg`
+
+- 新建文本文档tat
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WI
+- Windows Security
+- 可禁用服务
+- Virus & threat protection settings
+- AMD Exte
+- AMD Pro
+- View and update Virus & threat protection settings for Micrcsoft Defender
+- Have a question?
+- Home
+- Antivirus.
+- Get help
+- 以上两项位
+- Vinus & threat protection
+- 8Account protection
+- Real-time protection
+- Help improve Windows Security
+- Diagnosti
+- Locates and stops malware from installing or running on your device. You
+- Give us feedback
+- 0q0
+- Finewall &. network protection
+- can turn off this setting for a short time before it turns back on
+- automatically.
+- Print Spo
+- App& browser control
+- Real-tirme protection is of leaving your device vulnerable
+- Change your privacy settings
+- Device security
+- Program
+- off
+- View and change privacy settings
+- Device performence & heatth
+- for your Windows 11专k版device.
+- Privacy settings
+- SysMain
+- 8 Family options
+- Privacy dashboard
+- Protection history
+- Turn on real-time protection to use this feature.
+- Privacy Statement
+- Windows
+- Dev Drive protection
+- Scans for threats asynchronously on Dev Drive volumes to reduce
+- EDGE浏览
+- performance impact.
+- 2.修改电源
+- AMD异类
+- See volumes
+- Learn more
+- INTEL异
+- 硬盘关闭
+- Cloud-delivered protection
+- Provides increased and faster protection with access to the latest
+- 3.N卡控制
+- protection data in the cloud. Works best with Automatic sample
+- submission turned on
+- Windcws安全中心
+- Cloud-delivered protection is off. Your device may be Dismiss
+- Windcws安全中心
+- 当然这里会跳一个呢提示啊
+- lnerabie
+- 启用病防护
+- 房毒防护已关闭，点击或单击以打开Microsof
+- Defender 防庆毒.
+- Settings
+- 关闭
+- 行28.月11565个字
+- Q搜索
+- 2025/12/20
+- 811
+
+## 05:08  `f_0028.jpg`
+
+- 新建文本文档
+- 文件
+- 查看
+- 系统优化
+- 1.卸载WIr
+- Windows Security
+- 可禁用服
+- Domain network
+- AMD Exte
+- AMD Pro
+- Networks at a workplace that are joined to a domain.
+- Have a question?
+- Home
+- Get help
+- 以上两项
+- Vinus & threat protection
+- Active domain networks
+- Account protection
+- Help improve Windows Security
+- Diagnosti
+- Not connected
+- Give us feedback
+- 00
+- Firewall & network protection
+- Print Spo
+- App& browser control
+- Microsoft Defender Firewall
+- Change your privacy settings
+- Device security
+- Program
+- Helps protect your device while on a domain network.
+- View and change privacy settings
+- Device performance & heatth
+- for your windows11专业版device.
+- Privacy settings
+- SysMain
+- Family options
+- ot
+- Privacy dashboard
+- Protection history
+- Privacy Statement
+- Windows
+- Incoming connections
+- EDGE浏览
+- Prevents incoming connections when on a domain network.
+- Blocks allincorming connections, including those in the list of alleowed
+- 2.修改电源
+- apps.
+- AMD异类
+- INTEL异
+- 硬盘关闭
+- 3.N卡控制
+- 在我们玩吃鸡的时候
+- Settings
+- 行28.列11565个字
+- 160%
+- Wndowes [CRLJ)
+- UTT-
+- Q搜索
+- 2025/12/28
+- 811
+
+## 05:40  `f_0029.jpg`
+
+- 设置
+- Q吉找设置
+- Administrator
+- 系统，通知
+- 本地账户
+- 通知
+- 主页
+- 获取来向成用和他发送者的通则
+- 系统
+- 请勿打抗
+- 蓝牙和其他设备
+- 通知将查接发送列通知中心
+- 网络和 Internet
+- 自动启用请勿打扰
+- 个性化
+- 应用
+- 帐户
+- 时间和语吉
+- 专注
+- 会话持体时间，给应用上的
+- X输助功能
+- 来自应用和其他发送者的通知
+- 隐私和安全性
+- ④Windows 更新
+- OreDrive
+- 其他没置
+- 获取帮助
+- 提供反馈
+- 然后把通知给它关闭掉就可以了
+- Q搜索
+- 2025/12/28
+- 8:12
+
+## 05:46  `f_0030.jpg`
+
+- 设置
+- Q 线设置
+- 系统，通知
+- Administrator
+- 设置
+- 本地能户
+- 通知
+- 主页
+- 系统
+- 通知
+- 允许产育
+- 社面上是示知
+- 个性化
+- 在界面上示驶如VoP来电
+- 点用
+- 示题知标
+- 请勿打扰
+- 时间请吉
+- 通知校发送递中心
+- 通知
+- 自动用请物打就
+- 险私和安全性
+- 获取来自应用和期关吉的通知
+- Windows更所
+- 专注
+- 会否持时间、地应用上的章
+- 来自应用和其性发送者的通知
+- 允许通知
+- 排净核最新
+- OneDrve
+- 设置
+- 正U
+- 启动应用通知
+- 然后还有我们的一个游戏设置啊
+- 行18.别40 565个字符
+- 160%
+- Windeves (CRL)
+- UTT-8
+- Q搜索
+- 2025/12/20
+- 8:12
+
+## 05:49  `f_0031.jpg`
+
+- 设置
+- Q 吉找设置
+- Administrator
+- 游戏
+- 本地账户
+- 主页
+- 系统
+- 蓝牙和具他设备
+- 网络和 Internet
+- Game Bar
+- 控制和健营快捷方式
+- 个性化
+- 摄像
+- 应用
+- 保许位置，录制的选项
+- 帐户
+- 游戏横式
+- 的何和语吉
+- 优化电脑以使玩
+- 隐私和安全性
+- Windows更新
+- 这里像我们Gamebar啊
+- Q搜索
+- g12
+- 2025/12/2B
+
+## 05:54  `f_0032.jpg`
+
+- 设置
+- Q查找设置
+- Administrator
+- 游戏Game Bar
+- 本地账户
+- 允许控制器打开GameBar
+- 主页
+- 7 Game Bar
+- 系统
+- 在应用中使用视图装单作为指南按钮
+- 在受变持的应用中酸发加南按母作，打开置盖。这不会量响系统对指电按旧的使用。
+- 蓝牙和具他设备
+- 网络和 nternet
+- 所有快捷方式
+- 费响GameB相关捷方式，请按Windoas标G验开>GameBar设置
+- 个性化
+- 应用
+- 相关设置
+- 帐户
+- 显示卡
+- 的何和语吉
+- 获取帮助
+- 提供反馈
+- 隐私和安全性
+- Windows 更新
+- 记得给它取消掉啊
+- Q度东
+- 英0
+- 2025/12/28
+- 8:12
+
+## 06:08  `f_0033.jpg`
+
+- 设置
+- Q查找设置
+- Administrator
+- 系统，屏幕，显示卡
+- 本地账户
+- 游戏模式
+- 主页
+- 请过在后台关增内告来优化电站玩戏
+- 有关酒规模式的更多信息
+- ■系统
+- 蓝牙和具他设备
+- 相关设置
+- 网络和 Internet
+- 际卡
+- 个性化
+- 应用
+- 获取帮助
+- 帐户
+- 提供反馈
+- 的间和语吉
+- ★输助功能
+- 隐私和安全性
+- Windoas 更新
+- 然后没有那个显卡插上去
+- Q度东
+- へ英
+- 2025/12/28
+- 8:12
+
+## 06:10  `f_0034.jpg`
+
+- 设置
+- Q查找设置
+- Administrator
+- 系统，屏幕，显示卡
+- 本地账户
+- 默认设置
+- 主页
+- 要要重启应用或游戏才能看到你的更改。
+- 系统
+- 自动HDR
+- 蓝牙和具他设备
+- 要使用户动HDR，必项用HDR，在此处打开HDR
+- 网络和 Ieternet
+- 面口化游戏优化
+- 个性化
+- 使用翻转演示模型减少延迟并使用兼客游戏中高级功能有关窗口化游戏优化的详细信息
+- 应用
+- 高级图形设置
+- 帐户
+- 的间和语吉
+- 应用程序的自定义设置
+- 自定义设置仅在应用支持该功的活用。
+- ★输助功能
+- 搜索此列表
+- 筛选条件：所有应用
+- 隐私和安全性
+- Wirndows 更
+- 添加应用
+- 添加卓面应用
+- 添加Microsoft Store应用
+- ASUS NodeIS Web Framework
+- CProgram Fies (x86)ASuS,ArmouryDevice,asus frameaorkexe
+- Micrcsat Corporation
+- Microsoft Store
+- WinRAR压缩文件管理器
+- CAProgram Fes(WinRARWinRARLex
+- 照片
+- Microson Corporation
+- 我们在显示卡这个位置
+- CWndowsSystem32ymstsc.ene
+- Q搜东
+- 2025/12/28
+- 8:12
+
+## 06:15  `f_0035.jpg`
+
+- 设置
+- Q吉找设置
+- Administrator
+- 系统，屏幕，显示卡
+- 本地账户
+- 默认设置
+- 主页
+- 需要重启应用或游戏才能看到你的更改。
+- 系统
+- 自动HDR
+- 蓝牙和具他设备
+- 要使用户动HDR，必项用HDR，在此处打开HDR
+- 网络和Imternet
+- 窗口化成优化
+- 个性化
+- 使用翻转演示模型减少延迟并使用兼客游戏中高级功能有关画口化游戏优化的详细信息
+- 应用
+- 高级图形设置
+- 帐户
+- 时何和语吉
+- 可变刷新频率
+- 取更高的建车，开帮助减认不变持此功的游中的解期
+- ★输助功能
+- 应用程序的自定义设置
+- 验私和安全性
+- 自定义设置仅在应用支持该功适用。
+- Windous 更新
+- 搜索此列表
+- 筛选条件：所有应用
+- 添加应用
+- 添加卓面应用
+- 添加n Microsoft Store应用
+- ASUS NodeIS Web Framework
+- CAProgram Fies (x86)ASuSAmoaryDevicerasus_tramewerkexe
+- Microsoft Stare
+- Microsat Carporation
+- WinRAR压缩文件管理器
+- CPromFeWinRARWinRAR
+- 照片
+- GPU加速的话大家记得去打开啊
+- Microsont Corporwtion
+- 远程面连接
+- Q搜索
+- 2025/12/28
+- 8:13
+
+## 06:19  `f_0036.jpg`
+
+- 新建文本文档
+- 文件
+- 编查看
+- 系统优化
+- 三设置
+- 1.卸载WINDOWS自带无用程序/服务
+- 系统>屏幕、显示卡
+- 可禁用服务项
+- AMD External Events Utility
+- 默认设置
+- AMD Provisioning Packages Servic
+- 需要重启应用或游戏才能看到你的更改
+- 以上两项仅AMDCPU才有
+- 自动HDR
+- 若便用自动HDR，必须启用HOR
+- 在此处打开HDR
+- DiagnosticPolicy Service系统自带
+- 国口化游戏优化
+- 使用转演示模型减少延迟开使用著容游戏中的
+- PrintSpooler打印机服务没打印机可以示用
+- ProgramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎片整理（WIN10/WIN11自启）/关闭防火墙自带杀软
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略→CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠-
+- 3.N卡控制面板设置
+- 会让你的CPU压力更小一点点
+- 行18.别40565个字符
+- 160%
+- Wirdoves (CRL)
+- UTT-8
+- Q搜索
+- 2025/12/20
+- 8:13
+
+## 06:22  `f_0037.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 设置
+- Q 查找设置
+- 1.卸载WINDOWS自带无用程序/服务
+- Administrator
+- 系统，屏幕，显示卡
+- 可禁用服务项
+- 本时产
+- AMD External Events Utility
+- 默认设置
+- AMD Provisioning Packages Servic
+- 主顿
+- 需要重启应用或游戏才能看到你的更改。
+- 以上两项仅AMDCPU才有
+- 自动HDR
+- 蓝牙和具他设备
+- 君要使用自动HDR，必须出用HDR，在此处打开HDR
+- Bdg=
+- Diagnostic Policy Service系统自带
+- 网络和Intemet
+- 商口化游戏优化
+- 个性化
+- 使用翻转演示模型减少延迟井使用兼容游戏中的高级功能有关画口化戏优化的详细开
+- PrintSpooler打印机服务没打印机司
+- 信息
+- Program Compatibility Assistant Se
+- 街户
+- 高级面形没置
+- SysMain系统自动维护服务影响硬盘
+- 时问和语吉
+- 可变用新率
+- 获取更责的时速本，并帮防减少做认不支持此功能的游建中的菌理型
+- 百戏
+- WindowsSearch系统搜索检索服务
+- X辅助功能
+- 应用程序的自定义设置
+- EDGE浏览器服务项修改/硬盘碎片整理
+- 隐私和安全性
+- 自定义设置仅在应用支持该功的适用。
+- Windows更新
+- 2.修改电源计划-高性能/卓越性能亦可
+- 理索此列表
+- 筛选条件：所有应用
+- AMD异类线程调度策略/异类短运行
+- INTEL异类线程调度策略/异类短运行
+- 添加应用
+- 添加桌面应用
+- 添加Microsoft Store 应用
+- 硬盘关闭时间设置0关闭快速启动/
+- ASUS NodeIS Web Framework
+- CProgram Fles (p86)ASusArmouryOevicesasus framewcrkexe
+- 3.N卡控制面板设置
+- Mierosat Carporahon
+- Microsoft Store
+- 让显卡的占用率会更高啊
+- 文件管理器
+- 行18.列40565个字符
+- 160%
+- Wiedoves (CRL)
+- UTT-8
+- Q搜索
+- 2025/12/20
+- 8:13
+
+## 07:02  `f_0038.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- EVSE
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packages Service
+- 以上两项仅AMDCPU才有
+- Diagnostic Policy
+- Q搜卖应用、设需和文档
+- PrintSpooler打印
+- Program Compatit
+- 全部
+- SysMain系统自动丝
+- AMD Insta Manager
+- Windows Search
+- AMD Settings
+- Amouty Crate
+- EDGE浏览器服务项
+- Avura Cqeatcr
+- GPU加速计划N卡
+- 2.修改电源计划-高性
+- 之挥
+- AMD异类线程调度
+- INTEL异类线程调度
+- 反错中心
+- 硬盘关闭时间设置0
+- 3.N卡控制面板设置
+- Game Bar
+- 系统
+- Administrator
+- 行17.列1587个字符
+- 160%
+- Windoves (CRLR)
+- UT-8$
+- Q索
+- 2025/12/20
+- 8:13
+
+## 07:30  `f_0039.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 设置
+- Q查找设置
+- 1.卸载WINDOWS自带无用程序/服务
+- Administrator
+- 应用，安装的应用
+- 可禁用服务项
+- 本助户
+- AMD External Events Utility
+- 搜索应用
+- 所有控部面板项
+- 控面版所有制面板质
+- 调整计算机的设置
+- 查看方式：大图标
+- adge
+- 1.91MB**
+- 大即标()
+- BitLocker驱动器加密
+- Internet选顶
+- Realtek高清晰音频管理器
+- RemoteApp和卓面连接
+- 128
+- 58.3 MB
+- Windows Defender 防火
+- 名Windows 工县
+- 安全和维护
+- 备份和还原(Windows7)
+- 程序和功能
+- 存储空间
+- 电话和调制解调器
+- 电源选项
+- V2/27
+- 工作文件夹
+- 恢复
+- 键盘
+- 默认程序
+- 703MB
+- 凭据管理器
+- 轻松使用设置中心
+- 区域
+- 任务栏和导航
+- 声音
+- 日期和时间
+- 设备管理器
+- 设备和打印机
+- 鼠标
+- 索引选项
+- 同步中心
+- 网络和共享中心
+- 文件历史记录
+- 文件资源管理器选项
+- 系统
+- 颐色管理
+- 疑难解答
+- 用户账户
+- 自动播放
+- 字体
+- ASUSTeK COMPUI1ER INC2005/12/27
+- 35.4 MB
+- 硬盘关闭时间设置0关闭快速启动/
+- 3.N卡控制面板设置
+- AURA lighting effect add-on
+- 0,49|ASUSTe COMPUTER INC. 1202S/2/27
+- 3.66 MB***
+- 然后打开我们的这个
+- 行17，列1507个字符
+- 160%
+- Wirndowes (CRL)
+- Q搜索
+- 2025/12/20
+- 8:14
+
+## 07:34  `f_0040.jpg`
+
+- 新建文本文档
+- 文件
+- 编查看
+- 系统优化
+- 设置
+- Q查找设置
+- ES
+- 1.卸载WINDOWS自带无用程序/服务
+- Administrator
+- 应用，安装的应用
+- 可禁用服务项
+- 本助户
+- AMD External Events Utility
+- 搜索应用
+- 程和助
+- 控面版所有控制面板质程机功留
+- 在程序和功能中案
+- 控期面发主页
+- 卸载或更改程序
+- 查看已安装的更新
+- 若要那程序，值从列表中格其选中，然后草击”即验”、“生改或”修”。
+- 1.91MB
+- 用或关团Windows功能
+- 组质·
+- 名称
+- 发布者
+- 安装时间
+- 大小
+- 版本
+- 28
+- 58.3 MB
+- AMD Insta Manager
+- Advanced Micro Devices, Inc.
+- 2025/12/28
+- 58.2 MB 25.20.25315.0337
+- AMD Settings
+- Advanced Micro Devices, Inc.
+- 2025/12/27
+- 2025.0825.0511.2068
+- Armoury Crate Service
+- ASUSTeK COMPUTER INC
+- 2025/12/27
+- 6.3.9.0
+- ASUs Framework Service
+- ASUSTeK Commputer Inc.
+- 2025/12/27
+- 4.2.4.8
+- V12/27
+- ASUS Motherboard
+- ASUsTek Computer Iinc.
+- 2025/12/27
+- 5.02.06
+- AuRA fighting effect add-on
+- ASUSTek COMPUTER INC
+- 2025/12/27
+- 3.65 MB 0.0.49
+- AURA fighting effect add-on x64
+- ASUSTek COMPUTER INC
+- AURA Service
+- 2025/12/27
+- 3.67 MB 0.0.49
+- 2025/12/27
+- 22.3 MB 3.08.60
+- 703 MB
+- ASUSTeK COMPUTER INC
+- GameSDK Service
+- ASUSTek COMPUTER INC
+- 2025/12/27
+- 13.1 MB 1.0.5.0
+- Microsot Fdge
+- Microsot.NET Runtime-B.0.13 (x64)
+- Microsoft Corporation
+- 2025/12/27
+- 98.3MB 8.0.13.34516
+- Microsaft Corporation
+- 2025/12/28
+- 143.0.3650.96
+- 456MB 25.222.1112.0002
+- Microsoft OneDrive
+- Microsoft Corporation
+- 2025/12/27
+- Microsoft Visual C+ +2005 Redistributable
+- Microsoft Corporation
+- 2025/12/27
+- 4.81 MB 8.0.61187
+- Microsoft Visual C++2005 Redistributable (px64)
+- Microsoft Corporation
+- 2025/12/27
+- 6.81MB 8.0.61186
+- Microsoft Visual C++2008 Redistributable -x64 9.0.30..
+- Microsot Corporation
+- 2025/12/27
+- 13.2 MB 9.0.30729.7523
+- Microsoft Visual C++2008 Redistributable-x86 9.0.30..
+- Microsoft Corporation
+- 2025/12/27
+- 10.2 MB 9.0.30729.7523
+- Microsoft Visual C++2010 x64 Redistributable- <内网地址，已脱敏>..
+- Microsott Corporation
+- 2025/12/27
+- 13.8 MB 10.0.40219
+- Microsoft Visual C++2010xB6 Redistributable-<内网地址，已脱敏>..
+- Microsoft Corporation
+- 2025/12/27
+- 11.1MB10.0,40219
+- 当的安装的程序总大小1.47G
+- 29个已安装的程序
+- ASUSTeK COMPUIER INC2005/12/27
+- 35.4 MB
+- 硬盘关闭时间设置0关闭快速启动/
+- 3.N卡控制面板设置
+- AURA iahting effect add-on
+- 0.0,49|ASUSTe COMPUIER INC. 1 2025/12/27
+- 3.66 MB
+- 行17，列1587个字符
+- 160%
+- Windews (CRL)
+- UTT-
+- Q搜索
+- ^英0
+- 2025/12/20
+- 8:14
+
+## 07:58  `f_0041.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 设置
+- Q 查找设置
+- ES
+- 1.卸载WINDOWS自带无用程序/服务
+- Administrator
+- 应用，安装的应用
+- 可禁用服务项
+- 本助户
+- AMD External Events Utility
+- 搜卖应用
+- 程序和动
+- 控期面版所有控制面板质程水和功
+- 在程序和动中提家
+- 控期面服主页
+- 卸载或更改程序
+- 查看已安装的重制
+- 若要那程序，请从列表中格其选中，然后单击”验，“改“或”修。
+- 1.91MB
+- 启用或关闭windows功船
+- 名称
+- 发布者
+- 安验时间
+- 大小
+- 版本
+- 28
+- 58.3 MB
+- GameSDK Sevice
+- ASUSTek COMPUTER INC
+- 2025/12/27
+- 13.1 MB 1.0.5.0
+- Microsoft.NET Rantime -8.0.13 (x64)
+- Microsoft Corporation
+- 2025/12/27
+- 98.3 MB 8.0.13.34516
+- Microsoft Edge
+- Microsoft Corporation
+- 2025/12/28
+- 143.0.3650.96
+- Microsoft OneDrive
+- Microsoft Corporation
+- 2025/12/27
+- 456MB 25.222.1112.0002
+- V2./27
+- Microsoft Visual C++2005 Redistributable
+- Microsoft Corporation
+- 2025/12/27
+- 4.81MB8.0.611B7
+- Microsoft Visual C++2005 Redistributable (x64)
+- Microsoft Corporation
+- 2025/12/27
+- 6.81MB 8.0.61186
+- Microsoft Visual C++2008 Redistributable-x64 9.0.30..
+- Microsaft Corporation
+- 2025/12/27
+- 13.2 MB 9.0.30729.7523
+- Microsoft Visual C++2008 Redistributable-x86 9.0.30..
+- Microsoft Corporation
+- 2025/12/27
+- 10.2 MB 9.0.30729.7523
+- 703 MB
+- Microsott VisualC.. 2010x64 Redistributable-<内网地址，已脱敏>.
+- Microsoft Corporation
+- 2025/12/27
+- 13.8MB 10.0.40219
+- Microsoft VisualC++2010 xB6 Redistributable-<内网地址，已脱敏>..
+- MicrosgftCorporation
+- 2025/12/27
+- 11.1MB10.0,40219
+- Microsoft VisualC+2012Redistributable (pe64)11.0.
+- Microsoft Corporation
+- 2025/12/27
+- 11.0.61030.0
+- Microsot VisualC+2012Redistributable (x86) -11.0.
+- Microsoft Corporation
+- 2025/12/27
+- 11.0.61030.0
+- Microsoft Visual C+ +2013Redistributable (x86)- 12.0.
+- Microsoft Corporation
+- 2025/12/27
+- 17.1 MB 12.0.40664.0
+- Microsoft Visual C2015-2022Redistributable (x64).
+- Microsoft Corporation
+- 2025/12/27
+- 20.6 MB 14.38.33135.0
+- Microsoft VisualC++2015-2022Redistributable (c86)
+- Microsoft Corporation
+- 2025/12/27
+- 18.0 MB 14.38.32919.0
+- Reatek High Definition Audio Driver
+- Reattek Semiconductor Corp.
+- 2025/12/27
+- 6.0.1.7865
+- ROGFAN XPERT4
+- ASUsTek Computer Inc.
+- 2025/12/27
+- 4.02.07
+- ROG Live Senvice
+- ASUSTek COMPUTER NC
+- 2025/12/27
+- 17.6 MB 3.3.16.0
+- Microsoft Corporation产品版本: 25.222.1112.0002
+- 更新思：htps//go.microsoft.com/hwlink/inkso=223554
+- 格动e：https/go.microsot..
+- 大小456M8
+- ASUSTeX COMPUER INC 2025/2/27
+- nunatteat
+- 35.4 MB
+- 硬盘关闭时间设置0关闭快速启动/
+- 3.N卡控制面板设置
+- AURA liahtina effect add-on
+- 是人为去修改一下啊
+- ASAUSTeR COMPUIER INC.1202S/2/27
+- 3.66 MB
+- 行17.列1507个字符
+- 160%
+- Wirdowes (CRLF)
+- UTT-
+- Q搜东
+- 2025/12/20
+- 8:14
+
+## 08:28  `f_0042.jpg`
+
+- FowerSethingsExplorer
+- ubgop
+- setting
+- hadken gad
+- setting:
+- 0e796040-1000-4706-8205-f74208951f51
+- 电源计划类型
+- 24548541-3943-4422-b825-11a784f67907
+- Descriotion
+- 设备空闲编
+- 4fa8b71a-92e5-4726-b531-224559672019
+- 断开连接待机楼式
+- 68±fb289-ee95-47m8-8f58-411588887301
+- subgroup!
+- 特机状态下的同络连接性
+- f15576e9-98b7-4186-b944-eefa664002d9
+- 硬盘
+- ACI Link Pover Maageent -ar/
+- Fossible velues (inden-hexedecimel or string velue - friendly nene-descr):
+- 002d6947-22a1-449c-9688-f91c70521c60
+- 0000008
+- 最大电量水平
+- 51dea55e-b038-4bc4-9910-eacf37be5ec8
+- 1-000001-是
+- 在时国后关闭硬盘
+- 67382c4-8885-4842-0164-948e769756e
+- Subgroug/ setting 0utps:
+- 硬盘中司
+- Bee3c6ee-bb94.4adg-bbee-ed3195efc663
+- fc23415e-7e05-4911-5a71-780331f1c254/0e79600b-100d-4706-3205-f7020a051f51
+- Secondury Bme Ill Tioout
+- dsds5efd-c1ff-424e-9dc1-441be7a33818
+- Default value fur schenes:
+- ：AC-
+- 平：ACo是
+- Priary MeIle Tineoat
+- 0639510a-e56d-4345-6af2-b9f32f026309
+- da060367-53fe-4fbc-825e-5220069d2456
+- ：AC-
+- ANCILinkPower Managenent-Adaptive
+- Sacondary Mm Power State Transitius Lateney Telerta
+- dc9e238-6de9-49e3-92cd-Bc2b4946b472
+- MMe3OPZ
+- Fc737206-a028-4368-8797-15e9041f2cca
+- Prinury Me Foeer State Traition Lateney Talersnee
+- c95074d-48e7-4b65-8359-564131d0c88e
+- Internet Eaplorer
+- JSipt计器率
+- 4c793e74-8264.42e1-8743-7a002fs23ccd
+- 盛面背设置
+- 灯灯片能触
+- 节就模式
+- 389dce90-Def4-4119-9921-at51f512fef4
+- 无线适配器设置
+- 1206ebe6-5ad6-4636-95b0-3217efa67c1a
+- 旧C迁
+- 1a34b0c3.7e6b-442e-0908-64b6ef378e84
+- 允许离开式国
+- 254fa149-5401-4736-05a0-1a3785b8187
+- 在出时间后
+- 2546c1d0-360e-40c5-9400-f2b6701444da
+- 无人曾与系结眼起时
+- 7c4a2fs-247c-44e5-b070-31e075a2ca0
+- 允许晨台插银
+- 54ac6425.73ce-41a6-8e9f-6363ba21b470
+- 在时国后体服
+- 907815ac-7ee4-497e-8mas-515a0tf02364
+- 允许使用系统所重的酯
+- A40195f5-8225-4708-8012-041369766e2
+- 允许得机状态
+- aofc2519-360s-4c2a-94ra-171b0ed546ab
+- 允许使用唤能定时器
+- b030710a-0608-4d90-8a02-0242b4ac006d
+- 允许在远程打开的随况下进入睡眠状态
+- 14c1d4c8-05cc.4303-083e-fc51215c504d
+- Hah Selootiv Susnil Timout
+- 0538631-278-4100-02f4-B20134970643
+- 153选择性暂设置
+- 45e6b7a6-5afs-4782-a504-510b8fa7e226
+- Setting 10C n 4l1 TD
+- a58c844a-281b–4631-a522-5c744ed4e678
+- 188 3 Lin Power Mngaent
+- d4e98f31.5ffe-4ce2-be31-1b38b384c809
+- 空用量系
+- 执行要求的纯那读不的拍间
+- 3366bc41-7e98-4e03-634e-ec0f5f2b238e
+- 20合并时
+- C36f0e04-2908-4a78-0c0e-834fc2c2433
+- c420750a-083a-4840-a98f-2cf32a490828
+- 058217e-10c7-4ef0-8554-f04b6f5c0545
+- aetive
+- 它能差到差不多得有个20帧
+- Apply Save
+- Unhide all Import.  Export
+- Q搜索
+- 2025/12/28
+- 8:15
+
+## 08:30  `f_0043.jpg`
+
+- 新建文本文档tat
+- 文件
+- 编直看
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划一减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Fvente LItility
+- AMD Provisio
+- PowerSettingsExplorer
+- ubyoup
+- setting
+- hide
+- setting:
+- 解律要密码
+- 以上两项仅AM
+- 电源计划类型
+- Deseriptioni
+- 设备空用路
+- 计从，
+- 断开连接件机模式
+- subgroupi
+- Edge
+- Diagnostic Po
+- none
+- 待机状态下的络连接性
+- 硬盘
+- ACI Linh 2ower Maagent -MI/I
+- Possinle values (inoex- hexadecinal or string value friere
+- Print Spooler
+- 最大电重水平
+- 在此时同后关闭硬盘
+- Subgroup/ 5etting 0uEDs:
+- fea3413e-7e05-4911-9a73-700331f1c294/ 0e796b00-100d-47d6-1
+- 硬盘脉中购时间
+- Program Com
+- Secondury me Iil Timeoct
+- Defult value for schemes:
+- 平：AC=是
+- rrinery Me IeTineout
+- ACI Link Pover Menageent - Adaptive
+- ：AC-是
+- SysMain系统
+- Sacondary M Power Stat Transitian Lataey Toleranc
+- MMASOPHE
+- Windows Sea
+- Prinary MMe Fer State Transi tien Lateney Taleraooe
+- Internet Eaplorsr
+- JSeript计时器频案
+- 点面背暴设置
+- 幻灯片能
+- EDGE浏览器服
+- 无线适配器设置
+- 节能模式
+- 旧 RTC迁移
+- GPU加速计划
+- 允许图开式编
+- 在时间后
+- 无人参气系统眠超时
+- 2.修改电源计划
+- AMD异类线程
+- Edit possilble values.
+- INTEL异类线
+- antive
+- schene muid
+- schene se AC vele
+- 硬盘关闭时间
+- 38104222-F694-41f0-5685-千f5002600f2e
+- 平商
+- ac5e7fda-8bf-4296-9a85-a6e23abc635c
+- 高性能
+- a1841301-3541-4fab-0c81-f71556f20b43
+- 节能
+- 3.N卡控制面板
+- 那么这个软件的话呢
+- Unhide all Import.Export.
+- 行25.13587个字箱
+- 160%
+- Wndeves (CRLF)
+- UTT-
+- Q搜索
+- 2025/12/20
+- 8:15
+
+## 08:33  `f_0044.jpg`
+
+- werSettingsExplorer
+- ubgoup
+- setting
+- hid
+- Setting:
+- 快财对期网
+- 电源计划类型
+- Destription:
+- 设空闲
+- 计机从明表吧，生可以定。
+- 断开连接待机绩式
+- subgroup:
+- none
+- 待机试态下的同络连接性
+- 硬盘
+- AC Link Pover Maaguent -xIm/DI
+- Possible values (index - hexadecinel or string velue - friendly nane -oescr):
+- 最大电重水平
+- 在时国后关试硬盘
+- supgroup/ Setting 0utDs:
+- 硬款中时司
+- fea3413e-7e05-4911-9a71-780331f1c294/0e796b00-100d-4706-a205-f7020aa51f51
+- Seconiuy Mme Ille tieout
+- Default value for scbenes:
+- 性验：AC-点
+- 平：AC=是
+- Priaery WMe IEle Tineout
+- ACI Link Power Manngont -Adaptive
+- ：AC=是
+- Sacondury Me Power State Tranxition Lateaey Talarance
+- MMe SOPPE
+- Friaury MMe Fover State Transitien Latenry Tolersooe
+- Internet Baplorer JaSeript 计日器案
+- 点面背界设赁
+- 幻灯片能映
+- 无线适配器设置
+- 节能模式
+- 睡眠
+- 旧C迁移
+- 允许离开楼式期
+- 在出间后样联
+- 无人与系眠国时
+- 允许混会插职
+- Edit possible values
+- power sebene
+- aative
+- schne gid
+- ACvalue
+- 38104222-f654-41f0-9685-ff50026edf2e
+- 平商
+- 高性能
+- ac5e74da-8Bof-4a96-5a85-a6e23aac635c
+- a1841300-3541-4Fab-0c81-f71556f2804a
+- 书能
+- 不再做过刀过多的一个介绍了好吧
+- ^英0
+- 2025/12/28
+- 8:15
+
+## 08:36  `f_0045.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- PowerSettingsExplorer
+- suberoup
+- setting
+- setting:
+- 腊时需赛密码
+- 电理计划卖型
+- Descriptlon:
+- 占用（句柄）
+- 设督空市第路
+- 断开连播待机模式
+- Sutprao:
+- 待机状态下的网络连缩性
+- Posstble values (Index -hexadecimal ar string value - frlendly name-descr):
+- 硬盘
+- ANCT Link Fower Managone
+- 最大电量水平
+- 1-0000001是-是
+- 在此时间后关闭硬盘
+- sutroue/settinets:
+- 硬盘脉中忽时间
+- fea3413e-7e05-4911-9871-700331f1c294/0e796b0b-180d.4706-8205-f782d8851151
+- Sacondory WMe Idl.Tin
+- Default value for schenes:
+- 生：AC=是
+- 中：AC=
+- Primury Mm。IlTinon
+- ：AC
+- 资源
+- MCT Lisl Fower Mangun
+- Sendury MMe Fover Ste
+- SVHOPPNE
+- Prinary Mvm. Pover State
+- IaternatBplarerJarSeript0
+- Eda possible walues.
+- powar sohemes
+- aetive
+- schent guid
+- sebe De AC valor
+- 181b4222-f694-41f0-9645-ffsbb2600f2e
+- 平衡
+- BcSe7Fdo-e0bf-4a96-5a4s-06e21aac615c
+- 高性配
+- a1841388-3541-4fa0-bca1-f71556f2004a
+- 墙自带杀软
+- CPU更好发挥
+- （大小核调度）
+- Unhide alImport..  Export
+- 硬盘关闭时间设置0关闭快速启动/休眠
+- 3.N卡控制面板设置
+- 我们打开之后
+- 25列13507个字符
+- 160%
+- Wndowes (CRL)
+- UTF-8
+- Q搜索
+- 2025/12/2B
+- 8:15
+
+## 08:38  `f_0046.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS户带干田担应职条而白户动/法白划→试小公上用(与插）
+- 可禁用服务项
+- PowerSetingsExplorer
+- AMD External Eve
+- abgop
+- aettine
+- setting:
+- 时得要出网
+- AMD Provisioning
+- 电源计划换型
+- Descrtptiont
+- 设备立用解期
+- 断开连核待机模式
+- subgroup:
+- 以上两项仅AMDCI
+- none
+- 律机试态下的问络连接性
+- Possible values (index hexedecimalor string velue.friendly nane descr):
+- 硬盘
+- ACI Link Power Managee
+- Diagnostic Policy
+- 大电量水平
+- 在此时间后关团硬
+- Subgroup / Setting Guos:
+- 硬盘称中起时词
+- Print Spooler 打E
+- Sacondury Mme Ila Tine
+- Default velue for schenes:
+- 验：AC-
+- 平：AC-是
+- Triaery Mme IEle Tineoo
+- ACT Link Pover Mnage
+- Program Compati
+- Secondury Mm. Power St
+- MeSOPHE
+- SysMain系统自动
+- Priaery Mo Foer Stete
+- Internt BaplorerJwaSeript 计B器频
+- Edit possible values
+- Windows Search
+- pover arhenes
+- wtiva schne guld
+- sehene sne
+- ACvalae
+- EDGE浏览器服务项
+- 381b4222-f694-41fe-9685-ff5bb26edf2e
+- 平衡
+- 8c5e7f08-e80f-4896-9085-86e2388c635c
+- 高性粉
+- a1841388-3541-4fab-bc81-473556f20b40
+- GPU加速计划N
+- 2.修改电源计划-高
+- AMD异类线程调度
+- INTEL异类线程调
+- 硬盘关闭时间设置
+- 3.N卡控制面板设置
+- Appiy
+- Save changed setin
+- Unhide all Import. Export.
+- 把这个框框拉开
+- 行25，列13587个字
+- 160%
+- Wndowes (CRL)
+- UTT-8
+- Q搜索
+- 2025/12/28
+- 8:15
+
+## 08:40  `f_0047.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS户带干用积应照条质白户动/法白+划→小公上用(句插）
+- 可禁用服务项
+- PowerSetingsExplorer
+- AMD External Eve
+- uibgop
+- setting
+- hic
+- setting:
+- 唤期要主码
+- AMD Provisioning
+- 电源计划模型
+- Descript1om:
+- 设备立用解期
+- 断开连接待机模式
+- subgroug:
+- 以上两项仅AMDCI
+- none
+- 律机试态下的同络连接性
+- Possihie vlues (index- hexadecimel or string velutfriend】
+- 硬盘
+- ACI Linh Poer Maageent -X/I
+- Diagnostic Policy
+- 最大电量水平
+- 在此时间后关闭硬盘
+- Subgroue/ Setting duios:
+- 硬盘标中起时同
+- fea3413e-7e05-4011-5a71-10031f1c294/0e796bdb-100d-47d6-a2
+- Print Spooler 打E
+- Sacondury Mme Iil Tineout
+- Default value for schemts;
+- 题：AC-是
+- 平：AC-是
+- rrinury MMe Iile Timeour
+- ACT Link Pover Manageent - Adaptive
+- 1AC-
+- Program Compati
+- Serondsy MmPower StateTranition Latency Tolrnc
+- MASOPE
+- SysMain系统自动
+- Priaery Mme Foer Stete Transitian Leteney Telereaoe
+- Internt Baplorr JwSeript 计B器频
+- Edit possible values.
+- Windows Search
+- aetive schne guid
+- sehene Mme
+- ACvulae
+- EDGE浏览器服务项
+- 383b4222-f694-41f8-9685-ff50026edf2e
+- 平衡
+- 8c5e7f08-e80f-4896-9885-86e2388c635c
+- 高性轮
+- GPU加速计划N卡
+- a1841388-3541-4fab-8c81-171556f20b48
+- 节能
+- 2.修改电源计划-高
+- AMD异类线程调度
+- INTEL异类线程调
+- 硬盘关闭时间设置
+- 3.N卡控制面板设置
+- Apply Save changed setings as script.
+- Unhide all |Import Export.
+- 行25，列13587个字符
+- 160%
+- Windoves [CRL)
+- UTT-
+- Q搜索
+- 2025/12/20
+- 8:15
+
+## 08:42  `f_0048.jpg`
+
+- 新建文本文档
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS户共干用积度/照条质白户动/医炫白世+划→减小公上田(与插）
+- 可禁用服务项
+- PowerSetingsEplorer
+- AMD External Eve
+- udgop
+- wetting
+- hic
+- setting:
+- AMD Provisioning
+- 允许节流就态
+- 针对！类处理器电源效军的处理器性能排升时间
+- Description:
+- 处理器性建第编
+- 计机理明以容时，用以动很。
+- 针对第1类处理器电源效深的处理器性系低第
+- subgroug!
+- 以上两项仅AMDCI
+- none
+- 长封运行线理的理器能系结下国
+- Possihie values (index- hexadecimel or string velutfriendl
+- 停用已停用性能状态的觉理器性能核心
+- Diagnostic Policy
+- 针过第！类处理器电源效室停间已停用性能状态的处理器性能核心
+- 处理器性能增
+- Subgroug / setting duios:
+- fea34138-7e05-4011-5a71-700331f1c294/ 0e796bdb-100d-47d6-a2
+- 处理器性能提开第
+- Print Spooler 打E
+- 针对1类处理器电源效军的处理器性配提升第
+- Default velue for schemts:
+- 延物度提示处理器源性新前选项
+- 注：AC-
+- 平：AC-是
+- 针对篇！类处理器电源效案的迟触感度提示处理器能量性能首选项
+- 1AC-
+- Program Compati
+- 针对处理器彩效第2典的延迟验感度提示处理器性能首选项
+- 处理器用图值
+- SysMain系统自动
+- 处理器性院内核休止分值
+- 必理器性时间检宣
+- 理器忙闲
+- Windows Search
+- 短时间适行线程的处理器件系结构下
+- 小核心的WPS低效室分数
+- EDGE浏览器服务项
+- 处理器用置禁用
+- 处理器资预优先级
+- 第1类处理器电源效军的处理器资源优先级
+- GPU加速计划N
+- Edit posible walues.
+- 20we sbes
+- 2.修改电源计划-高
+- wotive scbene guid
+- sohee s AC velne
+- AMD异类线程调度
+- 8304222-F694-41f0-9685-fF5002600f20
+- 平商
+- 8c5e7f0a-080f-4896-9a05-a6e23a8<635c
+- 高性就
+- INTEL异类线程调
+- a1841308-3541-4fab-Dc81-f72556f2064a
+- 节能
+- 硬盘关闭时间设置
+- 3.N卡控制面板设需
+- Apply Save changed setings as script.
+- Unhide all |Import Export..
+- 翻到我们的一个处理器的啊
+- 行25，列13587个字符
+- 160%
+- Windoves [CRL)
+- UTT-
+- Q搜索
+- 2025/12/21
+- 8:15
+
+## 08:46  `f_0049.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS自共于用积度/服条质白户动/炫白世土划→减小公上田(与插）
+- 可禁用服务项
+- PowerSettingsExplorer
+- AMD External Eve
+- setting
+- hic
+- setting:
+- 电技轻和盖子
+- 合上盖子播作
+- AMD Provisioning
+- 电源技经接作
+- Descriptio:
+- 用按钮/盖子强制关机
+- 定针1模址理电团险率提开社理据的性检本之是的化阅值上
+- 增眠按短接作
+- subgroug:
+- 以上两项仅AMDCI
+- 打开盖子楼作
+- 上理电
+- [开验]蒸单电源接品
+- Range,units;
+- .100%
+- Diagnostic Policy
+- PCI Bayress
+- 创接状态电源管理
+- Subgroup/ Setting GuIos:
+- 处理器电源管理
+- 处理器性能提国值
+- 54533251-82be-4824-96c1-47b6074000e/86cadf8e-64ed-448a-09
+- 针戏第！类处理器电源效率的处理器性能操升阀值
+- pefault value for schenes:
+- Print Spooler 打E
+- 爱理器性候核心做置最小核心数量
+- ：AC-60
+- ：AC-68
+- 针对第1类处理器电源效军的处理器性能核心核盟最小核心数量
+- ：AC-68
+- Program Compati
+- 处理器性能低阅值
+- 针对第！类处理器电源效军的处理器性能体低值
+- 混合包含区域重要买用工具百分比
+- SysMain系统自动
+- 处理器限制计数
+- 周开时第！类处理器电原效案的始性能
+- 处理器性能内核体止并发调值
+- Windows Search
+- 处理器性能核心被置增加时间
+- 处理器彩性能选项旅略
+- EDGE浏览器服务项
+- 针对第1类处理器电源效深的处理器能源性能首选项铺
+- 针对简2类处理器电薄效军的处理器能源性能盖选项略
+- 允许节流状态
+- GPU加速计划N号
+- Edit poesible values.
+- 2.修改电源计划-高
+- wotive sobee puid
+- soheae bae AC valne
+- AMD异类线程调度
+- 38104222-1694.4118-9685-ff5002680f2e
+- 平衡
+- 60
+- 0C5e7f08-e80f-4496-5085-a6e2308635
+- 高性款
+- 60
+- INTEL异类线程调
+- a1541388-3541-4fab-0c81-f71556f20b4a
+- 节能
+- 60
+- 硬盘关闭时间设置
+- 3.N卡控制面板设置
+- Unhide all |Import Export.
+- 这下面的话有几个勾啊
+- 行25.列13587个字箱
+- 160%
+- Windoves (CRLF)
+- UTT-6
+- Q搜索
+- 2025/12/20
+- 8:15
+
+## 09:40  `f_0050.jpg`
+
+- 新建文本文档tt
+- 文件
+- 编查看
+- 系统优化
+- EDVSE
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划一减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packages Service
+- 以上两项仅AMDCPU才有
+- Diagnostic PolicyService系统自
+- 应用
+- 文档
+- 设置
+- 文件夹
+- 照片
+- PrintSpooler打印机服务没打印
+- 最佳匹配
+- Program Compatibility Assistan
+- 疑难解答设置
+- 不桥设置
+- SysMain系统自动维护服务影响
+- 设置
+- 疑难解答设置
+- 系设置
+- WindowsSearch系统搜索检索肌
+- 更改系统声目
+- 副除cookie或脸时文件
+- EDGE浏览器服务项修改/硬盘碎片
+- 打开
+- 更改用户帐户控制设置
+- GPU加速计划N卡A卡都有！！
+- 2.修改电源计划-高性能/卓越性能
+- AMD异类线程调度策略/异类短运
+- INTEL异类线程调度策略/异类短运
+- 硬盘关闭时间设置0关闭快速启动
+- 3.N卡控制面板设
+- 我们记得在Windows加s啊
+- 行29.列1507个字
+- 11点
+- 2店
+- 3电
+- 6 Diana
+- 7垫
+- 160%
+- Windovs [CRL)
+- UTT-
+- Qdiaal
+- 入中
+- 2025/12/20
+- 816
+
+## 09:44  `f_0051.jpg`
+
+- 新建文本文档t
+- 文件
+- 查看
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioninq Packaqes Service
+- 计达
+- 控期面版所有控制面板项电理选项，编辑计结设置
+- 搜索控制面板
+- 更改计划的设置：高性能
+- 选择帮望计算机使用的狂能设置和量示设置
+- 关团品示路
+- 15分钟
+- 使计算机进入理银状态：
+- 从不
+- 更高设电理设置门
+- 还罪武计动的默认设置(B)
+- 保存预改
+- 硬益天材时间设吉U天团快速后动/休眼
+- 3.N卡控制面板设置
+- 找到这个位置啊
+- 629.列1507个字
+- 160%
+- Windows (CRL)
+- UTT-
+- Q搜东
+- 2025/12/28
+- 816
+
+## 09:54  `f_0052.jpg`
+
+- 新建文本文档
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划一减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packaqes Service
+- 计达设
+- 控面版所有控制面板项电规选项编计设置
+- 电深达质
+- 面设置
+- 选择你要白定文的电图计划，然后选择你盟计置机整理的
+- 电漂设置。
+- 高性船活动
+- 日在此时间后关闭硬
+- 国nterne服定关避量的硬金驱动处于非活动状态护的间
+- 国面最设置
+- 无线适配需设置
+- 国USB设置
+- E PCI Foxpress
+- 国处理期电源管理
+- 国量示
+- 还原计划默认值R）
+- 血用(A)
+- 硬益天团时间设置U天团快速后动/休眠
+- 3.N卡
+- 然后我们这里有一个硬盘的关闭时间
+- 行29.列1507个字符
+- 160%
+- Windowes (CRL)
+- UTT-8
+- Q搜索
+- 8:16
+- 2025/12/28
+
+## 10:40  `f_0053.jpg`
+
+- 新建文本文档址
+- 文件
+- 编查看
+- 系统优化
+- 1.卸载WINDOWS自带无用程序/服务项自启动/系统自带计划→减少后台占用（句柄）
+- 可禁用服务项
+- AMD External Events Utility
+- AMD Provisioning Packages Service
+- 以上两项仅AMDCPU才有
+- DiagnosticPolicyService系统自带诊断检测服务帮不到忙还占用后台资源
+- PrintSpooler打印机服务没打印机可以禁用
+- ProgramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎片整理（WIN10/WIN11自启）/关闭防火墙自带杀软
+- GPU加速计划N卡A卡都有！！！
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略→CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略→所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠-
+- 3.N卡控制面板设置
+- 因为n卡的话
+- 行30，列11582个字符，共507个
+- 160%
+- Windovs (CRLF)
+- UT-8
+- Q搜素
+- 2025/12/20
+- 8:17
+
+## 11:02  `f_0054.jpg`
+
+- 新建文本文档tt
+- 文件编 查看
+- AMU Provisioning Packages Service
+- 以上两项仅AMDCPU才有
+- DiagnosticPolicy Service系统自带诊断检测服务帮不到忙还占用后台资源
+- PrintSpooler打印机服务没打印机可以禁用
+- ProgramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎片整理（WIN10/WIN11自启）/关闭防火墙自带杀软
+- GPU加速计划N卡A卡都有！！！
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略一CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略→首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠
+- 3.N卡控制面板设置
+- 到底要不要关掉啊
+- 31.列1591个字符
+- 160%
+- Windowes (CRL)
+- UT-8
+- Q搜素
+- 2025/12/28
+- 8:17
+
+## 11:12  `f_0055.jpg`
+
+- 计算机营理
+- 文件(内)提作(A)值看(V)能H)
+- 计算机银本）
+- 名称
+- 提作
+- 系统工具
+- 任务计好程序
+- 自系统工具
+- 计算机理（本地
+- 件资看
+- 股务和应用程序
+- 更多作
+- 共享文件夹
+- 本结用户和组
+- 帮不到忙还占用后台资源
+- 性能
+- 设备管理
+- 品服务和应用程序
+- 金测服务基本上帮倒忙
+- allen
+- 可久了容易卡顿
+- 叟索可以禁用
+- IN11自启）/关闭防火墙自带杀软
+- SETTING修改策略→CPU更好发挥
+- 所有处理器
+- 一首选高性能处理器（大小核调度）
+- 硬品大内的可设宣大天速后勾体眠
+- 3.N卡控制面板设置
+- 像主播的话
+- 32.列1591个字符
+- 160%
+- Windowes (CRLF)
+- UTF-8
+- Q搜东
+- 810
+- 2025/12/20
+
+## 11:42  `f_0056.jpg`
+
+- 新建文本文档t
+- 文件编
+- 查看
+- AMD ProvisioningPackages Service
+- 以上两项仅AMDCPU才有
+- PrintSF
+- 文件( 操作(A)查看(V)
+- 帮助(H)
+- 计算机管理（本地）
+- Microsot虚拟整动器枚举器
+- 操作
+- Prograr
+- 系统工具
+- NDIS虚拉同络适配器枚举器
+- 任务计划程序
+- PCExpress橙编口
+- 设备管理器
+- 国事件查看
+- PCExpress编□
+- 更多操作
+- SysMail
+- 共事文件夹
+- 本地用户和烟
+- 性能
+- 应用
+- 文档
+- 设置
+- 文件夹
+- 设备管理出
+- 照片
+- Windov
+- 盘管理
+- 服务和应用程序
+- 未找到cmd的结果
+- EDGE浏
+- GPU加通
+- 2.修改电
+- AMD异
+- INTEL异
+- 硬盘关间
+- 3.N卡控
+- 就是需要去打开一个CMD的
+- 行32.列1591个字符
+- 11明的
+- 2出名的
+- 3层面的4沉默的
+- 5才买的
+- 96出门的7面的
+- 160%
+- Windowes (CRLF)
+- UTT-8
+- Qcmd
+- 8:18
+- 2025/12/20
+
+## 11:46  `f_0057.jpg`
+
+- 新建文本文档tt
+- 管理员：命令提示符
+- Microsoft Windows [版本10.0.26200.6584]
+- (c）MicrosoftCorporation，保留所有权利。
+- ES
+- <用户目录>>BCDEDITY
+- 设备管理器
+- 更多操作
+- alleos
+- PC标主机CPU桥
+- 硬盘关
+- PC标准主机CPU桥
+- PC标准主机CPU析
+- PO标准主机CPU桥
+- 3.N卡控
+- PO标准主机CPU桥
+- PC标准主机CPU桥
+- PC标主机CPU桥
+- UMBus Root Bus Enumerator
+- 复合总线收学器
+- 高精度事件计时器
+- 输入相关的一个指定级
+- 32.列1591个字符
+- 160%
+- Windowes (CRLF)
+- UTT-8
+- Q度索
+- 英0
+- 8:10
+- 2025/12/20
+
+## 12:12  `f_0058.jpg`
+
+- 新建文本文档tat
+- 文件编查看
+- 管理员：命令提示符
+- AMD Provisioning Packages Service
+- MicrosoftWindows[版本10.0.26200.6584]
+- (c）MicrosoftCorporation，保留所有权利.
+- 以上两项仅AMDCPU才有
+- ELOS
+- <用户目录>>BCDEDIT /SET USEPLATF
+- 操作成功完成。
+- DiagnosticPolicyService系统自带诊断检测服务帮不到忙还占用后台资源
+- <用户目录>>BCDEDIT /SET USEPLATF
+- 操作成功完成。
+- PrintSpooler打印机服务没打印机可以禁用
+- <用户目录>>BCDEDIT /SET DISABLED
+- 操作成功完成。
+- ProgramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- <用户目录>>
+- alleos
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎片整理（WIN10/WIN11自启）/关闭防火墙自带杀软
+- GPU加速计划N卡A卡都有！！！
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略→CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠
+- 3.N卡控制面板设置
+- 行32列1590个字符
+- 160%
+- Wirdovs (CRL)
+- UT-8$
+- Q东
+- 2025/12/20
+- 8:19
+
+## 12:52  `f_0059.jpg`
+
+- 新建文本文档tt
+- 理命令报示符
+- Hicrosoft Windows [版本10.0.26208.6584】
+- (c)MicrosoftCorporation.保留所有权利.
+- H海技AMDCPU车
+- Els
+- <用户目录>>BCDEDIT /SET USEPLATFORMTICK NO
+- 操作成功完成。
+- a业Nk务到n止与用合资源
+- <用户目录>>BCDEDIT /SET USEPLATFORMCLOCK NO
+- 操作成功完成。
+- <用户目录>>BCDEDIT /SET DISABLEDYNAMICTICK YES
+- 操作成功完成。
+- FurLuannlMyAantee票B上家
+- <用户目录>>
+- SyMan统自小生护童标响出通程开机时自久了容基卡场
+- IDE进/信研理（WNIOWIN计目G火墙自带杀软
+- GPIHUNEAII
+- CPU更好发挥
+- （大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠
+- 3.N卡控制面板设置
+- AMD可以关闭的服务项
+- BCDEDIT/SETUSEPLATFORMTICKNO
+- BCDEDIT/SETUSEPLATFORMCLOCKNO
+- BCDEDIT
+- 那么系统的优化大概就这么多啊
+- 行28.列19705个字0
+- 160%
+- Wirdowes (CRL)
+- UTT-
+- Q索
+- 入中
+- 2025/12/21
+- 8:19
+
+## 13:08  `f_0060.jpg`
+
+- 新建文本文档tt
+- 文件 编查看
+- DiagnosticPolicyService系统自带诊断检测服务帮不到忙还占用后台资源
+- PrintSpooler打印机服务没打印机可以禁用
+- ProgramCompatibilityAssistantService兼容性检测服务基本上帮倒忙
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎整理（WIN10/WIN11自启）/关闭防火墙自带杀软
+- GPU加速计划N卡A卡都有！！！
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略一CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略一首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠-
+- 3.N卡控制面板设置
+- AMD可以关闭的服务项
+- BCDEDIT/SETUSEPLATFORMTICKNO
+- BCDEDIT /SET USEPLATFORMCLOCKNO
+- BCDEDIT/SET DISABLEDYNAMICTICK YES
+- 推荐一个软件（俄罗斯技术软件）XBOO
+- 38.列21725个字符
+- 160%
+- Wirdoves (CRL)
+- UTT-8
+- Q搜索
+- 2025/12/20
+- 8:19
+
+## 13:14  `f_0061.jpg`
+
+- 新建文本文档tt
+- 文件 编 查看
+- PrintSpooler打印机服务没打印机可以禁用
+- Program Compatibility AssistantService兼容性检测服务基本上帮倒忙
+- SysMain系统自动维护服务影响硬盘速度开机时间久了容易卡顿
+- WindowsSearch系统搜索检索服务不用WIN+S搜索可以禁用
+- EDGE浏览器服务项修改/硬盘碎整理（WIN10/WIN11自启）/关闭防火墙带杀软
+- GPU加速计划 N卡A卡都有！！！
+- 2.修改电源计划-高性能/卓越性能亦可-使用POWERSETTING修改策略→CPU更好发挥
+- AMD异类线程调度策略/异类短运行线程调度策略一所有处理器
+- INTEL异类线程调度策略/异类短运行线程调度策略→首选高性能处理器（大小核调度）
+- 硬盘关闭时间设置0关闭快速启动/休眠
+- 3.N卡控制面板设置
+- AMD可以关闭的服务项
+- BCDEDIT/SETUSEPLATFORMTICKNO
+- BCDEDIT/SETUSEPLATFORMCLOCKNO
+- BCDEDIT/SET DISABLEDYNAMICTICKYES
+- 推荐一个软件（俄罗斯技术软件）XBOOSTERs
+- 行38.列26731个字符
+- 11是2说
+- 3上
+- 4三
+- 5时
+- 6四7+
+- 190%
+- Wndcwes (CRL)
+- UT-$
+- Q搜索
+- 2025/12/28
+- 8:20
+
+## 13:32  `f_0062.jpg`
+
+- 设置
+- a 臣找设置
+- Administrator
+- 个性化>任务栏
+- 本地账户
+- 任务栏质
+- 显示或路量示在任务栏上的按钮
+- 系统
+- a索
+- 任务管理器
+- 键入要搜索的名称发布者或
+- 搜索框
+- 蓝牙和其他设备
+- 启动应用
+- 运行新任务
+- √启用
+- 任务视图
+- 网络和 Internet
+- 上次BO5所用时
+- 个性化
+- 小组件
+- 名称
+- 发而者
+- 后动影响
+- 应用
+- AMDNoiseSuppression
+- 已民用
+- 未计量
+- 系统托盘图标
+- 选理可以在系统托查中显示的要标
+- MicrosoftstartFeedProv
+- Microsoft Corporation
+- 已基用
+- RAVCpI64
+- 已底用
+- 的间和语吉
+- 使用吧的量示笔军单图标
+- 85
+- SecurityHeathsystay
+- 已启用
+- Microsoft Corporation
+- 已禁用
+- 总示理出标
+- 未连接键盘时
+- crie
+- 隐私和安全性
+- 其他系统托盘图标
+- 显示国具世系统托虚型标
+- Windows 更新
+- 任务栏行为
+- 任务栏时齐，标记，白动和多个足示器
+- 相关设置
+- 日时间
+- 时这，自动的钟设置，日历是示
+- 通知
+- 来白皮用和系项的段，请打扰
+- Q搜索
+- 2025/12/28
+- 8:21
+
+## 13:36  `f_0063.jpg`
+
+- 设置
+- Q 查找设置
+- ES
+- Administrator
+- 个性化>任务栏
+- 本地账户
+- 任务栏项
+- 量示或险藏量示在任务栏上的按钮
+- 任务管理
+- 键入要度索的名称、发布者或
+- a索
+- 搜索框
+- 启动应用
+- 运行新任务
+- 禁用
+- 目星性
+- 设备
+- 任务视图
+- 上次BCS所用时间：8.9秒
+- ernet
+- 名称
+- 发布背
+- 状志
+- 动影码
+- 小组件
+- AMDNoiseSuppression
+- 已启用
+- 计量
+- MicrosoftStartFeedProv
+- Microsoft Corporation
+- 已禁用
+- 系统托盘图标
+- 选理可以在系统托查中显示的要标
+- RAVCpl64
+- 已民用
+- SecurityHieathSystray
+- 已用
+- Microsoft Corporation
+- 已用
+- 使用的盟示笔菜单图标
+- 触摸键盘
+- 未连接健盘时
+- 全性
+- 其他系统托盘图标
+- 更新
+- 任务栏行为
+- 任别栏时齐，标记，自动的藏和多个足示器
+- 相关设置
+- 日原和时间
+- 时区，白动的钟设置，日历总示
+- 通知
+- 来白应用和系统的繁段，请领打扰
+- 这边忘记跟大家去说了
+- Q搜索
+- 2025/12/20
+- 8:21

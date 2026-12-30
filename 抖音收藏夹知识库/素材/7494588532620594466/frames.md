@@ -1,0 +1,875 @@
+# 画面逐帧 · 跟着学，开学在同门面前装个大的😎
+
+- 原链接：https://www.douyin.com/video/7494588532620594466
+- 有效画面：18 帧（均匀采样 + 场景切点，dHash 去重）
+
+## 00:00  `f_0001.jpg`
+
+- 互联网学真东西系列』期
+- 研究生
+- 刚入组怎么展现实力
+
+## 00:04  `f_0002.jpg`
+
+- Q1：一次性安装专业软件
+- Q2:无痛阅读外文文献
+- Q3:高效扩展高关联文献
+
+## 00:05  `f_0003.jpg`
+
+- 剪映怎么做视频模糊-搜索
+- 新建标签页
+- Q都已-搜索
+- 任意常数大于零
+- 综合
+- 视频
+- 用户
+- 直播
+- 任意常数大于零（全网同名）
+- 关注
+- 抖音号：182017554130.9万获费
+- 16.9万粉
+- 抖音号：83760
+- 在读博士，分享读研干货&信息差，全网同名。
+- 马云都没有我的
+- 任意常数大于零
+- 关注
+- 抖音号：508840429670获赞
+- 7粉丝
+- 抖音号：zgx2003
+- 假作真时真亦假，无为有处有还无。
+- 此用户没有填写
+- 蒸鸡蛋_
+- 常嘉
+- 关注
+- 抖音号：10011881.47获赞
+- 52粉丝
+- 抖音号：Ichangshu
+- 任意常数大于零
+- 此用户没有填写简介
+- 任意常数
+- 关注
+- 畅叔
+- 料音号：703544996
+- 1906获赞
+- 95粉丝
+- 抖音号：fuchankelluy
+- 攒够思念就去见面
+- 好久不见，家人们，身
+- 常数
+- 关注
+- 任意
+- 科音号：xcx090116
+- 7.5万获赞
+- 5.3万粉丝
+- 料意号：82673012085
+- 什么十一周
+- 售康快乐第一
+- 任惠
+- 关注
+- 任意数
+- 科童号：42821368538
+- 23.4万肤量
+- 3862粉丝
+- 料号：73284631315
+- 美注我监得这个沙居到底能不德重！
+- 肥中（银量）社会用胶人员。减能编清边缘脑时发具
+
+## 00:06  `f_0004.jpg`
+
+- 发现更多箱彩视频-抖音搜索
+- 任意常数大于零(全网同名）的抖音X
+- Q搜索
+- +关注
+- 2025考研复试宝典
+- 2024复试宝典
+- 2S
+- 193.1万播放
+- 798.8万播放
+- 更新至13集
+- 更新至12集
+- 2024
+- 考研复试
+- i ArEn
+- 10
+- 1.54
+- 200
+- 21s
+- 3x0
+- e (k)
+- 全科研工具库
+- 当导师让你复现师兄图表
+- 收到老师回复
+- 但墨没给综数据
+- 怎么回信
+- 不确定能不能
+- 进复试怎么准备
+- 0何检
+- 2.9万
+- 2372
+- 5.4万
+- 1.6
+- 上百个科研工具的安装市法大合集#
+- 师兄带你科研，画图篇01集，如何…
+- 读研信息
+- 国家线的同学大家尽量跟上这个
+- 宝藏科研工具
+- 2025考研复试
+- 20
+- 2D25考研复试
+- 让ds的深度思型
+- 带大家完整的走一
+- 复试打分表
+- 夸克深度思考
+- 复试当天全流程
+- 1.0万
+- 1.2万
+- 666
+- 1206
+- 3分钟走一遍复试全流程#研究生复·
+- 面试被问到怎
+- 对着打分表准备复试，才不会越复习
+- AI深度思考锐评抖一大，真敢说啊#·
+- 干货分享
+- 2025考研复试
+- 20
+- 优缺点
+- 选择这个学校
+- Leave it to Manus
+- 研动机
+- 来规划
+- 在哪儿用Manus?
+- 科项目
+- Nn怎么用？
+- 的文献或者书
+- 败了怎么办
+- 有问题要问
+- 复试问到A怎公回
+- 事以座成
+- MANUS使用攻略
+- 包括但不限于这！
+- 9020
+- 1.444
+- 1559
+- 902
+
+## 00:07  `f_0005.jpg`
+
+- 22:20
+- 99
+- 原创
+- 任意常数大于零 任意常数大于零
+- 2025年040622:30 陕 听全
+- 彻底解决科研下载/安装软
+- 件难题
+- 文献工具
+- EndNote
+- EndNote2
+- EndNote 2
+- EndNote 21.5
+- 1.4
+- 1.3
+- EndNote 2 EndNote X
+- EndNote 21.2
+- CAJ Viewer
+- CAJ Viewer 9.
+- CAJ Viewe
+- r9.0
+- r8.1
+- LaTex
+- LaTex 202
+- LaTex 2025
+- 文献翻译
+- ConuTron
+- 任意常数大于零
+- 58
+- 125
+- 15
+
+## 00:10  `f_0006.jpg`
+
+- 99
+- 复制文件地址
+- Crl+Shift+C
+- 微后公众号
+- 属性
+- All-Enter
+- 360压缩
+- 用360压缩打开
+- Bandizip
+- 解压到..
+- 显示更多选项
+- 解压到当前文件夹
+- 解压到MATLABR2024b(64bit)）
+- 2.打开解压后的文件夹，双击打开【R2024b...】进行
+- 装载。
+- >…MATLABR2024b_Windows>
+- 新建
+- 排序
+- 三查看
+- 装载
+- 名称
+- 修改日期
+- 类型
+- 桌面
+- Crack
+- 2024/9/1412:05
+- 文件央
+- R202Vd6ws号：歌件管家2024/9/1412:03
+- 下载
+- 文档
+- 双击查看：装步5CCO
+- 2024/9/1411:21
+- JPG文
+- 四图片
+- 双击查看：帮助中心（各种安装报错处理办法）
+- 2024/3/2412:03
+- Inteme
+- 一步一步带你安装
+- 音乐
+- Inteme
+- 视频
+- lnteme
+- 3.鼠标右击【setup】选择【以管理员身份运】
+- > MATLAB R2024b(64bit)> Setup
+- 在5
+- 新建
+- 排序三查看
+- 名称
+- 修改日期
+- 类型
+- 主文件央
+- installer_ input
+- 20
+- 图库
+- 打开
+- Er
+- license_agreement
+- 20
+- 共享
+- mathworks installation_help
+- 20
+- 桌面
+- 以管理员身份运行
+- mathworks_installation_help_de
+- 20
+- 下载
+- 添加到收藏夹
+- 文档
+- 成产
+- 压缩为ZIP文件
+- mathworks,installation help_fr
+- 20
+- 551
+- 2j.com
+- 图片
+- 复制文件地址
+- Ct
+- mathworks_installation help it
+- 20
+- 音乐
+- 属性
+- mathworks_installation jelpja_JP
+- 20
+- A1
+- 视频
+- mathworks_installation_help_ko_KR
+- 20
+- 360压缩
+- mathworks_instalation help zh_CN
+- 20
+- Bandizip
+- 此电脑
+- readme
+- 20
+- 6显示更多选项
+- 网络
+- setup
+- 20
+- 软件管家
+- 1221 2.4万
+- 563
+
+## 00:12  `f_0007.jpg`
+
+- wave was found to be 113.5 and 133.2 MHz for the SAW devices
+- on the flexible glass with wavelengths of 24 μm and 20 μm,
+- respectively, while that decreases to 109.5 and 129.4 MHz on the
+- rigid substrate. As these devices on different substrates were
+- fabricated at the same time under the same conditions, the
+- higher resonant frequencies are believed to be due to the high
+- acoustic velocity in the flexible glass or the thinner substrate
+- and a
+- (mass loading effect). All the devices have the amplitude of the
+- resonant peaks over 20 dB, demonstrating their potential for
+- applications in electronics, communications and sensors. The
+- 英语太差读的太慢
+- rest
+- relec-
+- ge of a
+- to
+- tlose on rigid glass, therefore they are more suitable for
+- owing
+- FT-electronic applications.
+- The thickness of the ITO layer and the annealing tempera-
+- nts.As
+- ture were varied to investigate their effects on the device
+- )were
+- performance. Table 1 sumnarizes the influence of the ITO
+- DJ002)
+- thickness on the sheet resistance of the ITO fi lms. The average
+- ogether
+- sheet resistance decreases from 20.7 Ω -1 to 6.7 Ω -1 when
+- estrain
+- the ITO thickness is increased from 250 nm to 750 nm. With the
+- t to the
+- increase in ITO thickness, the power transmission properties of
+- ta were
+- the devices (not annealed) improve significantly as shown in
+- sshown
+- Fig. 6(a). The insertion loss of the resonance decreases from
+- to bend
+- ~-52 dB to ~-39 dB (the signal amplitude increases) when the
+- bly, and
+- ITO thickness is increased from 250 nm to 750 nm. Further-
+- ected to
+- more, the effective electromechanical coupling coefficient (kef2)
+- F power
+- strain is
+- o imple-
+- Table 1 Summary of the ITO films and characteristics of the SAw
+- of the
+- devices with the ZnO layer annealed at 20o C
+- ITO thick.
+- R□(Ω□-)
+- R□(Q□)
+- f (MHz)
+- ken²(%)
+- λ (μm)
+- (nm)
+- as-depo.
+- (200°℃)
+- (200
+- 24
+- 250
+- 20.7
+- 10.5
+- 118.8
+- 0.97
+- 5000
+- ices were
+- 11.0
+- 5.6
+- 115.8
+- 1.38
+- 6.7
+- 4.7
+- the rigid
+- 113.8
+- 1.58
+- 20
+- 250
+- 20.7
+- 10.5
+- 139.1
+- 0.78
+- he power
+- 500
+- 11.0
+- 5.6
+- 136.1
+- 1.38
+- oth glass
+- 750
+- 6.7
+- 4.7
+- 133.2
+- 1.54
+- nd 24 μm,
+- J. Mater. Chem. C, 2014, 2 9109-9114 | 9111
+- View Articte Cnine
+- Paper
+- we introduce a unit of microstrain,ataa μs, which is defned
+- as μe = (∆ll) × 1o, where ∆l and I is the change of length and
+- the length of dhe device,
+- The cyelie test of che resonant frequeney of the device
+- (7s0 nm rro, a - 20 μm) under tens of times repeated bending
+
+## 00:14  `f_0008.jpg`
+
+- 22:32
+- 96
+- 豆包>
+- doubao.com
+- 2.测量电阻：用万用表测量两探头接触位置
+- 间的电阻R。
+- 3.计算电阻率：根据公式ρ=R×d，将测
+- 得的R和d代入，即可求得薄膜的电阻
+- 率ρ。
+- 该公式推导基于正方形薄膜测对边电阻的场
+- 景，此时电阻R=
+- 变形后得到ρ = R
+- ×d。若薄膜厚度d未知，需先准确测量d
+- 才能完成计算。
+- 聊聊新话题
+- 3-Piezoelectric Sensors
+- Operating at Very Hig..
+- PDF
+- 详细总结档内容
+- 深度思考中
+- 用户希望我整理一篇关
+- 深度思考
+- 拍题答疑
+- AI生图
+- 飞打电
+- 发消息或按住说话...
+
+## 00:16  `f_0009.jpg`
+
+- 95
+- 豆包>
+- doubao.com
+- 应-电压响应。
+- ●测试条件：管式炉100-900°C温控，氮
+- 压50-200psi，LabVIEW实时记录输
+- 出电压，验证长期稳定性(图S7)。
+- 关键词：柔性电、极端环境、压电传感
+- 器、超宽禁带单晶薄膜、高温传感
+- 分享
+- 快速检索陌生概念
+- 深度思考
+- 拍题答疑
+- AI生图
+- 打电
+- xrd测试的zhu yao
+- xiu zhu xi yi zi w x y z
+- 主要
+- 主演
+- 铸造
+- 驻颜
+- 秀妍
+- 修号
+- 123
+- ABC
+- DEF
+- GHI
+- JKL
+- MNO
+- 分隔
+- ABC
+- PQRS
+- TUV
+- WXYZ
+- 确认
+- 选拼音
+- 选定
+
+## 00:18  `f_0010.jpg`
+
+- 22:38
+- 94
+- 豆包>
+- doubao.com
+- 温稳定性(引部分)。
+- 总结
+- XRD在本中是鉴别材料晶体结构、结晶
+- 性、缺陷密度及生长质量的关键手段，为传
+- 感器性能优化（如单晶VS.多晶对比、缺陷对
+- 灵敏度的影响）提供了结构层面的实验依
+- 据。通过不同扫描模式(20-ω、Φ、摇摆曲
+- 线）的结合，实现了从宏观物相到微观缺陷
+- 提升入门速度
+- 的多
+- Stress [N/m2]
+- Voltage [mV]
+- x10
+- .0.5
+- 2.1
+- 140
+- -0.5
+- 1.8
+- -0.5
+- 120
+- 1.5
+- 0.5
+- 100
+- 50 psi
+- 1.2
+- 100 psi
+- 50 psi
+- -0.5
+- 100 psl
+- -0.5
+- 0.9
+- 80
+- 0.5
+- 0.6
+- 0.5
+- -0.5
+- 60
+- 0.3
+- -0.5
+- 40
+- -0.5
+- 0.5
+- -0.5
+- AI编辑
+- 150 psi
+- 200psi
+- 150 psi
+- 200p
+- Figure 5. Simulated stress and piezoelectric output of AlN sensor. a) Stresses acting on diaphragm and b) corresp
+- by gas pressures at50,100,150,and 200 psi.
+- 解释这张图的主要信息
+- 深度思考中
+- 好，我现在要解释这张
+- 深度思考
+- Q拍题答疑
+- AI生图
+- 打电
+- 发消息或按住说话...
+
+## 00:20  `f_0011.jpg`
+
+- 22:38
+- 94
+- 豆包>
+- doubao.com
+- 。天W、中、击
+- 线）的结合，实现了从宏观物相到微观缺陷
+- 的多尺度分析。
+- Stress [N/m²]
+- Voltage [mV]
+- x10%
+- 2.1
+- 0.5
+- 140
+- 1.8
+- -0.5
+- 120
+- 1.5
+- 0.5
+- 100
+- 50 psi
+- 100 psi
+- 1.2
+- 50 psi
+- -0.5
+- 100 ps)
+- 05
+- 0.9
+- 80
+- 0.6
+- 0.5
+- 051
+- 60
+- 0.3
+- -0.5
+- 40
+- -0.5
+- 0.5
+- -0.5
+- AI编辑
+- 150 psi
+- 200 psi
+- 150 psi
+- 200p
+- Figure 5. Simulated stress and piezoelectric output of AuN sensor.a) Stresses acting on diaphragm and b) corresp
+- led
+- by gas pressures at 50, 100, 150, and 200 psi.
+- 辅助理解复杂图表
+- 深度思考中
+- 克服文献恐惧症
+- 标题是“Simulated stress and piezoelectric
+- outputofAINsensor”，也就是AlN传感器的模拟
+- 应和压电输出。图分为a和b两部分。
+- 先看a部分，标题是“Stressesacting on
+- diaphragm”，显示的是在不同压（50,100，150,
+- 200psi）下作在膜上的应。图中是三维图
+- 形，颜代表应，右边有颜条，单位是
+- ×106N/m²。可以看到随着压增加，应分布的
+- 深度思考
+- 拍题答疑
+- AI生图
+- 打电
+- 发消息或按住说话..
+
+## 00:22  `f_0012.jpg`
+
+- 自己再检索点高度相关的文献，
+- 扩展一下文献库
+
+## 00:24  `f_0013.jpg`
+
+- Connected Papers | Find and expl x
+- Explore academic papers
+- in a visual graph
+- earch by keywords, paper title, Dol or another identifier
+- connect paper
+- 快速扩展
+- You can use Connected Papers to:
+- Get a visual overview of a new academic field
+- Enter a typical paper and we'll build you a graph of similar papers in the field. Explore and build more
+- graphs for interesting papers that you find -soon you'l have a real, visual understanding of the trends
+- popular works and dynamics of the field you're interested in.
+- Make sure you haven't missed an important paper
+- In some fields like Machine Learning, so many new papers are published it's hard to keep track. with
+- Connected Papers you can just search and visually discover important recent papers. No need to keep
+- lists.
+- Create the bibliography for your thesis
+- Start with the references that you will definitely want in your bibliography and use Connected Papers to
+- nill in the gaps and find the rest!
+- Discover the most relevant prior and derivative works
+- Use our Prior Works view to fnd important ancestor works In your feld of interest Use our Derivative
+- Works view to hnd hterature reviews of the neld as wellas tecently published State af ine Art that
+- followed your input paper.
+- We support your scientific field
+
+## 00:26  `f_0014.jpg`
+
+- Environments Made of Flexible UltrawideBandgap Single-Crystalline AIN Thin Films
+- Bandgap Single- Crystalline AIN Thin Films
+- 裂解大几十篇文献
+- Susanto, 2022
+- Chung.2012
+- Yu,22020
+- Romo-Garclobangy,2016
+- Yu,20190
+- YuL2021
+- Yu,2020
+- Mauraya,2021
+- Xu,20
+- Deura,2023ng;2016
+- Kim,2021
+- Saha,2019
+- Qing,2020
+- Moralese2022021202
+- Shervzhadokuda,2018
+- Nong, 2024
+- zhou.2020
+- Aqib,2024
+- Wang,2020
+- Koumela, 2020
+- Aqib,2024
+- Kim,2023
+- Kim,2020
+- Kim,2022Wang,2019
+- Kim,2020
+- Xu2022
+- 2008
+- Chen;2019
+- 23
+- Wu.2023
+- 23
+- Moser,2021
+- 22
+- c paper related to the
+- ed according to their
+- tota citation tree)
+- pumber of citations
+- publishing year
+- ve surong connecting lines
+- tae
+- AELE
+- PHILIPS
+
+## 00:28  `f_0015.jpg`
+
+- Piezoelectric Sensors Operatinge x
+- Sensors-Operating-at-Very-High-Temperatures-and-in-Extreme-Environments-Made-of-Flexible-Ultrawide-Bandgap-Single-Crystalline-AIN-Thin-Films/graph
+- n Extreme Environments Made of Flexible UltrawideBandgap Single-Crystalline AIN Thin Films
+- JItrawide - Bandgap Single - Crystalline AIN Thin Films
+- Susanto,2022
+- Chung,2012
+- Yu,2Y,2020
+- Romo-Garcl,bangy,2016
+- Yu,20190
+- 2021
+- 2020
+- Xu,2022
+- 颜色越深文献越新
+- Mauraya,2021
+- Kim,2021
+- 1.2020
+- Aqib, 2024
+- Wang,2020
+- Koumela, 2020
+- Aqib.2024
+- Kim, 2023
+- Kim,202Wang.2019
+- Kim,20
+- Kim,2020
+- Xu,2022
+- Zhang.2008
+- Chen,2019
+- Wu,2023
+- L1.2023
+- Moser,2021
+- Liu, 2022
+- dernpaper related to the
+- re aranged actording to theit
+- y(thisisnot a citatlon tree)
+- ze is the number of clampns
+- ler the publishing year
+- papers have strong conne cting line
+- ster together
+- Sponsored by ABLE
+- 2008
+- PHILIPS
+- 89208
+
+## 00:30  `f_0016.jpg`
+
+- <Share
+- Follow About Pricing Log in
+- Prior works
+- Derivative works
+- 三List view
+- Fiters
+- More
+- Piezoelectric Sensors Operating at Very High Temperatures a
+- Extreme Environments Made of Flexible Ultrawide-Bandgap Single
+- Crystalline AIN Thin Films
+- Nam-in Km+7authorsJ. Ryou
+- 右侧是摘要和直达链接
+- open in:
+- E检索
+- SC升银蛋材科科学区
+- S工理技术区
+- TFINS
+- SUA
+- Extreme environments are often faced in energy
+- transportation, aerospace, and defense applications and pose a technical
+- challenge in sensing. Piezoelectric sensor based on singlecystalline AIN
+- transducers is developed to address this challenge The pressure sensor shows
+- high sensitivities of 0.4-0.5 mV per psi up to 900*C and output voltages from
+- 73.3 to 143.2 mV for input gas pressure range of 50 to 200 psi at 800C. The
+- sensitivity and output voltage also exhibit the dependence on temperature due to
+- two origins. A decrease in elastic modulus (Young's modulus)of the diaphragm
+- slightly enhances the sensitivity and the generation of free cariers degrades the
+- voltage output beyond 800*C, which also matches with theoretical estimation
+- The performance charactenistics of the sensor are also compared with
+- polycnystalline AlN and single crystalline GaN thin films to imvestigate the
+- importance of single crystallinity on the piezoelectric effect and bandgap energy
+- related free carrier generation in piezoelectric devices for high-temperature
+- operation. The operation of the sensor at 900*C is amongst the highest for
+- pressure sensors and the inherent properties of AiN including chemical and
+- thermal stability and radiation resistance indicate this approach offers a new
+- solution for sensing in extreme environments.
+- Z0C
+
+## 00:31  `f_0017.jpg`
+
+- 更新
+- Share
+- Follow
+- About
+- Pricing
+- Log in
+- Prior works
+- Derivative works
+- 三List view
+- 站Filters
+- More
+- 拖视至此上传
+- Piezoelectric Sensors Operating at Very High Temperatures a
+- Extreme Environments Made of Flexible Ultrawide- Bandgap Single
+- Crystalline AIN Thin Films
+- Nam-In Kim + 7 authors J. Ryou
+- 2022, Advanced Functional Materials R
+- 30 Citations
+- □ Save
+- Publisher page
+- open in:
+- doi
+- EI检索
+- SCI升级版村料料学1区
+- SC基越版工国技术1区
+- TF18.5
+- SWJTUA
+- Extreme environments are often faced in energy,
+- transportation, aerospace, and defense applications and pose a technical
+- challenge in sensing. Piezoelectric sensor based on single - crystalline AIN
+- transducers is developed to address this challenge. The pressure sensor shows
+- high sensitivities of 0.4-0.5 mV per psi up to 900°C and output voltages from
+- 73.3 to 143.2 mV for input gas pressure range of 50 to 200 psi at 800 *C. The
+- sensitivity and output voltage also exhibit the dependence on temperature due to
+- two origins. A decrease in elastic modulus (Young's modulus) of the diaphragm
+- slightly enhances the sensitivity and the generation of free carriers degrades the
+- voltage output beyond 80oC, which also matches with theoretical estimation.
+- The performance characteristics of the sensor are also compared with
+- polycrystalline AIN and single crystalline GaN thin films to investigate the
+- importance of single crystallinity on the piezoelectric effect and bandgap energy
+- related free carrier generation in piezoelectric devices for high- temperature
+- operation. The operation of the sensor at 900 *C is amongst the highest for
+- pressure sensors and the inherent properties of AIN including chemical and
+- thermal stability and radiation resistance indicate this approach offers a new
+- solution for sensing in extreme environments.
+- 2024
+- 20℃時
+- d第
+- 2023/A10
+
+## 00:32  `f_0018.jpg`
+
+- 江检
+- SC升级版材料科字2区
+- SCI基随版工程技术2区
+- IF5.8
+- Yuxuab，Bing Cooc,EnZhaodYipuQu，Yuning Wang，Yumin Zhangb
+- jianfeng Wangb,chinhua Wangd, Ke Xu b
+- Show more
+- + Add to Mendeley  share
+- Cite
+- easyScholar文献收藏
+- https://doi.0rg/10.1016/),jallcom.2022.163712
+- Get rights and comtent
+- Full text occess
+- Abstract
+- The white light-emitting diodes (LEDs), a kind of representative multiband light emitters,
+- which are generally manufactured by Coating.phosphor with InGaN-based blue LED
+- chips, are widely used in illumination and display. However, the degradation and
+- wavelength-conversion loss of phosphor are stil issues which shorten the life of these
+- LEDs. Herein, we den
+- 顺藤摸瓜
+- hosphor-free multiband-
+- emitting LEDs witho
+- ectric interlayers, utilizing
+- only graphene as su
+- dWE)of multiple-facet
+- InGa
+- 快速扩展文献库
+- graphene,
+- the
+- flat. The
+- Sh
+- mor
+- etGaN.
+- which caused the variation of indium concentration in different lattice plane of multi
+- Ar
+- quantum well and led to multiband emission. Those findings reveal the roles of graphene
+- in growth of Ill-nitride and provide valuable insights into the application of graphene for
+- Cite
+- phosphor-free white light illumination.
+- Gita
+- cap
+- Previous article in issue
+- Next article in issue
+- Menc
+- GPu
+- Keywords
+- Van deer Waals epitaxy: Graphene; LEDs; Phosphor-free
+- 1. Introduction
+- The groups -aitrides, especially GaNand its alloys(nxGa-xN), havedireet andl broadty
+- adjustable bandgap which inctude the whole visible band IIl Wavelength orthe einitting
+- Ugh tom laGaN based fEDs wil vary wih the Ldium content, which means the bigher
+- the indium content, the tonger the wavelength af the enision Hgthu (21 Tocs propety of
+- InGat can be uitzed to fabricate phusptor tee white lgbt emtters to sotee the tsesue ol
+- wavetength-convert loss and degradation af phosphor. However, high nunum sunteot or
+- hoGa-N(x>O3) has a great chatlenge for growleg on C plane GaN due to te phaae
+- separatlon [ah 41.
+- A few atempt has ben presented for fabricaring phosphor-Fee whae Les IsL mk I7
+- l.io tYada a ida  onic w wt
+- rby aa  dor  a wel (tae L
+- w to      K
+- a T. tie eta  hs tiay  n
